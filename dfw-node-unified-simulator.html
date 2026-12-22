@@ -63,17 +63,17 @@ html, body {
 
 /* Sticky Context Bar */
 .ux-context-bar {
-  position: sticky; top: 0; z-index: var(--z-context);
+  position: static; z-index: var(--z-context);
   background: rgba(11, 17, 24, 0.96);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--border);
-  padding: 8px 0 8px;
-  margin-bottom: 8px;
+  padding: 6px 0;
+  margin-bottom: 6px;
 }
 .topbar-row1 { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; }
 .topbar {
   display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between;
-  gap: 8px 12px; padding: 10px 14px;
+  gap: 6px 10px; padding: 8px 12px;
   background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
 }
 .brand-title {
@@ -88,7 +88,7 @@ html, body {
 .topbar-right {
   text-align: right; font-family: var(--mono); font-size: 11px; color: var(--muted);
 }
-.hud-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.hud-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
 .chip {
   font-family: var(--mono); font-size: 11px; padding: 3px 8px; border-radius: 5px;
   background: var(--surface2); border: 1px solid var(--border); color: var(--text);
@@ -105,7 +105,7 @@ html, body {
 /* Context Row 3: Active Scenario + Engineer Mode Switch */
 .ux-context-row3 {
   width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-  gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border);
+  gap: 8px; margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--border);
   font-size: 12px;
 }
 .ux-active-scn { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; color: var(--muted); }
@@ -138,7 +138,7 @@ html, body {
 
 /* Persistent Alert Strip */
 .ux-alert-strip {
-  position: sticky; top: 0; z-index: var(--z-alert);
+  position: static; z-index: var(--z-alert);
   display: flex; flex-direction: column; gap: 6px;
   margin-bottom: 8px;
 }
@@ -486,7 +486,7 @@ body.ux-engineer .ux-eng-tag { display: inline-block; }
   position: fixed; bottom: 0; left: 0; right: 0; z-index: var(--z-step);
   background: rgba(17, 25, 36, 0.96); backdrop-filter: blur(8px);
   border-top: 1px solid var(--border-hi);
-  padding: 8px 16px;
+  padding: 6px 12px;
 }
 .ux-step-inner {
   max-width: 1460px; margin: 0 auto;
@@ -545,6 +545,12 @@ body.ux-engineer .ux-eng-tag { display: inline-block; }
   .flow-fwd, .flow-rev { animation: none !important; }
   .ux-view { animation: none !important; }
   .ux-entry-card, .ux-switch-thumb { transition: none !important; }
+}
+
+/* Short windows (e.g. ~1000x500 Chrome): step bar flows at end of page so it never covers content */
+@media (max-height: 600px) {
+  .ux-step-bar { position: static; margin-top: 12px; border-radius: 8px; }
+  .wrap { padding-bottom: 16px; }
 }
 
 </style>
