@@ -1,0 +1,34 @@
+PUBLISHED ANALOGS / EST VALUES
+  - Powerpack 2 4HR DC max: 960 VDC [PUBLISHED ANALOG] -- building powerpack analog; pad inherits this DC class
+  - Powerpack 2 4HR current: 66 A [PUBLISHED ANALOG] -- closest published building analog for per-unit current
+  - Powerpack 2 4HR power: 55 kW [PUBLISHED ANALOG]
+  - Megapack (original) DC max: 960 VDC [PUBLISHED ANALOG]
+  - Megapack 2 / 2 XL DC max: <1230 VDC [PUBLISHED ANALOG] -- <1230 VDC max
+  - Site AC interconnect: 480 VAC [PUBLISHED ANALOG] -- 480 VAC 3-phase; this is NOT the pad
+  - Semi-class pack (long): 822 kWh [PUBLISHED ANALOG] -- CARB published
+  - Semi-class pack (standard): 548 kWh [PUBLISHED ANALOG] -- CARB published
+  - Megacharger/Basecharger DC min: 180 VDC [PUBLISHED ANALOG] -- 1000 V class analog
+  - Megacharger/Basecharger DC max: 1000 VDC [PUBLISHED ANALOG] -- 1000 V class analog
+  - Megacharger current (NOT pad current): 1100 A [PUBLISHED ANALOG] -- Pad current is NOT the Megacharger 1100 A
+  - Commercial rooftop PV string class (low): 1000 VDC [typical, not this roof]
+  - Commercial rooftop PV string class (high): 1500 VDC [typical, not this roof]
+  - Jost cushion foot (square): 10 in x 10 in [PUBLISHED ANALOG]
+  - Jost cushion foot (square): 12 in x 12 in [PUBLISHED ANALOG]
+  - Jost landing-gear travel: 14 in [PUBLISHED ANALOG]
+  - Jost landing-gear travel: 17 in [PUBLISHED ANALOG]
+  - Jost landing-gear travel: 19 in [PUBLISHED ANALOG]
+  - DFW Node doors: 201 doors [EST]
+  - DFW Node building powerpack bank: 22 MWh [EST]
+
+SPEC PENDING (not invented; tape/bench required):
+  - Pad volts: SPEC pending (SPEC_REQUIRED) -- inherits powerpack DC class; not picked
+  - Pad amps / fault current: SPEC pending (SPEC_REQUIRED) -- waits on contact patch + in-tube jumper
+  - Cassette length: SPEC pending (SPEC_REQUIRED) -- longer than the foot
+  - Gear-line offset from dock wall (53-ft van): SPEC pending (SPEC_REQUIRED)
+  - Gear-line offset from dock wall (28-ft pup): SPEC pending (SPEC_REQUIRED)
+  - Frame-width tape (left/right foot spacing): SPEC pending (SPEC_REQUIRED)
+  - SKU price: SPEC pending (SPEC_REQUIRED)
+  - Service-life cycles: SPEC pending (SPEC_REQUIRED)
+  - Lateral spacing / conductor size: SPEC pending (SPEC_REQUIRED)
+  - Band width (green to red): SPEC pending (SPEC_REQUIRED)
+  - Round sand-foot diameter: SPEC pending (SPEC_REQUIRED)

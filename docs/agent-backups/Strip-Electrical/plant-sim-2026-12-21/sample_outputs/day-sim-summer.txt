@@ -1,0 +1,39 @@
+24-HOUR FORT WORTH (LOOP 820, 32.8 deg N) WAREHOUSE + EQUALIZE SIM -- SUMMER (2026-06-21)  [TEST STAND-IN / SPEC PARAM; clear-sky EST]
+Sunrise 05:21 / sunset 19:40 US Central standard time, day length 14.31 h
+Rooftop PV 150,000 sq ft -> 2,787.1 kW_dc (TEST STAND-IN area/eff); peak 1,934.0 kW; day energy 16,344.0 kWh
+Wall packs: 201 x 100 W = 20.10 kW on 480 VAC 3-phase, PF 0.95 -> I_L 25.45 A; dusk-to-dawn energy 194.3 kWh (PV 13.4 / bank 180.9 / AC drop 0.0 kWh)
+Building bank 22.0 MWh (EST), 105 Powerpack 2 4HR analogs (unit kWh TEST STAND-IN), power limit 5,775 kW (55 kW / 66 A / 960 VDC ANALOG per unit)
+Bank SOC start 0.500, min 0.177, max 0.917, end 0.914; net bank change +9,102.2 kWh
+Loaded bays 40 (TEST STAND-IN), trailer pack 548 kWh (CARB Semi-class PUBLISHED ANALOG), per-bay pad limit 25 kW (TEST STAND-IN; pad amps SPEC pending)
+Fleet need to target SOC 0.80: 8,768.0 kWh; trailer SOC end avg 0.800; shortfall 0.0 kWh
+Pad equalize: bank -> trailers 9,000.0 kWh (bank side); trailers -> bank backfeed 2,984.4 kWh (trailer side); PV direct -> trailers 0.0 kWh
+Trailer-skin PV total 5,903.5 kWh, of which idle-bay trailers (pad IDLE) 2,530.1 kWh into their modules
+FLAG: warehouse AC drop alone cannot charge the fleet -> covers 0.0 kWh. Rooftop PV + building bank + loaded-bay equalize covered 100.0 % of fleet need.
+Losses 1,653.0 kWh; curtailed 0.0 kWh; unserved wall-pack 0.0 kWh
+CONSERVATION: in 22,247.487 - out 1,847.276 - dStored 20,400.211 - losses 1,652.976 - curtailed 0.000 = residual 1.455e-11 kWh (out = wall packs + losses + curtailed); max hourly |err| 6.253e-12 kWh; OK(<1e-6) = True
+
+  h  roof kW  wp kW  skin kW  bank>tr  tr>bank  SOC bank  SOC trl
+  0      0.0  20.10     0.00   1000.0      0.0     0.454    0.442
+  1      0.0  20.10     0.00   1000.0      0.0     0.407    0.485
+  2      0.0  20.10     0.00   1000.0      0.0     0.361    0.527
+  3      0.0  20.10     0.00   1000.0      0.0     0.314    0.570
+  4      0.0  20.10     0.00   1000.0      0.0     0.268    0.612
+  5     36.1   6.70     0.19   1000.0      0.0     0.224    0.655
+  6    302.0   0.00     1.56   1000.0      0.0     0.191    0.700
+  7    711.3   0.00     3.67   1000.0      0.0     0.177    0.750
+  8   1126.6   0.00     5.81   1000.0      0.0     0.180    0.803
+  9   1478.7   0.00     7.63      0.0     60.1     0.246    0.814
+ 10   1737.4   0.00     8.97      0.0    305.2     0.334    0.816
+ 11   1890.3   0.00     9.75      0.0    358.6     0.431    0.818
+ 12   1934.0   0.00     9.98      0.0    390.2     0.531    0.818
+ 13   1869.8   0.00     9.65      0.0    399.2     0.629    0.818
+ 14   1702.1   0.00     8.78      0.0    385.9     0.718    0.816
+ 15   1438.3   0.00     7.42      0.0    351.3     0.795    0.814
+ 16   1092.1   0.00     5.64      0.0    296.9     0.855    0.810
+ 17    690.9   0.00     3.57      0.0    225.4     0.894    0.807
+ 18    296.9   0.00     1.53      0.0    142.6     0.913    0.803
+ 19     37.5   6.70     0.19      0.0     61.3     0.917    0.800
+ 20      0.0  20.10     0.00      0.0      7.7     0.917    0.800
+ 21      0.0  20.10     0.00      0.0      0.0     0.916    0.800
+ 22      0.0  20.10     0.00      0.0      0.0     0.915    0.800
+ 23      0.0  20.10     0.00      0.0      0.0     0.914    0.800

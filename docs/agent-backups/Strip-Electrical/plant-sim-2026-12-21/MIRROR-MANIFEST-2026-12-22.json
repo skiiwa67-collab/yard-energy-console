@@ -1,0 +1,352 @@
+{
+ "manifest": "R-PARTIAL-HEADSUP mirror manifest, Strip Electrical DFW Node plant sim",
+ "created": "2026-12-22T06:52-06:00",
+ "authorized_by": "Chris t59u \"HECK YEAh! Back all this up to its respective sites!\"; GitHub target per Chris t60u \"Keep that in the github already built for the Truck electrification repo.\"",
+ "source": "/workspace/strip-electrical-plant-sim/ (24 files, excl .venv/__pycache__/.pytest_cache/*.pyc) + conversations/2026-12-21-open-lane-sprint.json",
+ "secret_scan": "rg patterns (api key/secret/token/password/ghp_/github_pat/private key/email/bearer): 0 hits",
+ "item_count": 27,
+ "total_bytes": 298140,
+ "verify_method": "SHA-256 per file; count and byte size per destination",
+ "destinations": {
+  "github": {
+   "target": "skiiwa67-collab/yard-energy-console: docs/agent-backups/Strip-Electrical/plant-sim-2026-12-21/",
+   "status": "committing",
+   "approved_by": "Chris t60s3: Yes, push it to the public yard-energy-console repo under docs/agent-backups/Strip-Electrical/plant-sim-2026-12-21/.",
+   "contents": "24 simulator text files + conversations/2026-12-21-open-lane-sprint.json + this manifest (26 files); archives omitted to keep repo tidy",
+   "note": "Final commit SHA recorded in the local copy of this manifest after push verification."
+  },
+  "google_drive": {
+   "target": "Project-Progress/Strip-Electrical (folder 13rwr5x2qdXAqxmdxa0Qwnu-PhmTaMiPj) / new subfolder plant-sim-2026-12-21",
+   "status": "verified",
+   "folder_id": "1DvTMbnFiu1GklolzfEYVP_-AZK-biHh3",
+   "url": "https://drive.google.com/drive/folders/1DvTMbnFiu1GklolzfEYVP_-AZK-biHh3",
+   "verified": "6/6 downloaded back and byte-identical (cmp)",
+   "files": {
+    "strip-electrical-plant-sim-2026-12-21.zip": "1DYiOLkxG5GoQ8UJWgi0u4JcXJBskWLSv",
+    "strip-electrical-plant-sim-2026-12-21.tar.gz": "1SJT0P_FlSHTiBSivf6sFweL2-ih52hqg",
+    "REPORT.md": "1YKDUILaWKQhAjNrMbv-teM9kPiFUd-j9",
+    "SOLVER-EVAL.md": "1DJEC1Zzu7bbynwsaKErB3iEO6dk-rLiP",
+    "MANIFEST-2026-12-21.md": "1kOLCJJ4ipnCv0SbsXPwhFrpfaSnqLZ8g",
+    "2026-12-21-open-lane-sprint.json": "1eYWyV5loFC3E-uxc5JycdR_NFVMOM6Nd"
+   }
+  },
+  "notion": {
+   "target": "Strip-Electrical backups page 3f8a94933faa8183be27c483cf6d66c5, new dated child page",
+   "status": "verified",
+   "child_page_id": "43ea94933faa81acb7e1e39b54084428",
+   "url": "https://app.notion.com/p/43ea94933faa81acb7e1e39b54084428",
+   "verified": "read back; parent content unchanged, child page listed"
+  },
+  "dropbox": {
+   "target": "/Grok-Agent-Backups/Strip-Electrical/plant-sim-2026-12-21/ (new subfolder)",
+   "status": "verified",
+   "verified": "25/25 individual files listed with matching byte sizes (24 sim + extract); archives not uploaded because the Dropbox connector only creates UTF-8 text files",
+   "note": "rate-limited twice (RESOURCE_EXHAUSTED); resumed from stop point after cooldown; existing files untouched (Oct 13 timestamps unchanged)"
+  }
+ },
+ "files": [
+  {
+   "path": "conversations/2026-12-21-open-lane-sprint.json",
+   "bytes": 828,
+   "sha256": "8b18b3964cd7105534ec213d9c46c8b1a38d97b072a7f4df7fe9021fa7454c71",
+   "targets": {
+    "github": "included",
+    "google_drive": "verified",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim-2026-12-21.tar.gz",
+   "bytes": 49262,
+   "sha256": "594896503be34be89a84b275a6ea70c782f2b7707aba3b5174d480dec82822a7",
+   "archive_of": "25 files (24 sim + 1 extract)",
+   "targets": {
+    "github": "not_committed (archive; omitted for tidy repo)",
+    "google_drive": "verified",
+    "notion": "summarized on child page",
+    "dropbox": "not_uploaded (binary; connector is text-only)"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim-2026-12-21.zip",
+   "bytes": 60197,
+   "sha256": "d0d67facaad2206ab0e1c3995f5ec81b4b237393a1a42a6f9fdb14f5b03b0d7f",
+   "archive_of": "25 files (24 sim + 1 extract)",
+   "targets": {
+    "github": "not_committed (archive; omitted for tidy repo)",
+    "google_drive": "verified",
+    "notion": "summarized on child page",
+    "dropbox": "not_uploaded (binary; connector is text-only)"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/MANIFEST-2026-12-21.md",
+   "bytes": 478,
+   "sha256": "d798f165e53886d94e0bec8e5fc7e4b4cc4782f0c5ede67e6269a1d11124edde",
+   "targets": {
+    "github": "included",
+    "google_drive": "verified",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/REPORT.md",
+   "bytes": 20282,
+   "sha256": "b946deae82359a91df3c572cc9170df251ed7ba946d7989f84293f934f66899b",
+   "targets": {
+    "github": "included",
+    "google_drive": "verified",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/SOLVER-EVAL.md",
+   "bytes": 7595,
+   "sha256": "5d11069c705774765cdbde38ebd9f3c3a12959405c70d2fd4f71389907d5e0eb",
+   "targets": {
+    "github": "included",
+    "google_drive": "verified",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/cli.py",
+   "bytes": 11002,
+   "sha256": "b1ab41dbc2bb0592cc5b0f5a05516a359a68f683d2845f8604c16dff97c20973",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/eval_logs/install_pandapower.log",
+   "bytes": 1245,
+   "sha256": "2d0cb7eefea658ca6f1ca380cb1aa2fc22fe05fff18045ba2cae68145231b8d7",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/eval_logs/install_pypsa.log",
+   "bytes": 2222,
+   "sha256": "77e2b98fd9707bd5718a50a62c48a2838f173a15d83121291a1bc2e94f894bb1",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/eval_logs/install_pytest.log",
+   "bytes": 499,
+   "sha256": "1e539dac0c048b9c334f7049f2e92ecf5326c32144c6d7f270353b430a61241b",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/eval_logs/solver_eval_results.json",
+   "bytes": 10488,
+   "sha256": "b8e0d09d5cc8ead3064f2c6fa13331d59e5bbf71baf3d178ca9262ec8b3f1d06",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/eval_logs/solver_eval_stdout.txt",
+   "bytes": 31870,
+   "sha256": "ecdda46a3c4dc4ddb28ed827734ca8942a61df176709137bbadba10da3ac0a07",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/eval_solvers.py",
+   "bytes": 16531,
+   "sha256": "84c9dc9d15a808e9f962d61de451f98b5aa012b94b7b56df0c8b8a8031ba530b",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/plant_sim/__init__.py",
+   "bytes": 322,
+   "sha256": "585e7ced3f885a47e922b5f390693a55d7d806b60cc20f3a986dc5beb1cd8e1a",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/plant_sim/analogs.py",
+   "bytes": 6991,
+   "sha256": "d51731514b93ab672d03433492a12d4840ecf9b93c0601397eb0eae02e1280cf",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/plant_sim/bay62_state.py",
+   "bytes": 9214,
+   "sha256": "4f225f7df870041b4118aacf4c8f0fcc41618a0be6cb6197586f153b91721114",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/plant_sim/dc_lateral.py",
+   "bytes": 5707,
+   "sha256": "ec7d3fb5f980ec0e348a4106da243f2ca3582a10966597ff188ea03ffdbe11c7",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/plant_sim/equalize.py",
+   "bytes": 15887,
+   "sha256": "52c22da517b1aa93998869248250cb35007c400400e7a566f66b886597602e1c",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/plant_sim/pv_and_wallpacks.py",
+   "bytes": 10893,
+   "sha256": "ae2209c63887a398bad0316299b7aee49ed7fe5b62eae53fe1505f58b4e7cc2c",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/plant_sim/scenarios.py",
+   "bytes": 2653,
+   "sha256": "4adabde7022a1e5819654f644e448bfa8c8158c0a8a09506df32528750558dcf",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/sample_outputs/analogs.txt",
+   "bytes": 2345,
+   "sha256": "48ea1ed000bfbd56e85552f1c9732077e26944c452863e4dd5a9ebed3e9c14aa",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/sample_outputs/bay62-check.txt",
+   "bytes": 3969,
+   "sha256": "0febe198f5848b1de2530e62daa12eb0601e708e7855ea17cffc99270712f43e",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/sample_outputs/day-sim-summer.txt",
+   "bytes": 3270,
+   "sha256": "9045a222af7d1fd830db7e958e788822d9e095de689f590e5ea5d01b1f754fb8",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/sample_outputs/day-sim-winter.txt",
+   "bytes": 3267,
+   "sha256": "123d43675c1dd82deda84d6e27aae03ac55ac63e9e697cafcb0a63cb85ed59a0",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/sample_outputs/lateral-sweep.txt",
+   "bytes": 4501,
+   "sha256": "20a1b7c50824c3d1444f0f57c45114e92276d542cc03d60b1c5aedce2264fa56",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/sample_outputs/pytest.txt",
+   "bytes": 2984,
+   "sha256": "f30a890ea4d0679ef887c4b67b0d989c22a70835b90200822f9f7ca1b8d3684b",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "strip-electrical-plant-sim/tests/test_plant_sim.py",
+   "bytes": 13638,
+   "sha256": "3630611fd835727481a81e65f654be4b4bad1ffa166056f7c6af2d9d099bd219",
+   "targets": {
+    "github": "included",
+    "google_drive": "not_in_scope (inside archives)",
+    "notion": "summarized on child page",
+    "dropbox": "verified"
+   }
+  },
+  {
+   "path": "MIRROR-MANIFEST-2026-12-22.json",
+   "note": "manifest itself; committed to GitHub, uploaded to Drive and Dropbox"
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+/workspace/strip-electrical-plant-sim/.venv/lib/python3.13/site-packages/pypsa/network/io.py:2079: FutureWarning: pandas infers the `str` dtype for string data since its version 3.0. PyPSA still converts it back to numpy object dtype on import, but will keep it from PyPSA 2.0 on. Set `pypsa.options.api.legacy_string_dtype` explicitly to suppress this warning.
+  new_static = _coerce_string_dtypes(new_static)
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115f709940> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115f66c910> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f116c7a3750> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f116c7eefd0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115d5bcd60> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115f68ab10> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff12be0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff129c0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115d588a50> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115d58a350> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff14e60> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115d589040> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115fff2f90> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115fff2510> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115d394870> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115d57ae10> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115d2fc110> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61d30> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60050> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60470> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff619c0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60470> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61c80> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61860> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61c80> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61a70> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61c80> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61910> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61020> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61020> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61a70> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff619c0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61a70> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff601b0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff614f0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61700> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff617b0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff617b0> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61a70> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61910> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61910> for snapshots Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing non-linear load-flow on AC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61700> for snapshots Index(['now'], dtype='object', name='snapshot')
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff617b0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62c50> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61c80> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61910> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60050> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60d60> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff619c0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61860> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61c80> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60470> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61020> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60d60> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62a40> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62af0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62af0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60470> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff628e0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff628e0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60d60> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62990> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62990> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+WARNING:pandapower.auxiliary:numba cannot be imported and numba functions are disabled.
+Probably the execution is slow.
+Please install numba to gain a massive speedup.
+(or if you prefer slow execution, set the flag numba=False to avoid this warning!)
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62af0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff617b0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61860> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff628e0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60d60> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60050> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60050> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff617b0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61910> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff61910> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff628e0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60470> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60470> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62c50> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62830> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62830> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60680> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62a40> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60680> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff62af0> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+INFO:pypsa.network.power_flow:Performing linear load-flow on DC sub-network <pypsa.networks.SubNetwork object at 0x7f115ff60d60> for snapshot(s) Index(['now'], dtype='object', name='snapshot')
+{
+ "python": "3.13.5",
+ "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+ "benchmark": {
+  "ac_v_ll": 0.48,
+  "service_len_ft": 150.0,
+  "service_r_ohm_per_kft": 0.05,
+  "service_x_ohm_per_kft": 0.04,
+  "branch_len_ft": 100.0,
+  "branch_r_ohm_per_kft": 0.1,
+  "branch_x_ohm_per_kft": 0.045,
+  "wallpack_kw": 20.1,
+  "wallpack_pf": 0.95,
+  "roof_pv_kw": 1500.0,
+  "roof_pv_pf": 1.0,
+  "pcs_kw": 800.0,
+  "pcs_pf": 1.0,
+  "dc_v": 0.96,
+  "lateral_len_ft": 120.0,
+  "lateral_r_ohm_per_kft": 0.025,
+  "bay_pitch_ft": 12.0,
+  "n_bays": 12,
+  "bay_kw": 25.0,
+  "cassette_r_ohm_per_kft": 0.05
+ },
+ "labels": "benchmark sizes are TEST STAND-IN / SPEC PARAM; 480 VAC and 960 VDC are PUBLISHED ANALOG class",
+ "pandapower_version": "3.5.6",
+ "pypsa_version": "1.4.0",
+ "numpy_version": "2.4.6",
+ "pandas_version": "2.3.3",
+ "import_time_s": {
+  "numpy": 0.17251505400054157,
+  "pandapower": 2.650731789995916,
+  "pypsa": 1.7331753089965787
+ },
+ "wallpack_line_current_a_check": 25.448992128753243
+}
+== ac_discharge
+  numpy_bfs            v=[1.0, np.float64(1.063893), np.float64(1.062951), np.float64(1.121617), np.float64(1.095493)]  {'slack_kw': np.float64(-2042.466775), 'losses_kw': np.float64(237.433225)}  median 0.07 ms
+  pandapower           v=[1.0, 1.063893, 1.062951, 1.121617, 1.095493]  {'slack_kw': 2042.466775, 'losses_kw': 237.433225, 'max_vm_diff_vs_numpy_pu': 0.0}  median 142.09 ms
+  pypsa                v=[1.0, 1.063893, 1.062951, 1.121617, 1.095493]  {'slack_kw': 2042.466775, 'losses_kw': 237.433225, 'max_vm_diff_vs_numpy_pu': 0.0}  median 313.69 ms
+== ac_charge
+  numpy_bfs            v=[1.0, np.float64(1.016542), np.float64(1.015556), np.float64(1.076647), np.float64(0.981023)]  {'slack_kw': np.float64(-556.548229), 'losses_kw': np.float64(123.351771)}  median 0.07 ms
+  pandapower           v=[1.0, 1.016542, 1.015556, 1.076647, 0.981023]  {'slack_kw': 556.548229, 'losses_kw': 123.351771, 'max_vm_diff_vs_numpy_pu': 0.0}  median 141.18 ms
+  pypsa                v=[1.0, 1.016542, 1.015556, 1.076647, 0.981023]  {'slack_kw': 556.548343, 'losses_kw': 123.351789, 'max_vm_diff_vs_numpy_pu': 0.0}  median 316.02 ms
+== dc_to_trailers
+  numpy_nonlinear      v=[np.float64(1.0), np.float64(0.99804), np.float64(0.997681), np.float64(0.997354), np.float64(0.99706), np.float64(0.996799), np.float64(0.99657), np.float64(0.996374), np.float64(0.996211), np.float64(0.99608), np.float64(0.995982), np.float64(0.995916), np.float64(0.995884)]  {'loss_kw': np.float64(1.00471), 'iters': 3, 'converged': True}  median 0.51 ms
+  numpy_linear         v=[1.0, 0.998047, 0.997689, 0.997363, 0.99707, 0.99681, 0.996582, 0.996387, 0.996224, 0.996094, 0.995996, 0.995931, 0.995898]  {'loss_kw': 0.997721, 'iters': 1}  median 0.00 ms
+  pandapower_rundcpp   v=[1.0, 0.998047, 0.997689, 0.997363, 0.99707, 0.99681, 0.996582, 0.996387, 0.996224, 0.996094, 0.995996, 0.995931, 0.995898]  {'res_bus_dc_vm_pu': [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], 'reported_loss_kw': 0.0, 'max_v_diff_vs_numpy_linear_pu': 0.0, 'max_v_diff_vs_numpy_nonlinear_pu': 1.5e-05}  median 165.61 ms
+  pypsa_lpf_dc         v=[1.0, 0.998047, 0.997689, 0.997363, 0.99707, 0.99681, 0.996582, 0.996387, 0.996224, 0.996094, 0.995996, 0.995931, 0.995898]  {'reported_loss_kw': 0.0, 'max_v_diff_vs_numpy_linear_pu': 0.0, 'max_v_diff_vs_numpy_nonlinear_pu': 1.5e-05}  median 367.47 ms
+== dc_backfeed
+  numpy_nonlinear      v=[np.float64(1.0), np.float64(1.001947), np.float64(1.002304), np.float64(1.002628), np.float64(1.00292), np.float64(1.003179), np.float64(1.003406), np.float64(1.003601), np.float64(1.003763), np.float64(1.003893), np.float64(1.00399), np.float64(1.004055), np.float64(1.004087)]  {'loss_kw': np.float64(0.990855), 'iters': 3, 'converged': True}  median 0.50 ms
+  numpy_linear         v=[1.0, 1.001953, 1.002311, 1.002637, 1.00293, 1.00319, 1.003418, 1.003613, 1.003776, 1.003906, 1.004004, 1.004069, 1.004102]  {'loss_kw': 0.997721, 'iters': 1}  median 0.00 ms
+  pandapower_rundcpp   v=[1.0, 1.001953, 1.002311, 1.002637, 1.00293, 1.00319, 1.003418, 1.003613, 1.003776, 1.003906, 1.004004, 1.004069, 1.004102]  {'res_bus_dc_vm_pu': [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0], 'reported_loss_kw': 0.0, 'max_v_diff_vs_numpy_linear_pu': 0.0, 'max_v_diff_vs_numpy_nonlinear_pu': 1.4e-05}  median 349.65 ms
+  pypsa_lpf_dc         v=[1.0, 1.001953, 1.002311, 1.002637, 1.00293, 1.00319, 1.003418, 1.003613, 1.003776, 1.003906, 1.004004, 1.004069, 1.004102]  {'reported_loss_kw': 0.0, 'max_v_diff_vs_numpy_linear_pu': 0.0, 'max_v_diff_vs_numpy_nonlinear_pu': 1.4e-05}  median 392.05 ms

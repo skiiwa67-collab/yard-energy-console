@@ -1,0 +1,40 @@
+BAY-62 FIRST-BELIEVER CHECK (one cassette + one lateral + bay 62)
+Lamp states on their own non-HV loop: CONDUCTING green | IDLE dim | WORN amber | FAULT red
+
+case                                  state       lamp   pad W?  skin PV->modules kW
+loaded, both feet closed, clear       CONDUCTING  green  yes     0.00   (both feet closed, off seam, pan clear, not worn, no fault)
+cocked trailer, left foot only        IDLE        dim    no      0.00   (cocked trailer: only one foot closed; both feet must close)
+cocked trailer, right foot only       IDLE        dim    no      0.00   (cocked trailer: only one foot closed; both feet must close)
+no gear, both feet open               IDLE        dim    no      0.00   (no gear on cassette: both feet open)
+shoe on seam                          IDLE        dim    no      0.00   (shoe on seam: seam is dead rubber)
+pan flooded / iced                    IDLE        dim    no      0.00   (pan flooded or iced: plunger cannot compress (weather, not a lamp))
+cassette worn                         WORN        amber  no      0.00   (wear counter 500 >= threshold 500)
+fault latched                         FAULT       red    no      0.00   (fault latch set)
+fault latched and worn (FAULT wins)   FAULT       red    no      0.00   (fault latch set)
+pad IDLE but skin PV on trailer       IDLE        dim    no      1.20   (no gear on cassette: both feet open)
+
+Isolation, bay 62 FAULT: before {61: 'CONDUCTING', 62: 'CONDUCTING', 63: 'CONDUCTING'} -> after {61: 'CONDUCTING', 62: 'FAULT', 63: 'CONDUCTING'}; neighbors conducting: True; 201-door run (EST): 200/201 still conducting; PASS=True
+Isolation, bay 62 WORN: before {61: 'CONDUCTING', 62: 'CONDUCTING', 63: 'CONDUCTING'} -> after {61: 'CONDUCTING', 62: 'WORN', 63: 'CONDUCTING'}; neighbors conducting: True; 201-door run (EST): 200/201 still conducting; PASS=True
+
+BAY-62 BENCH/FIELD TAPE CHECKLIST (GEN1-PAD-SPEC.md 'Not yet' -- 8 unmeasured SPEC items)
+  1. Pad volts [VDC] -- Measure pad in/out DC volts at bay 62 under load and backfeed (inherited class; record, do not pick) -- UNMEASURED - SPEC pending
+  2. Pad amps / fault current [A] -- Measure per-bay amps and fault current after the contact patch + in-tube jumper are on the bench -- UNMEASURED - SPEC pending
+  3. Cassette length [in] -- Tape cassette length in inches (must be longer than the foot) -- UNMEASURED - SPEC pending
+  4. Gear-line offset from dock wall (53-ft van) [ft] -- Tape gear-line offset from the dock wall for a 53-ft van AND a 28-ft pup -- UNMEASURED - SPEC pending
+  5. Frame-width tape (left/right foot spacing) [ft] -- Tape left-to-right foot spacing (frame width) on a real van and a real pup -- UNMEASURED - SPEC pending
+  6. SKU price [USD] -- Record SKU price only from a real quote (no invented price) -- UNMEASURED - SPEC pending
+  7. Service-life cycles [cycles] -- Run wear cycling on the prototype to get service-life cycles (sets WORN threshold) -- UNMEASURED - SPEC pending
+  8. Lateral spacing / conductor size [ft / AWG] -- Determine lateral spacing and conductor size from measured ampacity, drop and fault zone -- UNMEASURED - SPEC pending
+
+SPEC PENDING (not invented; tape/bench required):
+  - Pad volts: SPEC pending (SPEC_REQUIRED) -- inherits powerpack DC class; not picked
+  - Pad amps / fault current: SPEC pending (SPEC_REQUIRED) -- waits on contact patch + in-tube jumper
+  - Cassette length: SPEC pending (SPEC_REQUIRED) -- longer than the foot
+  - Gear-line offset from dock wall (53-ft van): SPEC pending (SPEC_REQUIRED)
+  - Gear-line offset from dock wall (28-ft pup): SPEC pending (SPEC_REQUIRED)
+  - Frame-width tape (left/right foot spacing): SPEC pending (SPEC_REQUIRED)
+  - SKU price: SPEC pending (SPEC_REQUIRED)
+  - Service-life cycles: SPEC pending (SPEC_REQUIRED)
+  - Lateral spacing / conductor size: SPEC pending (SPEC_REQUIRED)
+  - Band width (green to red): SPEC pending (SPEC_REQUIRED)
+  - Round sand-foot diameter: SPEC pending (SPEC_REQUIRED)

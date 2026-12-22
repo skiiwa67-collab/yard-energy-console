@@ -1,0 +1,45 @@
+Resolved 23 packages in 537ms
+Downloading networkx (2.0MiB)
+Downloading numpy (15.9MiB)
+Downloading pandas (11.7MiB)
+Downloading scipy (33.7MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pandapower (5.4MiB)
+ Downloaded pydantic-core
+ Downloaded networkx
+ Downloaded pandapower
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded scipy
+Prepared 16 packages in 1.01s
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 23 packages in 645ms
+ + annotated-types==0.8.0
+ + colorama==0.4.6
+ + deepdiff==9.3.0
+ + geojson==3.3.0
+ + mypy-extensions==1.2.0
+ + networkx==3.7
+ + numpy==2.4.6
+ + orderly-set==5.5.0
+ + packaging==26.4
+ + pandapower==3.5.6
+ + pandas==2.3.3
+ + pandera==0.37.1
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + python-dateutil==4.0.0
+ + pytz==2026.6
+ + scipy==1.18.1
+ + tqdm==4.70.2
+ + typeguard==4.7.0
+ + typing-extensions==4.16.0
+ + typing-inspect==0.9.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+
+real	0m2.324s
+user	0m0.845s
+sys	0m1.182s

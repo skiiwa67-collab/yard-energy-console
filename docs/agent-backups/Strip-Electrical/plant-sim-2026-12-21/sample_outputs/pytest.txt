@@ -1,0 +1,40 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /workspace/strip-electrical-plant-sim/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/strip-electrical-plant-sim
+plugins: typeguard-4.7.0, platformdirs-4.16.0
+collecting ... collected 31 items
+
+tests/test_plant_sim.py::TestDCLateral::test_closed_form_many_n PASSED   [  3%]
+tests/test_plant_sim.py::TestDCLateral::test_envelope_limits PASSED      [  6%]
+tests/test_plant_sim.py::TestDCLateral::test_hand_calc_one_way PASSED    [  9%]
+tests/test_plant_sim.py::TestDCLateral::test_hand_calc_round_trip PASSED [ 12%]
+tests/test_plant_sim.py::TestDCLateral::test_spec_required_rejected PASSED [ 16%]
+tests/test_plant_sim.py::TestDCLateral::test_sweep_labeled PASSED        [ 19%]
+tests/test_plant_sim.py::TestWallPacks::test_dusk_to_dawn PASSED         [ 22%]
+tests/test_plant_sim.py::TestWallPacks::test_three_phase_current PASSED  [ 25%]
+tests/test_plant_sim.py::TestSolar::test_declination_solstices PASSED    [ 29%]
+tests/test_plant_sim.py::TestSolar::test_pv_units_and_temp PASSED        [ 32%]
+tests/test_plant_sim.py::TestSolar::test_summer_gt_winter PASSED         [ 35%]
+tests/test_plant_sim.py::TestSolar::test_sunrise_sunset_reasonable PASSED [ 38%]
+tests/test_plant_sim.py::TestSolar::test_symmetric_around_solar_noon PASSED [ 41%]
+tests/test_plant_sim.py::TestSolar::test_zero_at_night PASSED            [ 45%]
+tests/test_plant_sim.py::TestEqualize::test_ac_drop_never_charges_fleet PASSED [ 48%]
+tests/test_plant_sim.py::TestEqualize::test_conservation_summer_winter PASSED [ 51%]
+tests/test_plant_sim.py::TestEqualize::test_low_sun_winter_stress_conservation PASSED [ 54%]
+tests/test_plant_sim.py::TestEqualize::test_skin_pv_feeds_idle_trailers PASSED [ 58%]
+tests/test_plant_sim.py::TestEqualize::test_soc_bounds_and_limits PASSED [ 61%]
+tests/test_plant_sim.py::TestEqualize::test_unit_limit_analog PASSED     [ 64%]
+tests/test_plant_sim.py::TestBay62::test_cocked_one_foot_idle PASSED     [ 67%]
+tests/test_plant_sim.py::TestBay62::test_conducting PASSED               [ 70%]
+tests/test_plant_sim.py::TestBay62::test_flooded_idle PASSED             [ 74%]
+tests/test_plant_sim.py::TestBay62::test_seam_idle PASSED                [ 77%]
+tests/test_plant_sim.py::TestBay62::test_single_fault_isolates_only_that_bay PASSED [ 80%]
+tests/test_plant_sim.py::TestBay62::test_skin_pv_when_pad_idle PASSED    [ 83%]
+tests/test_plant_sim.py::TestBay62::test_tape_checklist_8 PASSED         [ 87%]
+tests/test_plant_sim.py::TestBay62::test_worn_fault PASSED               [ 90%]
+tests/test_plant_sim.py::TestSpecGuard::test_no_invented_pad_constants PASSED [ 93%]
+tests/test_plant_sim.py::TestSpecGuard::test_no_metric_only_units_in_cli_outputs PASSED [ 96%]
+tests/test_plant_sim.py::TestSpecGuard::test_spec_pending_values_none PASSED [100%]
+
+============================== 31 passed in 0.11s ==============================
