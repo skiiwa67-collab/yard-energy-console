@@ -553,6 +553,125 @@ body.ux-engineer .ux-eng-tag { display: inline-block; }
   .wrap { padding-bottom: 16px; }
 }
 
+/* ===== YS-5 COMPACT POLISH (Dec 22, 2026): tighter header / chips / scenario buttons / step bar ===== */
+.ux-context-bar { padding: 4px 0; margin-bottom: 4px; }
+.topbar { gap: 3px 8px; padding: 4px 10px; }
+.topbar-row1 { gap: 3px 8px; align-items: center; }
+.brand-title { font-size: 15px; gap: 6px; line-height: 1.25; }
+.bench-pill { font-size: 11px; padding: 1px 7px; }
+.tag { font-size: 11px; padding: 1px 5px; }
+.topbar-right { font-size: 11px; }
+.hud-chips { gap: 4px; margin-top: 0; }
+.chip { font-size: 11px; padding: 2px 6px; line-height: 1.3; border-radius: 4px; transition: border-color 0.12s, background 0.12s; }
+.chip.sanity:active { background: rgba(129, 140, 248, 0.32); }
+.topbar-row1 > div[style] { margin-top: 0 !important; font-size: 11px; color: var(--muted); align-self: center; white-space: nowrap; }
+.ux-context-row3 { gap: 4px 8px; margin-top: 3px; padding-top: 3px; font-size: 11.5px; }
+.ux-active-scn { gap: 6px; }
+.ux-scn-pill { font-size: 11px; padding: 1px 7px; }
+.ux-switch-btn { padding: 2px 8px; font-size: 11px; gap: 6px; }
+.ux-alert-strip { gap: 4px; margin-bottom: 4px; }
+.banner { padding: 4px 10px; font-size: 11.5px; line-height: 1.35; }
+.ux-view-head { margin: 2px 0 6px; }
+.ux-view-title { font-size: 15px; }
+.ux-view-sub { font-size: 12px; }
+.preset-bar, .pad-case-bar { margin-top: 6px; padding: 5px 8px; gap: 4px; }
+.pbtn {
+  padding: 3px 8px; font-size: 11px; line-height: 1.35; border-radius: 999px; border-color: var(--border-hi);
+  transition: border-color 0.12s, background 0.12s, box-shadow 0.12s;
+}
+.pbtn:hover { border-color: var(--yard); color: #fff; background: rgba(56, 189, 248, 0.10); }
+.pbtn:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.pbtn:active { background: rgba(56, 189, 248, 0.26); }
+.pbtn.active { background: rgba(56, 189, 248, 0.24); border-color: var(--yard); color: #e0f2fe; box-shadow: inset 0 0 0 1px var(--yard); }
+.pad-btn { padding: 3px 7px; font-size: 11px; border-color: var(--border-hi); }
+#ux-hero-slot-overview { margin-top: 6px !important; }
+.hero-box { padding: 6px; }
+
+/* Slim step bar */
+.ux-step-bar { padding: 4px 10px; }
+.ux-step-pill { padding: 3px 10px; font-size: 11.5px; line-height: 1.35; }
+.ux-step-nav-btn { padding: 3px 10px; font-size: 11.5px; line-height: 1.35; }
+.ux-step-pill:focus-visible, .ux-step-nav-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.wrap { padding-bottom: 52px; }
+
+/* Mobile: single-row slim bottom step bar, never covering content */
+@media (max-width: 639px) {
+  .ux-context-bar { padding: 3px 0; }
+  .topbar { padding: 4px 8px; }
+  .brand-title { font-size: 14px; }
+  .ux-step-bar { padding: 3px 6px; }
+  .ux-step-inner { flex-wrap: nowrap; gap: 4px; }
+  .ux-step-pills { flex-wrap: nowrap; gap: 3px; overflow-x: auto; }
+  .ux-step-nav-btn, .ux-step-pill { min-height: 36px; padding: 3px 8px; font-size: 11.5px; }
+  .ux-step-nav-btn { font-size: 0; padding: 3px 9px; }
+  .ux-step-nav-btn::after { font-size: 11.5px; font-weight: 600; }
+  #ux-step-prev::after { content: "‹ Prev"; }
+  #ux-step-next::after { content: "Next ›"; }
+  #tab-unified .ux-step-pill[data-step="overview"], .ux-step-pill { min-width: 30px; text-align: center; }
+  .wrap { padding: 0 10px 56px; }
+  .hero-box::after {
+    content: "Swipe diagram ↔"; display: block; text-align: right;
+    font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 4px;
+  }
+}
+@media (max-width: 639px) {
+  .ux-step-pill[data-step="overview"] { font-size: 0; }
+  .ux-step-pill[data-step="overview"]::after { content: "O"; font-size: 11.5px; }
+}
+
+/* Short, wide windows (e.g. ~1024x500 Chrome): push header + step nav into a slim LEFT side rail
+   so the hero schematic gets the full vertical viewport. All chips/controls stay present & clickable. */
+@media (max-height: 620px) and (min-width: 900px) {
+  body { padding-left: 232px; }
+  .wrap { padding: 4px 10px 10px; max-width: none; }
+  .ux-context-bar {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 232px; z-index: var(--z-context);
+    margin: 0; padding: 6px; overflow-y: auto; overflow-x: hidden;
+    background: var(--bg); border-right: 1px solid var(--border); border-bottom: 0;
+  }
+  .topbar { flex-direction: column; align-items: stretch; padding: 6px 8px; gap: 4px; }
+  .topbar-row1 { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .brand-title { font-size: 13px; line-height: 1.25; }
+  .bench-pill { white-space: normal; line-height: 1.3; }
+  .topbar-right { text-align: left; }
+  .hud-chips { gap: 3px; }
+  .topbar-row1 > div[style] { white-space: normal; }
+  .ux-context-row3 { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .ux-step-bar {
+    position: fixed; left: 0; bottom: 0; top: auto; right: auto; width: 232px; z-index: 41;
+    margin: 0; padding: 5px 6px; border-top: 1px solid var(--border-hi); border-right: 1px solid var(--border);
+    border-radius: 0; background: rgba(17, 25, 36, 0.98);
+  }
+  .ux-step-inner { flex-wrap: wrap; justify-content: center; gap: 4px; }
+  .ux-step-pills { gap: 3px; }
+  .ux-step-pill, .ux-step-nav-btn { padding: 3px 7px; }
+  .ux-context-bar { padding-bottom: 70px; }
+  .ux-view-head { margin: 0 0 4px; }
+  .ux-view-sub { display: none; }
+  #tab-unified .ux-view-head { display: none; }
+  .preset-bar { margin-top: 0; }
+  #ux-hero-slot-overview { margin-top: 4px !important; }
+}
+@media (max-height: 620px) and (min-width: 900px) {
+  .ux-context-bar { padding: 4px 5px 64px; }
+  .topbar { padding: 4px 6px; gap: 3px; }
+  .topbar-row1 { gap: 3px; }
+  .brand-title { font-size: 12px; line-height: 1.2; gap: 3px; }
+  .bench-pill { font-size: 11px; padding: 0 5px; }
+  .topbar-right > div { display: flex; flex-wrap: wrap; gap: 2px 3px; align-items: center; }
+  .topbar-right { font-size: 0; }
+  .topbar-right .tag { font-size: 11px; padding: 0 4px; }
+  .hud-chips { gap: 2px; }
+  .chip { padding: 1px 5px; line-height: 1.25; }
+  .topbar-row1 > div[style] { font-size: 11px; line-height: 1.25; }
+  .ux-context-row3 { margin-top: 2px; padding-top: 3px; gap: 3px; font-size: 11px; }
+  .ux-active-scn { gap: 3px; }
+  .ux-switch-btn { padding: 1px 7px; }
+  .ux-step-bar { padding: 4px 5px; }
+  .ux-step-inner { gap: 3px; }
+  .ux-step-pill, .ux-step-nav-btn { padding: 2px 6px; font-size: 11px; }
+}
+
 </style>
 </head>
 <body>
@@ -3396,7 +3515,7 @@ function renderLateral() {
     + '<polyline fill="none" stroke="#22c55e" stroke-width="2.4" points="' + drawPolyline(ampPts, 1, 24, 0, 1250, W, H, pad) + '"/>'
     + '<text x="2" y="24" fill="#94a3b8" font-family="monospace" font-size="11">1250A</text><text x="16" y="184" fill="#94a3b8" font-family="monospace" font-size="11">0A</text>'
     + '<text x="48" y="202" fill="#94a3b8" font-family="monospace" font-size="11">1 bay</text><text x="' + (x12 - 26).toFixed(1) + '" y="202" fill="#fca5a5" font-family="monospace" font-size="11">12 bays (600A limit)</text><text x="556" y="202" fill="#94a3b8" font-family="monospace" font-size="11">24 bays</text>'
-    + '<text x="58" y="' + (y600 - 6).toFixed(1) + '" fill="#fcd34d" font-family="monospace" font-size="11">600 A lateral ampacity cap (Vdrop at 12 bays = 0.487%)</text>';
+    + '<text x="58" y="34" fill="#fcd34d" font-family="monospace" font-size="11">600 A lateral ampacity cap (Vdrop at 12 bays = 0.487%)</text>';
 }
 
 function renderDfwDuty() {
