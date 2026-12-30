@@ -1,0 +1,12 @@
+Mirror manifest 2026-12-21 19:12 CST Power Pod workbench -> /workspace/agent-backups/Power-Pod/workbench
+Excludes: __pycache__/, .pytest_cache/ (regenerable caches)
+5395 ./README.md
+14889 ./dfw_duty_cycle.py
+17027 ./dfw_summary.json
+51100 ./index.html
+20945 ./power_pod_sim.py
+20411 ./pp_core.js
+2920 ./telemetry_schema.json
+11993 ./telemetry_schema.py
+11943 ./test_workbench.py
+4962 ./tools_parity_check.js

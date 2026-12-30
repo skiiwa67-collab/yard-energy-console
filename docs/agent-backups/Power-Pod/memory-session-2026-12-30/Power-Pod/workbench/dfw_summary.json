@@ -1,0 +1,540 @@
+{
+  "fuel": {
+    "inputs": {
+      "daily_miles": 230.0,
+      "working_days": 250.0,
+      "baseline_mpg": 6.0,
+      "diesel_price_per_gal": null,
+      "band": "all"
+    },
+    "baseline_gal_per_day": 38.333333333333336,
+    "baseline_gal_per_year": 9583.333333333334,
+    "dfw_pd_city_case": true,
+    "bands": {
+      "in_service": {
+        "label": "In-service fleet (+13.7%)",
+        "low": {
+          "improvement_pct": 13.700000000000001,
+          "hybrid_mpg_est": 6.822,
+          "diesel_gal_per_day": 33.7144532395192,
+          "gal_saved_per_day": 4.618880093814134,
+          "gal_saved_per_year": 1154.7200234535335
+        },
+        "high": {
+          "improvement_pct": 13.700000000000001,
+          "hybrid_mpg_est": 6.822,
+          "diesel_gal_per_day": 33.7144532395192,
+          "gal_saved_per_day": 4.618880093814134,
+          "gal_saved_per_year": 1154.7200234535335
+        }
+      },
+      "city": {
+        "label": "City cycle est (+22% to +30%)",
+        "low": {
+          "improvement_pct": 22.0,
+          "hybrid_mpg_est": 7.32,
+          "diesel_gal_per_day": 31.420765027322403,
+          "gal_saved_per_day": 6.912568306010932,
+          "gal_saved_per_year": 1728.142076502733
+        },
+        "high": {
+          "improvement_pct": 30.0,
+          "hybrid_mpg_est": 7.800000000000001,
+          "diesel_gal_per_day": 29.487179487179485,
+          "gal_saved_per_day": 8.84615384615385,
+          "gal_saved_per_year": 2211.5384615384623
+        }
+      },
+      "highway": {
+        "label": "Highway (~0% to 6%)",
+        "low": {
+          "improvement_pct": 0.0,
+          "hybrid_mpg_est": 6.0,
+          "diesel_gal_per_day": 38.333333333333336,
+          "gal_saved_per_day": 0.0,
+          "gal_saved_per_year": 0.0
+        },
+        "high": {
+          "improvement_pct": 6.0,
+          "hybrid_mpg_est": 6.36,
+          "diesel_gal_per_day": 36.16352201257862,
+          "gal_saved_per_day": 2.169811320754718,
+          "gal_saved_per_year": 542.4528301886795
+        }
+      }
+    },
+    "source": "NREL Coca-Cola Eaton hybrid, NREL/TP-5400-53502 (analog, not a Power Pod measurement)",
+    "label": "EST analog bands; no published Power Pod kit mpg exists"
+  },
+  "tax_band_used": "city",
+  "cube_weight_tax": {
+    "low": {
+      "inputs": {
+        "daily_fuel_savings_usd": null,
+        "payload_lost_lb": null,
+        "revenue_per_ton_mile": null,
+        "daily_miles": 230.0,
+        "penalty_per_load_usd": null,
+        "loads_per_day": 1.0,
+        "cube_lost_pct": null,
+        "revenue_per_load_usd": null
+      },
+      "penalty_terms_usd_per_day": {},
+      "scenario_input_label": "Scenario Input (unlocked) - user supplied; no pack weight/cube spec claimed",
+      "penalty_usd_per_day": null,
+      "verdict_code": "insufficient_input",
+      "verdict": "Scenario input needed: daily fuel savings $ (needs diesel $/gal); cube/weight tax inputs (payload lb lost + $/ton-mile, $/load penalty, or cube % lost + $/load)",
+      "margin_usd_per_day": null
+    },
+    "high": {
+      "inputs": {
+        "daily_fuel_savings_usd": null,
+        "payload_lost_lb": null,
+        "revenue_per_ton_mile": null,
+        "daily_miles": 230.0,
+        "penalty_per_load_usd": null,
+        "loads_per_day": 1.0,
+        "cube_lost_pct": null,
+        "revenue_per_load_usd": null
+      },
+      "penalty_terms_usd_per_day": {},
+      "scenario_input_label": "Scenario Input (unlocked) - user supplied; no pack weight/cube spec claimed",
+      "penalty_usd_per_day": null,
+      "verdict_code": "insufficient_input",
+      "verdict": "Scenario input needed: daily fuel savings $ (needs diesel $/gal); cube/weight tax inputs (payload lb lost + $/ton-mile, $/load penalty, or cube % lost + $/load)",
+      "margin_usd_per_day": null
+    }
+  },
+  "carriers": {
+    "source_file": "/workspace/christopher-olsen-projects/04-truck-electrification-network/DFW-CARRIER-SUBSET.csv",
+    "row_count": 45,
+    "company_count": 10,
+    "site_count": 34,
+    "companies": [
+      {
+        "company": "Estes",
+        "site_count": 4,
+        "sites_with_published_doors": 4,
+        "doors_published_sum_sites": 552.0,
+        "total_row_doors_published": 552.0,
+        "total_row_trailer_doors": 544.0,
+        "total_row_trailers_est": 1395.0,
+        "sites": [
+          {
+            "site": "ARL Arlington / HIS terminal (193)",
+            "city": "Fort Worth",
+            "doors_published": 203.0,
+            "trailer_doors": 201.0,
+            "trailers_est": 502.5,
+            "trucks_at_120mi": 33.02,
+            "trucks_at_250mi": 15.85
+          },
+          {
+            "site": "DLT Dallas (089)",
+            "city": "Dallas",
+            "doors_published": 150.0,
+            "trailer_doors": 148.0,
+            "trailers_est": 444.0,
+            "trucks_at_120mi": 29.17,
+            "trucks_at_250mi": 14.0
+          },
+          {
+            "site": "GRP Grand Prairie (147)",
+            "city": "Irving",
+            "doors_published": 119.0,
+            "trailer_doors": 117.0,
+            "trailers_est": 292.5,
+            "trucks_at_120mi": 19.22,
+            "trucks_at_250mi": 9.22
+          },
+          {
+            "site": "FWT Fort Worth (184)",
+            "city": "Fort Worth",
+            "doors_published": 80.0,
+            "trailer_doors": 78.0,
+            "trailers_est": 156.0,
+            "trucks_at_120mi": 10.25,
+            "trucks_at_250mi": 4.92
+          }
+        ]
+      },
+      {
+        "company": "Saia",
+        "site_count": 4,
+        "sites_with_published_doors": 0,
+        "doors_published_sum_sites": null,
+        "total_row_doors_published": null,
+        "total_row_trailer_doors": null,
+        "total_row_trailers_est": null,
+        "sites": [
+          {
+            "site": "DLS Dallas / Grand Prairie",
+            "city": "Grand Prairie",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "GRL Dallas (code historically Garland)",
+            "city": "Dallas",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "FTW Fort Worth / Alliance",
+            "city": "Fort Worth",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "GTX Garland East",
+            "city": "Garland",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          }
+        ]
+      },
+      {
+        "company": "R+L Carriers",
+        "site_count": 3,
+        "sites_with_published_doors": 3,
+        "doors_published_sum_sites": 562.0,
+        "total_row_doors_published": 562.0,
+        "total_row_trailer_doors": 556.0,
+        "total_row_trailers_est": 1465.0,
+        "sites": [
+          {
+            "site": "DAL Dallas",
+            "city": "Dallas",
+            "doors_published": 265.0,
+            "trailer_doors": 263.0,
+            "trailers_est": 657.5,
+            "trucks_at_120mi": 43.2,
+            "trucks_at_250mi": 20.74
+          },
+          {
+            "site": "IVG Irving",
+            "city": "Irving",
+            "doors_published": 145.0,
+            "trailer_doors": 143.0,
+            "trailers_est": 357.5,
+            "trucks_at_120mi": 23.49,
+            "trucks_at_250mi": 11.27
+          },
+          {
+            "site": "Sanger service center",
+            "city": "Sanger",
+            "doors_published": 152.0,
+            "trailer_doors": 150.0,
+            "trailers_est": 450.0,
+            "trucks_at_120mi": 29.57,
+            "trucks_at_250mi": 14.19
+          }
+        ]
+      },
+      {
+        "company": "J.B. Hunt",
+        "site_count": 2,
+        "sites_with_published_doors": 0,
+        "doors_published_sum_sites": null,
+        "total_row_doors_published": null,
+        "total_row_trailer_doors": null,
+        "total_row_trailers_est": null,
+        "sites": [
+          {
+            "site": "Alliance intermodal / Haslet",
+            "city": "Haslet",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "Dallas East Terminal",
+            "city": "Dallas",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          }
+        ]
+      },
+      {
+        "company": "Walmart",
+        "site_count": 3,
+        "sites_with_published_doors": 0,
+        "doors_published_sum_sites": null,
+        "total_row_doors_published": null,
+        "total_row_trailer_doors": null,
+        "total_row_trailers_est": null,
+        "sites": [
+          {
+            "site": "Lancaster next-gen fulfillment center",
+            "city": "Lancaster",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "Lancaster perishable distribution center (PDC)",
+            "city": "Lancaster",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "Sanger general merchandise DC",
+            "city": "Sanger",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          }
+        ]
+      },
+      {
+        "company": "Target",
+        "site_count": 4,
+        "sites_with_published_doors": 0,
+        "doors_published_sum_sites": null,
+        "total_row_doors_published": null,
+        "total_row_trailer_doors": null,
+        "total_row_trailers_est": null,
+        "sites": [
+          {
+            "site": "Fort Worth DC T3724 / Alliance Center East 1",
+            "city": "Fort Worth",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "Midlothian regional DC",
+            "city": "Midlothian",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "Denton food DC",
+            "city": "Denton",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "Dallas sortation center T3861",
+            "city": "Dallas",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          }
+        ]
+      },
+      {
+        "company": "FedEx Freight",
+        "site_count": 4,
+        "sites_with_published_doors": 1,
+        "doors_published_sum_sites": 182.0,
+        "total_row_doors_published": 182.0,
+        "total_row_trailer_doors": 180.0,
+        "total_row_trailers_est": 450.0,
+        "sites": [
+          {
+            "site": "DAL Dallas",
+            "city": "Irving",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "FTW Fort Worth",
+            "city": "Fort Worth",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "EDA East Dallas",
+            "city": "Sunnyvale",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "NDA North Dallas",
+            "city": "Lewisville",
+            "doors_published": 182.0,
+            "trailer_doors": 180.0,
+            "trailers_est": 450.0,
+            "trucks_at_120mi": 29.57,
+            "trucks_at_250mi": 14.19
+          }
+        ]
+      },
+      {
+        "company": "Old Dominion",
+        "site_count": 5,
+        "sites_with_published_doors": 3,
+        "doors_published_sum_sites": 411.0,
+        "total_row_doors_published": 411.0,
+        "total_row_trailer_doors": 405.0,
+        "total_row_trailers_est": 1012.5,
+        "sites": [
+          {
+            "site": "DAL Dallas breakbulk",
+            "city": "Dallas",
+            "doors_published": 234.0,
+            "trailer_doors": 232.0,
+            "trailers_est": 580.0,
+            "trucks_at_120mi": 38.11,
+            "trucks_at_250mi": 18.29
+          },
+          {
+            "site": "IVT Irving",
+            "city": "Irving",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "GAT Garland",
+            "city": "Garland",
+            "doors_published": 102.0,
+            "trailer_doors": 100.0,
+            "trailers_est": 250.0,
+            "trucks_at_120mi": 16.43,
+            "trucks_at_250mi": 7.88
+          },
+          {
+            "site": "FWT Fort Worth",
+            "city": "Fort Worth",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "AAT Alliance",
+            "city": "Fort Worth",
+            "doors_published": 75.0,
+            "trailer_doors": 73.0,
+            "trailers_est": 182.5,
+            "trucks_at_120mi": 11.99,
+            "trucks_at_250mi": 5.76
+          }
+        ]
+      },
+      {
+        "company": "XPO",
+        "site_count": 3,
+        "sites_with_published_doors": 0,
+        "doors_published_sum_sites": null,
+        "total_row_doors_published": null,
+        "total_row_trailer_doors": null,
+        "total_row_trailers_est": null,
+        "sites": [
+          {
+            "site": "LDA Dallas",
+            "city": "Dallas",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "LFW Fort Worth",
+            "city": "Fort Worth",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "LGT Garland",
+            "city": "Garland",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          }
+        ]
+      },
+      {
+        "company": "ABF / ArcBest",
+        "site_count": 2,
+        "sites_with_published_doors": 0,
+        "doors_published_sum_sites": null,
+        "total_row_doors_published": null,
+        "total_row_trailer_doors": null,
+        "total_row_trailers_est": null,
+        "sites": [
+          {
+            "site": "Dallas service center",
+            "city": "Dallas",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          },
+          {
+            "site": "Fort Worth service center",
+            "city": "Fort Worth",
+            "doors_published": null,
+            "trailer_doors": null,
+            "trailers_est": null,
+            "trucks_at_120mi": null,
+            "trucks_at_250mi": null
+          }
+        ]
+      }
+    ],
+    "grand_subset": {
+      "doors_published": 1707.0,
+      "trailer_doors": 1685.0,
+      "trailers_est": 4322.5,
+      "trucks_at_120mi": 284.01,
+      "trucks_at_250mi": 136.32
+    },
+    "note": "Unpublished doors stay unpublished (null); they are not counted as zero sites."
+  }
+}

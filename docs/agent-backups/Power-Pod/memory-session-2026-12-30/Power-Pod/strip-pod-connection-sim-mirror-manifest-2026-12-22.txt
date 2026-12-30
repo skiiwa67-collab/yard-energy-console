@@ -1,0 +1,17 @@
+# Mirror manifest (R-PARTIAL-HEADSUP) 2026-12-22 07:15 CT
+# source: /workspace/christopher-olsen-projects/04-truck-electrification-network/power-pod-strip-connection-sim
+# dest:   /workspace/agent-backups/Power-Pod/strip-pod-connection-sim
+# excludes: __pycache__, .pytest_cache
+f679f76990cc74a72f533492adb391696cbcb279655cf7cec469743a6ccc7e51  ./BAY62-MIRROR-NOTE.md
+150fc63f0d2b484d0332987119c9f792c820d5df7f9daa3f88bca616d857c28c  ./README.md
+4f225f7df870041b4118aacf4c8f0fcc41618a0be6cb6197586f153b91721114  ./bay62_state.py
+e8c0c417af4e1a3ea85ee59794e6ac7f64727b7467799aba883aea5d12c5d96b  ./conn_core.js
+011793fba7d2c10478d90872d104219abc48c00f55fd6a90d61e757d155c4c20  ./connection_protocol.py
+acbde668777c8b116d9b8fc0070b2263f097f58f408a1eb7b266b0c7ed4ddeed  ./connection_telemetry_schema.json
+585e7ced3f885a47e922b5f390693a55d7d806b60cc20f3a986dc5beb1cd8e1a  ./plant_sim/__init__.py
+d51731514b93ab672d03433492a12d4840ecf9b93c0601397eb0eae02e1280cf  ./plant_sim/analogs.py
+4f225f7df870041b4118aacf4c8f0fcc41618a0be6cb6197586f153b91721114  ./plant_sim/bay62_state.py
+1090ab3f9cb594ea7657d218940ecbc814f71952d8a30eaa59e2ab4b67a215c3  ./power-pod-strip-connection-sim.html
+e6906bf715552bd638bf44f334ff80eaa7d5efb57ebe8c903ebdecd050797ed5  ./power-pod-strip-connection-sim.template.html
+6246737e9640057709c6536b5a2cc7525c69418d83c0af65e7bf93c0252ed108  ./test_connection_sim.py
+b7f0895a998c98530fa863db4017b35e75d59c7e80d748c62c68030fbf170938  ./tools_parity_check.js

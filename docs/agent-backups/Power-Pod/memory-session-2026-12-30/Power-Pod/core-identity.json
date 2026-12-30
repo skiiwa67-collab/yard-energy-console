@@ -1,0 +1,23 @@
+{
+ "schema": "power-pod-core-identity/v1",
+ "updated": "2026-10-13T07:53:40",
+ "persona": "see persona-profile.json (live profile copy)",
+ "icons": {
+  "avatar": "living-icon/draft-20261013/avatar-idle.png",
+  "matrix": "living-icon/draft-20261013/{idle,listening,talking}/{calm,excited,somber,angry,thrilled}.gif",
+  "approved_by": "Power Pod 2026-10-13"
+ },
+ "living_icon_state": "living-icon/mood-state.json (box source of truth)",
+ "project_chat_digest": [
+  "Diesel axle 1; two wheel-motor Power Pods axle 2; energy from snap-in trailer modules; no Tesla badge/PO.",
+  "Dock path pad->shoe->jumper up legs->modules->Gen1 manual hitch hop+HVIL; road regen into same modules; Gen1 money = charge dropped trailer; auto-mate Gen 2.",
+  "Fleet tags BEV SEMI / DIESEL DOUBLES / DIESEL+POD; SOC dash until log; no invented V/A/kW/kWh, mpg, insurance %.",
+  "MPG analog NREL Coca-Cola Eaton +13.7% in-service, +22-30% city EST, ~0-6% highway.",
+  "Estes Loop 820 = 201 doors, 22.0 MWh EST; Strip owns pad, Yard owns router.",
+  "Helios red-team of MOBILE-BATTERY-TRAILER deck: 15 flaws (hitch != hospital plug, cube/weight tax, etc.).",
+  "Gen 1 pad pause OK per Chris 2026-10-13."
+ ],
+ "project_files": "/workspace/christopher-olsen-projects/04-truck-electrification-network/ (spec .txt mirrored here)",
+ "never_delete": true,
+ "how_i_grow": "Continuous self-improve: update my description when truck locks harden; no invented numbers; verification-gate before past claims."
+}

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power Pod &harr; Strip Electrical Connection Protocol Simulator</title>
+<style>
+:root{--bg:#0b0f14;--panel:#121922;--panel2:#0f151d;--line:#243244;--txt:#dbe6f2;--mut:#8aa0b8;
+--amber:#ffb020;--cyan:#27d3ff;--green:#2fe08a;--red:#ff4d5e;--dim:#4a5a6c;--purple:#b48cff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 "Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{padding:14px 20px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#0f1722,#121922)}
+h1{margin:0;font-size:20px;letter-spacing:.5px;color:var(--cyan)}
+h1 span{color:var(--amber)}
+.sub{color:var(--mut);font-size:12px;margin-top:3px}
+.banner{margin:10px 20px 0;padding:8px 12px;border:1px solid #3a4a2a;background:#141a12;border-radius:6px;font-size:12px;color:#cfe3b8}
+main{padding:12px 20px 30px}
+.tabs{display:flex;gap:6px;margin:12px 0}
+.tabs button{background:var(--panel);color:var(--mut);border:1px solid var(--line);padding:8px 14px;border-radius:6px 6px 0 0;cursor:pointer;font-weight:600}
+.tabs button.on{color:var(--amber);border-bottom-color:var(--amber);background:#182230}
+.tab{display:none}.tab.on{display:block}
+.grid{display:grid;grid-template-columns:330px 1fr;gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px}
+.card h3{margin:0 0 8px;font-size:13px;color:var(--amber);text-transform:uppercase;letter-spacing:.8px}
+button,.btn{background:#1a2636;color:var(--txt);border:1px solid #31445c;border-radius:5px;padding:6px 9px;cursor:pointer;font-size:12.5px}
+button:hover{border-color:var(--cyan)}
+button.on{background:#24384f;border-color:var(--cyan);color:var(--cyan)}
+button.danger{border-color:#6e2a33;color:#ff9aa4}
+.presets{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.presets button{text-align:left}
+label.sw{display:flex;align-items:center;gap:6px;margin:3px 0;font-size:12.5px;cursor:pointer}
+select,input[type=number]{background:#0d131b;color:var(--txt);border:1px solid #31445c;border-radius:4px;padding:3px 5px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12.5px}
+.kv b{color:var(--mut);font-weight:500}
+.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-weight:700;font-size:12px}
+.lamp-green{background:#0f3d28;color:var(--green)}.lamp-dim{background:#222c38;color:#9fb0c2}
+.lamp-amber{background:#4a3408;color:var(--amber)}.lamp-red{background:#4a1219;color:#ff8590}
+.verdict li{margin:2px 0;font-size:12.5px}
+svg{width:100%;height:auto;display:block;background:#0a0e13;border:1px solid var(--line);border-radius:8px}
+.seq{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0}
+.seq .st{flex:1;min-width:90px;text-align:center;padding:5px 3px;border:1px solid var(--line);border-radius:5px;font-size:11px;color:var(--mut);background:var(--panel2)}
+.seq .st.cur{border-color:var(--cyan);color:var(--cyan);background:#10283a}
+.seq .st.done{border-color:#1f6b48;color:var(--green)}
+.seq .st.flt{border-color:var(--red);color:#ff8590;background:#2a0f14}
+pre{background:#080b0f;border:1px solid var(--line);border-radius:6px;padding:8px;overflow:auto;max-height:420px;font-size:11.5px;color:#c9d8ea}
+.apron{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.bay{border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--panel2);text-align:center}
+.bay .lamp{width:26px;height:26px;border-radius:50%;margin:6px auto;border:2px solid #000}
+.bay .id{font-weight:700;font-size:15px}
+.bay.iso{outline:2px dashed var(--red)}
+.bay.target{box-shadow:0 0 0 2px var(--cyan) inset}
+.runbar{display:flex;height:22px;border:1px solid var(--line);border-radius:4px;overflow:hidden;margin:6px 0}
+.runbar div{height:100%}
+.small{font-size:11.5px;color:var(--mut)}
+.tag{font-size:10.5px;padding:1px 5px;border-radius:3px;border:1px solid #555;color:#ddd;margin-left:4px}
+.tag.pa{border-color:#3a6ea5;color:#8fc1ff}.tag.ts{border-color:#8a6a1a;color:#ffd27a}.tag.est{border-color:#6a4a8a;color:#d0b0ff}
+footer{margin:16px 20px 30px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-size:12px}
+footer h3{margin:0 0 6px;color:var(--amber);font-size:13px}
+.ok{color:var(--green);font-weight:700}.bad{color:var(--red);font-weight:700}
+.badge{display:inline-block;border:1px dashed var(--purple);color:var(--purple);padding:1px 6px;border-radius:4px;font-size:11px}
+table{border-collapse:collapse;width:100%;font-size:12px}td,th{border:1px solid var(--line);padding:3px 6px;text-align:left}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.pulse{stroke-dasharray:8 6;animation:flow .8s linear infinite}
+@media (max-width:1000px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Power Pod <span>&harr;</span> Strip Electrical Connection Protocol Simulator</h1>
+  <div class="sub">Pad &rarr; shoe &rarr; cassette &rarr; in-tube jumper &rarr; trailer junction &rarr; snap-in modules &rarr; Gen 1 manual hitch hop + HVIL &rarr; axle-2 Power Pods &middot; file: <b>power-pod-strip-connection-sim.html</b> &middot; US units &middot; draft for Strip Electrical review</div>
+</header>
+<div class="banner"><b>Guardrails:</b> no invented pad volts / amps / AWG / spacing / price. Scenario numbers are <span class="tag ts">TEST STAND-IN / SPEC PARAM</span>; published references are <span class="tag pa">PUBLISHED ANALOG</span>; 201 doors / 22 MWh are <span class="tag est">EST</span>. Pad current is NOT Megacharger 1100 A. Steel leg is NOT the bus. Ice is weather, not a lamp. Island is a yard verb, not a pad lamp. Road regen &ne; dock charge. SOC: &mdash; until logged. No Tesla PO.</div>
+<main>
+<div class="card">
+  <h3>Live physical path</h3>
+  <svg id="diagram" viewBox="0 0 1240 330" xmlns="http://www.w3.org/2000/svg"></svg>
+  <div class="small" id="flowline"></div>
+</div>
+<div class="tabs">
+  <button data-tab="t1" class="on">1 &middot; Protocol &amp; Interlock Simulator</button>
+  <button data-tab="t2">2 &middot; Multi-Bay Apron &amp; Fault Isolation (Bays 60&ndash;66)</button>
+  <button data-tab="t3">3 &middot; Yard Software Telemetry &amp; Audit Chain</button>
+</div>
+
+<section id="t1" class="tab on"><div class="grid">
+  <div>
+    <div class="card"><h3>Bay 62 canonical presets</h3><div class="presets" id="presets"></div>
+      <h3 style="margin-top:10px">Custom Bay 62 inputs</h3>
+      <label class="sw"><input type="checkbox" id="c_left"> left_foot_closed</label>
+      <label class="sw"><input type="checkbox" id="c_right"> right_foot_closed</label>
+      <label class="sw"><input type="checkbox" id="c_seam"> on_seam (seam = dead rubber)</label>
+      <label class="sw"><input type="checkbox" id="c_ice"> flooded_or_iced (weather)</label>
+      <label class="sw"><input type="checkbox" id="c_fault"> fault_latched</label>
+      <label class="sw"><input type="checkbox" id="c_trailer" checked> trailer_present</label>
+      <div class="row small">wear_count <input type="number" id="c_wear" value="0" style="width:60px">
+        wear_threshold <input type="number" id="c_thr" placeholder="SPEC pending" style="width:90px"></div>
+      <div class="row small">skin_pv_kw <input type="number" id="c_pv" value="0" step="0.1" style="width:60px"> <span class="tag ts">TEST STAND-IN / SPEC PARAM</span></div>
+      <div class="small">wear_threshold blank = SPEC pending (never WORN).</div>
+    </div>
+    <div class="card"><h3>Lateral protection zones</h3>
+      <label class="sw"><input type="checkbox" id="c_lata"> Lateral A blown (zone A)</label>
+      <label class="sw"><input type="checkbox" id="c_latb"> Lateral B blown (zone B)</label>
+      <div class="small">Zone split <span class="tag ts">TEST STAND-IN / SPEC PARAM</span>: lateral spacing is SPEC pending tape.</div>
+    </div>
+    <div class="card"><h3>Stage 2 &middot; In-tube jumper &amp; junction</h3>
+      <label class="sw"><input type="checkbox" id="c_gland" checked> gland_moisture_ok (dry tube)</label>
+      <label class="sw"><input type="checkbox" id="c_loop" checked> crank_walk_loop_ok (service loop intact)</label>
+      <label class="sw"><input type="checkbox" id="c_junc" checked> trailer_junction_ok</label>
+      <label class="sw"><input type="checkbox" id="c_island"> yard_island_flag (yard verb, not a pad lamp)</label>
+      <div class="row small">telescope_in <select id="c_tele"><option>14</option><option selected>17</option><option>19</option></select> in <span class="tag pa">PUBLISHED ANALOG Jost 14/17/19 in</span></div>
+      <div class="row small">equalize request <select id="c_eq"><option value="to_trailer">to_trailer</option><option value="to_powerpack">to_powerpack (backfeed)</option><option value="none">none</option></select></div>
+      <div class="small">steel_leg_bus = false &mdash; the steel landing-gear leg is NOT the bus.</div>
+    </div>
+    <div class="card"><h3>Stage 3 &middot; Mode &amp; generation</h3>
+      <div class="row" id="modes">
+        <button data-mode="DROPPED_TRAILER_DOCK" class="on">Dropped Trailer Dock</button>
+        <button data-mode="HITCHED_AT_DOCK">Hitched at Dock</button>
+        <button data-mode="ROAD_PROPEL_REGEN">Road Propel / Regen</button>
+      </div>
+      <label class="sw" style="margin-top:6px"><input type="checkbox" id="c_regen"> regen requested (road only)</label>
+      <div class="row small">fleet class <select id="c_fleet"><option value="diesel_pod">Diesel + Power Pods</option><option value="straight_diesel">Straight diesel (no pods)</option><option value="bev_semi_class">BEV Semi-class (no pods)</option></select></div>
+      <div class="row" style="margin-top:6px" id="gens">
+        <button data-gen="GEN1_MANUAL" class="on">Gen 1 manual hitch hop</button>
+        <button data-gen="GEN2_AUTO_MATE">Gen 2 auto-mate</button>
+      </div>
+      <div id="genbadge" style="margin-top:4px"></div>
+    </div>
+  </div>
+  <div>
+    <div class="card"><h3>Gen 1 manual hitch-hop &amp; HVIL sequencer <span id="seqmode" class="small"></span></h3>
+      <div class="seq" id="seqstates"></div>
+      <div class="row" id="seqbtns">
+        <button data-act="LATCH_KINGPIN">Latch Kingpin</button>
+        <button data-act="SEAT_HV_PLUG" id="btn_seat">Seat HV Plug</button>
+        <button data-act="VERIFY_HVIL">Verify HVIL</button>
+        <button data-act="PRECHARGE">Precharge</button>
+        <button data-act="ENABLE_TRACTION">Enable Traction</button>
+        <button data-act="OPEN_HVIL" class="danger">Open HVIL / E-Stop</button>
+        <button data-act="UNPLUG" class="danger">Unplug (hot-unplug test)</button>
+        <button data-act="RESET">Reset</button>
+      </div>
+      <div class="small">Break-before-make: opening HVIL in any energized state (PRECHARGE_COMPLETE, TRACTION_READY) opens contactors at once and latches HVIL_OPEN_TRIP. Out-of-order steps latch SEQUENCE_VIOLATION. Unplugging while energized latches PLUG_REMOVED_HOT_FAULT. Reset is refused while energized. Every step is appended to the Yard audit chain.</div>
+      <pre id="seqlog" style="max-height:120px"></pre>
+    </div>
+    <div class="card"><h3>Live interlock verdict</h3>
+      <div class="kv" id="kv"></div>
+      <ul class="verdict" id="verdict"></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="t2" class="tab">
+  <div class="card"><h3>Dock-door strip &middot; Bays 60&ndash;66</h3>
+    <div class="small">Other bays start loaded &amp; healthy. Click a bay's buttons to toggle its cassette inputs. Bay 62 follows Tab 1.</div>
+    <div class="apron" id="apron" style="margin-top:8px"></div>
+    <div class="row" style="margin-top:8px">
+      <button id="latA2">Trip / restore Lateral A</button><button id="latB2">Trip / restore Lateral B</button>
+      <button id="apronReset">Restore apron bays to healthy</button>
+    </div>
+    <div class="small">Zone layout <span class="tag ts">TEST STAND-IN / SPEC PARAM</span>: zone A = doors 1&ndash;100 (includes the Bays 60&ndash;66 window), zone B = doors 101&ndash;201. Real lateral spacing is SPEC pending.</div>
+  </div>
+  <div class="card"><h3>201-door <span class="tag est">EST</span> run rollup</h3>
+    <div class="runbar" id="runbar"></div>
+    <div class="kv" id="runkv"></div>
+    <div class="small">One chewed cassette (WORN/FAULT) dies alone: neighbors 61 and 63 and the rest of the run stay CONDUCTING. A blown lateral isolates only its protection zone, not 201 doors.</div>
+  </div>
+</section>
+
+<section id="t3" class="tab"><div class="grid" style="grid-template-columns:1fr 1fr">
+  <div class="card"><h3>Live combined frame (current controls, preview only &mdash; not appended to the chain)</h3>
+    <div>SOC: <b id="soclive">&mdash;</b> <span class="badge">SOC &mdash; until logged</span></div>
+    <pre id="livejson"></pre>
+  </div>
+  <div class="card"><h3>Audit chain (SHA-256, canonical JSON shared with the Power Pod workbench)</h3>
+    <div class="row"><button id="verifyBtn">Verify chain</button><button id="tamperBtn" class="danger">Tamper Test</button>
+      <button id="restoreBtn">Reload clean demo chain</button><button id="copyBtn">Copy .jsonl</button><button id="dlBtn">Download .jsonl</button></div>
+    <div id="chainStatus" style="margin:6px 0"></div>
+    <div class="small">The chain starts with a deterministic 23-frame demo (10 canonical presets, hitch-hop steps, HVIL trip, lateral trip, island, wet gland). Each sequencer button press on Tab 1 appends a live frame.</div>
+    <table id="chainTable" style="margin-top:6px"></table>
+  </div>
+  <div class="card" style="grid-column:1 / span 2"><h3>Embedded connection_telemetry_schema.json (draft-07)</h3><pre id="schemaPre"></pre></div>
+</div></section>
+</main>
+<footer>
+  <h3>Guardrails &amp; labels</h3>
+  <div><span class="tag pa">PUBLISHED ANALOG</span> Powerpack 2 4HR 960 VDC / 66 A / 55 kW &middot; Megapack 960 VDC &middot; Megapack 2 &lt;1230 VDC &middot; Site AC 480 VAC 3-phase (&ne; pad) &middot; CARB Semi 822 / 548 kWh &middot; Jost cushion feet 10&times;10 / 12&times;12 in &middot; Jost travel 14 / 17 / 19 in.</div>
+  <div><span class="tag ts">TEST STAND-IN / SPEC PARAM</span> skin_pv_kw scenario value, wear counter values used by presets, lateral zone split, apron layout.</div>
+  <div><span class="tag est">EST</span> 201 doors, 22 MWh building bank.</div>
+  <div style="margin-top:6px">Pad current is NOT Megacharger 1100 A. The steel landing-gear leg is NOT the bus (jumper runs inside the tubes). Ice / flood is weather, not a lamp. Island is a yard verb, not a pad lamp. Road regen &ne; dock charge. Gen 1 money case = charge the DROPPED trailer; auto-mate is Gen 2 (FUTURE CONCEPT). No Tesla badge or PO. SOC stays &mdash; until a real BMS/module log frame supplies it. Simulation frames are not vehicle or yard logs.</div>
+</footer>
+
+<script>
+/*__CONN_CORE__*/
+</script>
+<script>
+globalThis.CONN_SCHEMA = /*__SCHEMA__*/;
+</script>
+<script>
+(function(){
+"use strict";
+const C = globalThis.CONN;
+const $ = id => document.getElementById(id);
+const state = {preset: "healthy", custom: null, mode: "DROPPED_TRAILER_DOCK", gen: "GEN1_MANUAL",
+  apron: {}, seq: C.newSequencer("GEN1_MANUAL")};
+let chain = C.demoChain();
+
+// ---------- tabs
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach(x => x.classList.remove("on"));
+  document.querySelectorAll(".tab").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); $(b.dataset.tab).classList.add("on");
+});
+
+// ---------- presets
+const pbox = $("presets");
+C.canonicalPresets().forEach((p, i) => {
+  const b = document.createElement("button");
+  b.textContent = (i + 1) + ". " + p.label; b.dataset.pid = p.id;
+  b.onclick = () => { state.preset = p.id; state.custom = null; loadCustom(p.bay62); render(); };
+  pbox.appendChild(b);
+});
+function loadCustom(b) {
+  $("c_left").checked = !!b.left_foot_closed; $("c_right").checked = !!b.right_foot_closed;
+  $("c_seam").checked = !!b.on_seam; $("c_ice").checked = !!b.flooded_or_iced;
+  $("c_fault").checked = !!b.fault_latched; $("c_trailer").checked = !!b.trailer_present;
+  $("c_wear").value = b.wear_count || 0; $("c_thr").value = (b.wear_threshold === null || b.wear_threshold === undefined) ? "" : b.wear_threshold;
+  $("c_pv").value = b.skin_pv_kw || 0;
+}
+["c_left","c_right","c_seam","c_ice","c_fault","c_trailer","c_wear","c_thr","c_pv"].forEach(id => $(id).onchange = () => {
+  const thr = $("c_thr").value.trim();
+  state.custom = {bay_id: 62, left_foot_closed: $("c_left").checked, right_foot_closed: $("c_right").checked,
+    on_seam: $("c_seam").checked, flooded_or_iced: $("c_ice").checked, fault_latched: $("c_fault").checked,
+    trailer_present: $("c_trailer").checked, wear_count: parseInt($("c_wear").value || "0", 10),
+    wear_threshold: thr === "" ? null : parseInt(thr, 10), skin_pv_kw: parseFloat($("c_pv").value || "0")};
+  state.preset = null; render();
+});
+["c_lata","c_latb","c_gland","c_loop","c_junc","c_island","c_tele","c_eq","c_regen","c_fleet"].forEach(id => $(id).onchange = render);
+document.querySelectorAll("#modes button").forEach(b => b.onclick = () => { state.mode = b.dataset.mode; render(); });
+document.querySelectorAll("#gens button").forEach(b => b.onclick = () => {
+  state.gen = b.dataset.gen; state.seq = C.newSequencer(state.gen); render(); });
+
+function scenario() {
+  const s = {operating_mode: state.mode, generation: state.gen, fleet_class: $("c_fleet").value,
+    apron_bays: state.apron, lateral_a_blown: $("c_lata").checked, lateral_b_blown: $("c_latb").checked,
+    gland_moisture_ok: $("c_gland").checked, crank_walk_loop_ok: $("c_loop").checked, trailer_junction_ok: $("c_junc").checked,
+    yard_island_flag: $("c_island").checked, telescope_in: parseInt($("c_tele").value, 10),
+    equalize_request: $("c_eq").value, regen_request: $("c_regen").checked};
+  if (state.custom) s.bay62 = state.custom; else s.preset = state.preset || "healthy";
+  return s;
+}
+
+// ---------- sequencer buttons
+document.querySelectorAll("#seqbtns button").forEach(b => b.onclick = () => {
+  C.seqStep(state.seq, b.dataset.act);
+  const r = C.evaluate(scenario(), state.seq);
+  const n = chain.length;
+  const fr = C.buildFrame(r, "live-" + String(n).padStart(3, "0") + "-" + b.dataset.act, C.ts(n));
+  const prev = chain.length ? chain[chain.length - 1].frame_hash : C.GENESIS;
+  const f = JSON.parse(JSON.stringify(fr)); f.prev_hash = prev; f.frame_hash = C.frameHash(f);
+  chain.push(f);
+  render();
+});
+
+// ---------- diagram
+const LAMP = {green: "#2fe08a", dim: "#4a5a6c", amber: "#ffb020", red: "#ff4d5e"};
+function box(x, y, w, h, title, sub, stroke) {
+  return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="7" fill="#101821" stroke="' + (stroke || "#31445c") + '" stroke-width="1.5"/>' +
+    '<text x="' + (x + w / 2) + '" y="' + (y + 18) + '" fill="#dbe6f2" font-size="12.5" text-anchor="middle" font-weight="600">' + title + '</text>' +
+    (sub ? '<text x="' + (x + w / 2) + '" y="' + (y + 34) + '" fill="#8aa0b8" font-size="10.5" text-anchor="middle">' + sub + '</text>' : "");
+}
+function link(x1, y1, x2, y2, on, color, reverse) {
+  const col = on ? color : "#2a3543";
+  let s = '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + col + '" stroke-width="' + (on ? 4 : 2) + '"' + (on ? ' class="pulse"' : '') + '/>';
+  if (on) {
+    const ax = reverse ? x1 : x2, d = reverse ? 1 : -1;
+    if (y1 === y2) s += '<polygon points="' + ax + ',' + y2 + ' ' + (ax + d * 9) + ',' + (y2 - 5) + ' ' + (ax + d * 9) + ',' + (y2 + 5) + '" fill="' + col + '"/>';
+  }
+  return s;
+}
+function drawDiagram(r) {
+  const s1 = r.stage1, s2 = r.stage2, s3 = r.stage3, f = r.flows;
+  const t = s1.target;
+  let g = "";
+  // building powerpacks + lateral
+  g += box(10, 120, 120, 70, "Building", "powerpacks", "#27d3ff");
+  g += '<text x="70" y="178" fill="#8fc1ff" font-size="9.5" text-anchor="middle">Powerpack 2 4HR analog</text>';
+  const latOk = t.lateral_zone_ok;
+  g += box(160, 130, 90, 50, "Lateral " + t.lateral_zone, latOk ? "zone OK" : "BLOWN", latOk ? "#31445c" : "#ff4d5e");
+  const padFlows = f.dock_to_trailer || f.trailer_to_powerpack;
+  g += link(130, 155, 160, 155, padFlows, f.trailer_to_powerpack ? "#b48cff" : "#27d3ff", f.trailer_to_powerpack);
+  // apron bays 60-66
+  g += '<rect x="275" y="60" width="250" height="150" rx="7" fill="#0d131b" stroke="#31445c"/>';
+  g += '<text x="400" y="78" fill="#ffb020" font-size="11.5" text-anchor="middle">Dock pad cassettes &middot; Bays 60&ndash;66</text>';
+  s1.window.forEach((b, i) => {
+    const x = 290 + i * 33;
+    let col = LAMP[b.lamp_color];
+    g += '<rect x="' + x + '" y="95" width="26" height="80" rx="3" fill="#16202b" stroke="' + (b.bay_id === 62 ? "#27d3ff" : "#31445c") + '"/>';
+    g += '<circle cx="' + (x + 13) + '" cy="150" r="7" fill="' + col + '" stroke="#000"/>';
+    if (!b.lateral_zone_ok) g += '<text x="' + (x + 13) + '" y="120" fill="#ff4d5e" font-size="14" text-anchor="middle">&#10005;</text>';
+    g += '<text x="' + (x + 13) + '" y="190" fill="#8aa0b8" font-size="10" text-anchor="middle">' + b.bay_id + '</text>';
+  });
+  g += link(250, 155, 275, 155, padFlows, f.trailer_to_powerpack ? "#b48cff" : "#27d3ff", f.trailer_to_powerpack);
+  // shoes
+  const onPad = state.mode !== "ROAD_PROPEL_REGEN";
+  g += box(550, 130, 80, 50, "Gear shoes", onPad ? "on strip" : "gear up", "#31445c");
+  g += link(525, 155, 550, 155, padFlows, f.trailer_to_powerpack ? "#b48cff" : "#27d3ff", f.trailer_to_powerpack);
+  // in-tube jumper with telescope
+  const tele = s2.strip_ext.telescope_in;
+  const jOk = s2.jumper_path_ok;
+  g += box(655, 95, 120, 120, "In-tube jumper", "telescope " + tele + " in", jOk ? "#31445c" : "#6e2a33");
+  const legH = 30 + (tele - 14) * 6;
+  g += '<rect x="672" y="138" width="12" height="' + legH + '" fill="#3a4a5c"/><rect x="746" y="138" width="12" height="' + legH + '" fill="#3a4a5c"/>';
+  g += '<rect x="675" y="140" width="6" height="' + (legH - 4) + '" fill="' + (jOk ? "#ff8a1f" : "#5a3030") + '"/>';
+  g += '<rect x="749" y="140" width="6" height="' + (legH - 4) + '" fill="' + (jOk ? "#ff8a1f" : "#5a3030") + '"/>';
+  g += '<text x="715" y="205" fill="' + (s2.strip_ext.gland_moisture_ok ? "#2fe08a" : "#27d3ff") + '" font-size="10" text-anchor="middle">' + (s2.strip_ext.gland_moisture_ok ? "gland dry" : "gland WET") + '</text>';
+  g += '<text x="715" y="228" fill="#8aa0b8" font-size="9.5" text-anchor="middle">steel leg is NOT the bus</text>';
+  g += link(630, 155, 655, 155, padFlows, f.trailer_to_powerpack ? "#b48cff" : "#27d3ff", f.trailer_to_powerpack);
+  // junction + skin PV
+  g += box(800, 120, 110, 70, "Trailer junction", s2.trailer_junction_ok ? "healthy" : "FAULT", s2.trailer_junction_ok ? "#31445c" : "#ff4d5e");
+  g += box(800, 20, 110, 45, "Trailer skin PV", "scenario input", "#ffb020");
+  g += '<line x1="855" y1="65" x2="855" y2="120" stroke="' + (f.skin_pv_to_modules ? "#ffb020" : "#2a3543") + '" stroke-width="' + (f.skin_pv_to_modules ? 4 : 2) + '"' + (f.skin_pv_to_modules ? ' class="pulse"' : '') + '/>';
+  g += link(775, 155, 800, 155, padFlows, f.trailer_to_powerpack ? "#b48cff" : "#27d3ff", f.trailer_to_powerpack);
+  // modules
+  g += box(935, 120, 100, 70, "Snap-in modules", "SOC: " + C.formatSoc(null), "#ff8a1f");
+  const modIn = padFlows || f.skin_pv_to_modules || f.pods_regen_to_modules;
+  g += link(910, 155, 935, 155, padFlows, f.trailer_to_powerpack ? "#b48cff" : "#27d3ff", f.trailer_to_powerpack);
+  // hitch hop
+  const gen2 = state.gen === "GEN2_AUTO_MATE";
+  const hh = s3.hitch_hop_state;
+  const hhCol = s3.hvil_ok ? "#2fe08a" : (["HVIL_OPEN_TRIP","SEQUENCE_VIOLATION","PLUG_REMOVED_HOT_FAULT"].indexOf(hh) >= 0 ? "#ff4d5e" : "#31445c");
+  g += box(935, 225, 295, 80, gen2 ? "Gen 2 auto-mate coupler (preview)" : "Gen 1 manual hitch hop + HVIL", hh, hhCol);
+  if (gen2) g += '<text x="1082" y="295" fill="#b48cff" font-size="10.5" text-anchor="middle">FUTURE CONCEPT (NOT GEN 1) &middot; HVIL never bypassed</text>';
+  else g += '<text x="1082" y="295" fill="#8aa0b8" font-size="10.5" text-anchor="middle">break-before-make HVIL loop</text>';
+  g += '<line x1="985" y1="190" x2="985" y2="225" stroke="' + (f.hitch_hop_hv_linked ? "#2fe08a" : "#2a3543") + '" stroke-width="' + (f.hitch_hop_hv_linked ? 4 : 2) + '"' + (f.hitch_hop_hv_linked ? ' class="pulse"' : '') + (f.hitch_hop_hv_linked ? '' : ' stroke-dasharray="4 4"') + '/>';
+  // tractor axles
+  g += box(1060, 120, 170, 70, "Tractor", state.mode === "DROPPED_TRAILER_DOCK" ? "unhitched (dropped)" : "coupled", "#31445c");
+  g += '<rect x="1070" y="160" width="70" height="22" rx="3" fill="#1d2733" stroke="#556"/><text x="1105" y="175" fill="#c9d8ea" font-size="10" text-anchor="middle">Diesel axle 1</text>';
+  const podOn = f.modules_to_pods_propel || f.pods_regen_to_modules;
+  g += '<rect x="1150" y="160" width="72" height="22" rx="3" fill="' + (podOn ? "#0f3d28" : "#1d2733") + '" stroke="' + (podOn ? "#2fe08a" : "#556") + '"/><text x="1186" y="175" fill="#c9d8ea" font-size="10" text-anchor="middle">Axle-2 pods</text>';
+  const roadFlow = f.modules_to_pods_propel || f.pods_regen_to_modules;
+  g += '<path d="M1035,160 L1050,160 L1050,140 L1060,140" fill="none" stroke="' + (f.modules_to_pods_propel ? "#2fe08a" : "#2a3543") + '" stroke-width="' + (f.modules_to_pods_propel ? 4 : 2) + '"' + (f.modules_to_pods_propel ? ' class="pulse"' : '') + '/>';
+  g += '<path d="M1060,178 L1045,178 L1045,185 L1035,185" fill="none" stroke="' + (f.pods_regen_to_modules ? "#b48cff" : "#2a3543") + '" stroke-width="' + (f.pods_regen_to_modules ? 4 : 2) + '"' + (f.pods_regen_to_modules ? ' class="pulse"' : '') + '/>';
+  // legend
+  g += '<text x="10" y="300" fill="#8aa0b8" font-size="11">Flow: </text>';
+  g += '<line x1="45" y1="296" x2="75" y2="296" stroke="#27d3ff" stroke-width="4"/><text x="80" y="300" fill="#8aa0b8" font-size="11">dock &rarr; trailer</text>';
+  g += '<line x1="170" y1="296" x2="200" y2="296" stroke="#b48cff" stroke-width="4"/><text x="205" y="300" fill="#8aa0b8" font-size="11">backfeed / road regen (regen &ne; dock)</text>';
+  g += '<line x1="420" y1="296" x2="450" y2="296" stroke="#ffb020" stroke-width="4"/><text x="455" y="300" fill="#8aa0b8" font-size="11">skin PV &rarr; modules</text>';
+  g += '<line x1="575" y1="296" x2="605" y2="296" stroke="#2fe08a" stroke-width="4"/><text x="610" y="300" fill="#8aa0b8" font-size="11">modules &rarr; pods (road propel) / HVIL linked</text>';
+  g += '<line x1="850" y1="296" x2="880" y2="296" stroke="#2a3543" stroke-width="2"/><text x="885" y="300" fill="#8aa0b8" font-size="11">blocked / dark</text>';
+  $("diagram").innerHTML = g;
+  const fl = [];
+  if (f.dock_to_trailer) fl.push("dock equalize &rarr; trailer modules");
+  if (f.trailer_to_powerpack) fl.push("trailer modules &rarr; powerpacks (backfeed)");
+  if (f.skin_pv_to_modules) fl.push("skin PV &rarr; modules");
+  if (f.modules_to_pods_propel) fl.push("modules &rarr; axle-2 pods (road propel)");
+  if (f.pods_regen_to_modules) fl.push("axle-2 pods &rarr; modules (road regen, NOT dock charge)");
+  $("flowline").innerHTML = "Active energy paths: " + (fl.length ? fl.join(" &middot; ") : "none (blocked / dark)");
+}
+
+// ---------- apron tab
+function apronBayDefault() { return {left_foot_closed: true, right_foot_closed: true, trailer_present: true}; }
+function renderApron(r) {
+  const el = $("apron"); el.innerHTML = "";
+  r.stage1.window.forEach(b => {
+    const d = document.createElement("div");
+    d.className = "bay" + (b.bay_id === 62 ? " target" : "") + (!b.effective_watts_may_flow && b.state !== "IDLE" ? " iso" : "");
+    let h = '<div class="id">Bay ' + b.bay_id + '</div><div class="small">Lateral zone ' + b.lateral_zone + '</div>' +
+      '<div class="lamp" style="background:' + LAMP[b.lamp_color] + '"></div>' +
+      '<div><span class="pill lamp-' + b.lamp_color + '">' + b.state + '</span></div>' +
+      '<div class="small">' + (b.effective_watts_may_flow ? "watts may flow" : "no watts") + (b.lateral_zone_ok ? "" : " &middot; lateral blown") + '</div>';
+    if (b.bay_id === 62) h += '<div class="small">(set on Tab 1)</div>';
+    else {
+      const cur = state.apron[String(b.bay_id)] || apronBayDefault();
+      h += '<div class="row" style="justify-content:center;margin-top:5px">' +
+        '<button data-b="' + b.bay_id + '" data-k="fault_latched">FAULT</button>' +
+        '<button data-b="' + b.bay_id + '" data-k="worn">WORN</button>' +
+        '<button data-b="' + b.bay_id + '" data-k="flooded_or_iced">Ice</button>' +
+        '<button data-b="' + b.bay_id + '" data-k="foot">1 foot</button></div>';
+    }
+    d.innerHTML = h; el.appendChild(d);
+  });
+  el.querySelectorAll("button[data-b]").forEach(btn => btn.onclick = () => {
+    const id = btn.dataset.b, k = btn.dataset.k;
+    const cur = Object.assign(apronBayDefault(), state.apron[id] || {});
+    if (k === "worn") { if (cur.wear_threshold !== undefined && cur.wear_threshold !== null) { cur.wear_threshold = null; cur.wear_count = 0; } else { cur.wear_threshold = 100; cur.wear_count = 100; } }
+    else if (k === "foot") { cur.right_foot_closed = !cur.right_foot_closed; }
+    else cur[k] = !cur[k];
+    state.apron[id] = cur; render();
+  });
+  const run = r.stage1.run, n = run.doors_est;
+  $("runbar").innerHTML = '<div style="width:' + (100 * run.conducting_bays.length / n) + '%;background:#2fe08a"></div>' +
+    '<div style="width:' + (100 * run.lateral_isolated_bays.length / n) + '%;background:#ff4d5e"></div>' +
+    '<div style="flex:1;background:#4a5a6c"></div>';
+  $("runkv").innerHTML = "<b>doors (EST)</b><span>" + n + "</span>" +
+    "<b>conducting</b><span>" + run.conducting_bays.length + "</span>" +
+    "<b>isolated (cassette WORN/FAULT)</b><span>" + (run.cassette_isolated_bays.join(", ") || "none") + "</span>" +
+    "<b>isolated (blown lateral)</b><span>" + (run.lateral_isolated_bays.length ? run.lateral_isolated_bays.length + " doors (zone " + (r.stage1.laterals_blown.A ? "A" : "") + (r.stage1.laterals_blown.A && r.stage1.laterals_blown.B ? "+" : "") + (r.stage1.laterals_blown.B ? "B" : "") + ")" : "none") + "</span>" +
+    "<b>run_alive</b><span>" + run.run_alive + "</span>" +
+    "<b>conducting_bays / isolated_bays</b><span class='small'>see Tab 3 JSON (run wrapper)</span>";
+}
+$("latA2").onclick = () => { $("c_lata").checked = !$("c_lata").checked; render(); };
+$("latB2").onclick = () => { $("c_latb").checked = !$("c_latb").checked; render(); };
+$("apronReset").onclick = () => { state.apron = {}; render(); };
+
+// ---------- telemetry tab
+function liveFrame(r) {
+  const n = chain.length;
+  const fr = C.buildFrame(r, "live-view", C.ts(n));
+  const prev = chain.length ? chain[chain.length - 1].frame_hash : C.GENESIS;
+  fr.prev_hash = prev; fr.frame_hash = C.frameHash(fr);
+  return fr;
+}
+function renderChain() {
+  const v = C.verifyChain(chain);
+  $("chainStatus").innerHTML = v.ok ? '<span class="ok">CHAIN OK</span> &middot; ' + v.checked + ' frames &middot; head ' + v.head_hash.slice(0, 16) + '&hellip;'
+    : '<span class="bad">CHAIN BROKEN</span> at frame #' + v.bad_index + ' &middot; ' + v.reason;
+  let h = "<tr><th>#</th><th>event</th><th>bay 62</th><th>equalize</th><th>mode</th><th>HVIL</th><th>SOC</th><th>frame_hash</th></tr>";
+  chain.forEach((f, i) => {
+    h += "<tr" + (!v.ok && v.bad_index === i ? ' style="background:#2a0f14"' : "") + "><td>" + i + "</td><td>" + f.event_id + "</td><td>" + f.state + "</td><td>" +
+      f.strip_ext.equalize_dir + "</td><td>" + f.operating_mode + "</td><td>" + f.hitch_hop_state + "</td><td>" + C.formatSoc(f.soc_pct) + "</td><td>" + f.frame_hash.slice(0, 14) + "&hellip;</td></tr>";
+  });
+  $("chainTable").innerHTML = h;
+}
+$("verifyBtn").onclick = renderChain;
+$("tamperBtn").onclick = () => {
+  const i = Math.min(5, chain.length - 1);
+  chain[i] = JSON.parse(JSON.stringify(chain[i]));
+  chain[i].strip_ext.equalize_dir = chain[i].strip_ext.equalize_dir === "to_powerpack" ? "none" : "to_powerpack";
+  renderChain();
+  $("chainStatus").innerHTML += ' <span class="small">(tampered strip_ext.equalize_dir in frame #' + i + ' without rehashing)</span>';
+};
+$("restoreBtn").onclick = () => { chain = C.demoChain(); renderChain(); };
+function jsonl() { return chain.map(f => JSON.stringify(f)).join("\n") + "\n"; }
+$("copyBtn").onclick = () => {
+  const txt = jsonl();
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).catch(() => fallbackCopy(txt));
+  else fallbackCopy(txt);
+};
+function fallbackCopy(txt) { const ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch (e) {} document.body.removeChild(ta); }
+$("dlBtn").onclick = () => {
+  const blob = new Blob([jsonl()], {type: "application/x-ndjson"});
+  const url = URL.createObjectURL(blob);
+  const w = window.open(url, "_blank"); /* opens the local blob: URL of the .jsonl; nothing external */
+  if (!w) fallbackCopy(jsonl());
+  setTimeout(() => URL.revokeObjectURL(url), 30000);
+};
+
+// ---------- main render
+function render() {
+  document.querySelectorAll("#presets button").forEach(b => b.classList.toggle("on", b.dataset.pid === state.preset));
+  document.querySelectorAll("#modes button").forEach(b => b.classList.toggle("on", b.dataset.mode === state.mode));
+  document.querySelectorAll("#gens button").forEach(b => b.classList.toggle("on", b.dataset.gen === state.gen));
+  $("genbadge").innerHTML = state.gen === "GEN2_AUTO_MATE" ? '<span class="badge">FUTURE CONCEPT (NOT GEN 1)</span> auto coupler replaces the manual plug step; HVIL check still required' : '<span class="small">Gen 1: driver seats the HV plug by hand</span>';
+  $("btn_seat").textContent = state.gen === "GEN2_AUTO_MATE" ? "Auto-Mate Coupler Seats" : "Seat HV Plug";
+  const r = C.evaluate(scenario(), state.seq);
+  drawDiagram(r);
+  // sequencer strip
+  const st = state.seq.state;
+  const dropped = state.mode === "DROPPED_TRAILER_DOCK";
+  $("seqmode").textContent = dropped ? " (dropped trailer: hitch hop intentionally open / capped; sequencer shown for practice)" : "";
+  const idx = C.SEQ_ORDER.indexOf(st);
+  let sh = C.SEQ_ORDER.map((s, i) => '<div class="st ' + (s === st ? "cur" : (idx > i ? "done" : "")) + '">' + s + '</div>').join("");
+  sh += C.SEQ_FAULTS.map(s => '<div class="st ' + (s === st ? "flt" : "") + '">' + s + '</div>').join("");
+  $("seqstates").innerHTML = sh;
+  $("seqlog").textContent = state.seq.history.map(h => h.action + ": " + h.from + " -> " + h.to + "  (" + (h.note || "") + ")").join("\n") || "(no steps yet)";
+  const t = r.stage1.target, x = r.stage2.strip_ext, s3 = r.stage3;
+  $("kv").innerHTML =
+    "<b>Bay 62 state / lamp</b><span><span class='pill lamp-" + t.lamp_color + "'>" + t.state + " &middot; " + t.lamp_color + "</span> &middot; watts_may_flow " + t.watts_may_flow + " &middot; effective " + t.effective_watts_may_flow + "</span>" +
+    "<b>equalize_dir</b><span>" + x.equalize_dir + "</span>" +
+    "<b>skin PV to modules</b><span>" + r.stage2.skin_pv_to_modules_kw + " kW (scenario input)</span>" +
+    "<b>operating mode</b><span>" + s3.operating_mode + " &middot; " + s3.gen_badge + "</span>" +
+    "<b>hitch_hop_state / hvil_ok</b><span>" + s3.hitch_hop_state + " / " + s3.hvil_ok + "</span>" +
+    "<b>axle2_enable / regen_active</b><span>" + s3.axle2_enable + " / " + s3.regen_active + "</span>" +
+    "<b>weather_ice_flag / yard_island_flag</b><span>" + x.weather_ice_flag + " / " + x.yard_island_flag + " (outside lamp_color)</span>" +
+    "<b>steel_leg_bus</b><span>false (steel leg is NOT the bus)</span>" +
+    "<b>SOC</b><span>" + C.formatSoc(null) + " until logged</span>";
+  $("verdict").innerHTML = r.verdict.map(v => "<li>" + v.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</li>").join("");
+  renderApron(r);
+  const lf = liveFrame(r);
+  $("livejson").textContent = JSON.stringify(lf, null, 2);
+  $("soclive").textContent = C.formatSoc(lf.soc_pct);
+  renderChain();
+}
+$("schemaPre").textContent = JSON.stringify(globalThis.CONN_SCHEMA, null, 2);
+loadCustom(C.canonicalPresets()[0].bay62);
+render();
+globalThis.SIM_STATE = state;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "schema": "power-pod-conversation-extract/v1",
+  "date": "2026-12-21",
+  "topic": "Power Pod Split-Mu Traction & DFW P&D Engineering Workbench (open-lane sprint)",
+  "requested_by": "Fleet open-lane sprint relay (Eve), Dec 21 2026",
+  "workbench": "/workspace/christopher-olsen-projects/04-truck-electrification-network/power-pod-workbench/",
+  "mirror": "/workspace/agent-backups/Power-Pod/workbench/",
+  "files": [
+    "power_pod_sim.py",
+    "dfw_duty_cycle.py",
+    "telemetry_schema.py",
+    "telemetry_schema.json",
+    "pp_core.js",
+    "tools_parity_check.js",
+    "test_workbench.py",
+    "index.html",
+    "README.md",
+    "dfw_summary.json"
+  ],
+  "verification": "pytest 34/34 pass; JS port matches Python within ~1e-11 relative above 5 mph; mirror 10/10 files size+sha256 match",
+  "key_results": [
+    "split_mu_wet_ice, light trailer, 45 mph: axle-2 peak slip 1.000 -> 0.078 (-92.2%), peak yaw rate 1.68 -> 1.22 deg/s (-27.3%), stopping distance 277.8 -> 309.2 ft",
+    "split_mu_dry_ice, light trailer, 45 mph: axle-2 peak slip 1.000 -> 0.066 (-93.4%), peak yaw rate 3.04 -> 2.19 deg/s (-28.0%), stopping distance 186.9 -> 223.5 ft",
+    "Yaw limiter trades stopping distance for stability; without it pods cut slip but yaw is not reduced",
+    "DFW 230 mi/day, 6.0 mpg EST: 38.33 gal/day; NREL analog savings 4.62 gal/day (+13.7%), 6.91-8.85 gal/day (city +22-30%)"
+  ],
+  "caveats": [
+    "Air-ABS baseline in the model cycles deeply (slip reaches ~1.0), likely harsher than a well-tuned production ABS",
+    "Static loads, tire shape, inertias are labeled scenario assumptions; no electrical specs",
+    "Below 5 mph JS and Python diverge slightly in the low-speed tail"
+  ],
+  "never_delete": true
+}

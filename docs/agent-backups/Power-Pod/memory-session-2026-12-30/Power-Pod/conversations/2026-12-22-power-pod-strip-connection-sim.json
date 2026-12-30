@@ -1,0 +1,30 @@
+{
+  "schema": "power-pod-conversation-extract/v1",
+  "date": "2026-12-22",
+  "topic": "Power Pod <-> Strip Electrical Connection Protocol Simulator (Chris request via parent)",
+  "requested_by": "Chris, Dec 22 2026 (asked Power Pod to work with Strip Electrical on a connection-protocol sim)",
+  "sim": "/workspace/christopher-olsen-projects/04-truck-electrification-network/power-pod-strip-connection-sim/",
+  "mirror": "/workspace/agent-backups/Power-Pod/strip-pod-connection-sim/",
+  "files": [
+    "power-pod-strip-connection-sim.html",
+    "power-pod-strip-connection-sim.template.html",
+    "connection_protocol.py",
+    "connection_telemetry_schema.json",
+    "conn_core.js",
+    "tools_parity_check.js",
+    "test_connection_sim.py",
+    "README.md",
+    "BAY62-MIRROR-NOTE.md",
+    "bay62_state.py",
+    "plant_sim/bay62_state.py",
+    "plant_sim/analogs.py",
+    "plant_sim/__init__.py"
+  ],
+  "verification": "pytest 58/58 pass; JS/Python parity 14825 comparisons, 0 mismatches incl. SHA-256 digests; headless Chrome file:// render OK; mirror 13/13 files sha256 match (diff -r identical)",
+  "status": "draft awaiting Strip Electrical review; not yet sent to Strip, Chris or Eve",
+  "chris_rules_applied": [
+    "no index.html naming; sim named power-pod-strip-connection-sim.html",
+    "share web sims with Eve (parent to send)"
+  ],
+  "never_delete": true
+}

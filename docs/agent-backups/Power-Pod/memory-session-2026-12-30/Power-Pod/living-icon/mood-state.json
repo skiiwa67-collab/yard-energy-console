@@ -1,0 +1,12 @@
+{
+  "agent": "power-pod",
+  "stateModel": "matrix",
+  "mood": "excited",
+  "voice_state": "talking",
+  "since": "2026-10-13T11:48:57+00:00",
+  "source": "restore",
+  "ask_id": null,
+  "bot": null,
+  "hold_until": null,
+  "revert_to": null
+}

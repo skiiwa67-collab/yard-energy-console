@@ -1,0 +1,143 @@
+{
+ "schema": "context-index/v1",
+ "bot": "Power-Pod",
+ "updated": "2026-12-30T12:40-06:00",
+ "role": "Truck/Power Pod engineer for Chris's diesel+pod tandem hybrid; trucker-view reviewer for BugOutToolKit.",
+ "standing_rules": [
+  "R-ASK-VIA-EVE",
+  "R-ADA-NO-INTERRUPT",
+  "R-DECIDE-BY-LOGIC",
+  "R-NO-DELETE-HISTORY",
+  "R-NO-ROUTINES",
+  "R-REAL-SYSTEMS"
+ ],
+ "topics": [
+  {
+   "id": "t-powerpod-hw",
+   "title": "Power Pod hardware lock (diesel axle 1, two pods axle 2, trailer modules)",
+   "status": "active",
+   "last_decision": "DIESEL+POD locked 2026-08-20; no invented volts/amps/kW/kWh; SOC is a dash until logged.",
+   "open_items": [
+    "hud-assets trim waits for Chris"
+   ],
+   "detail": "/workspace/agent-backups/Power-Pod/POWER-POD.txt#POWER POD",
+   "updated": "2026-10-27T12:10-05:00",
+   "keywords": [
+    "pod",
+    "axle",
+    "diesel",
+    "hybrid",
+    "trailer",
+    "modules",
+    "hitch",
+    "regen",
+    "torque",
+    "slip",
+    "mpg"
+   ],
+   "weight_words": [
+    "pod",
+    "axle",
+    "regen",
+    "mpg"
+   ],
+   "weight": 0.0
+  },
+  {
+   "id": "t-botk-gps-review",
+   "title": "BugOutToolKit feature list review (PiP nav, GPS modes)",
+   "status": "active",
+   "last_decision": "Review sent to Perseus; corrected per Chris 4:04-4:07 AM Oct 23 (faster polling when slow/stopped, PiP keeps GPS, swiped away stops).",
+   "open_items": [
+    "team decides how 'moving' is detected"
+   ],
+   "detail": "/workspace/bugout-research/plan-2026-10-24/power-pod.md#CORRECTIONS (Chris 4:04-4:07 AM CT Oct 23) - these replace anything above",
+   "updated": "2026-10-27T12:10-05:00",
+   "keywords": [
+    "gps",
+    "pip",
+    "battery",
+    "saver",
+    "medium",
+    "heading",
+    "arrow",
+    "eta",
+    "street",
+    "labels"
+   ],
+   "weight_words": [
+    "gps",
+    "saver",
+    "pip",
+    "medium"
+   ],
+   "weight": 0.0
+  },
+  {
+   "id": "t-botk-trucker-input",
+   "title": "BugOutToolKit trucker map input and review (Oct 21)",
+   "status": "parked",
+   "last_decision": "TomTom items BLOCKED (no key/NDA); free sources NREL AFDC, OpenChargeMap, OSM Overpass.",
+   "open_items": [],
+   "detail": "/workspace/agent-backups/Power-Pod/bugout-truck-input-2026-10-21.md#UPDATE 11:55 CT",
+   "updated": "2026-10-27T12:10-05:00",
+   "keywords": [
+    "trucker",
+    "tomtom",
+    "afdc",
+    "overpass",
+    "mcs",
+    "def",
+    "parking",
+    "hos"
+   ],
+   "weight_words": [
+    "trucker",
+    "tomtom"
+   ],
+   "weight": 0.0
+  },
+  {
+   "id": "t-backup-2026-12-30",
+   "title": "Dec 30 2026 memory/session backup",
+   "status": "active",
+   "last_decision": "Fleet backup request (Chris via Perseus, Dec 30): extract + manifest on box; mirrors recorded in manifest.",
+   "open_items": [],
+   "detail": "/workspace/agent-backups/Power-Pod/memory-session-backup-manifest-2026-12-30.txt#Destinations",
+   "updated": "2026-12-30T12:40-06:00",
+   "keywords": [
+    "backup",
+    "extract",
+    "manifest",
+    "mirror"
+   ],
+   "weight_words": [
+    "backup"
+   ],
+   "weight": 0.0
+  }
+ ],
+ "inbox_pending": [],
+ "recent_decisions": [
+  {
+   "time": "2026-10-27T12:10-05:00",
+   "line": "DIESEL+POD locked 2026-08-20; no invented volts/amps/kW/kWh; SOC is a dash until logged.",
+   "ref": "t-powerpod-hw"
+  },
+  {
+   "time": "2026-10-27T12:10-05:00",
+   "line": "Review sent to Perseus; corrected per Chris 4:04-4:07 AM Oct 23 (faster polling when slow/stopped, PiP keeps GPS, swipe…",
+   "ref": "t-botk-gps-review"
+  },
+  {
+   "time": "2026-10-27T12:10-05:00",
+   "line": "TomTom items BLOCKED (no key/NDA); free sources NREL AFDC, OpenChargeMap, OSM Overpass.",
+   "ref": "t-botk-trucker-input"
+  },
+  {
+   "time": "2026-12-30T12:40-06:00",
+   "line": "Dec 30 memory/session backup: extract 2026-12-30-memory-session-backup.json + manifest added.",
+   "ref": "t-backup-2026-12-30"
+  }
+ ]
+}

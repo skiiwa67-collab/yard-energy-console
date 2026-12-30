@@ -1,0 +1,144 @@
+# Power Pod memory/session backup manifest (R-PARTIAL-HEADSUP) 2026-12-30 12:36 CST
+# Trigger: Chris fleet-wide backup request via Perseus (ask-voeke7), Dec 30 2026
+# Source: /workspace/agent-backups/Power-Pod/ (box is source of truth) + /workspace/agent-backups/Team/christmas-2026-cards/power-pod.md
+# Excludes: __pycache__/ (15 regenerable .pyc), .ctx.lock (empty lock file)
+# Secret scan: rg key/token/secret/password/private-key patterns -> only prose mentions of 'TomTom' (BLOCKED, no key); no secret files by name. Nothing excluded for secrets.
+# Destinations:
+#   Box: this folder (source) + conversations/2026-12-30-memory-session-backup.json (already present) + this manifest; INDEX.md/index.json additive update
+#   Google Drive: existing Power Pod / agent-backups folder (to be located; no duplicates)
+#   GitHub: skiiwa67-collab/yard-energy-console docs/agent-backups/Power-Pod/memory-session-2026-12-30/ (Truck Electrification repo per Chris Dec 22 via Strip-Electrical records; adds only, normal push). POINTERS.md older 'Live-Rocket-Tracker' entry is another project -> not used.
+#   Notion: existing Power Pod backup page 3f8a94933faa8112a5bbf5400e5a0f95, dated child page
+#   Dropbox: /Grok-Agent-Backups/Power-Pod/ (per POINTERS.md); best effort
+#   MiniME: not required (not a crunch session)
+# Verify: sha256 per file (text) / size+count; list or fetch after upload
+# File count: 129 (128 Power-Pod + 1 christmas card); bytes incl card: 27688546
+# sha256  path
+bb144b1cb38d2efc96182b9088f511ffe676b1da800fc6b90b4efc67423e7a80  HYBRID-MPG.txt
+f65b348b556854ba61eab0cab1ea5f1e889f2c1f0f73d381fd686be92b3c1369  INDEX.md
+93a14ff88477ab3ef18b3e1c93b2096e54c07db6fd301d7bafb33eb2c9362782  PAD-SPEC.txt
+133662e21dc5ced4805760e04178b7693335a0c974e5684d18ebb4f166ef8b4c  POINTERS.md
+b3cf721ede78b23476091dc810ac9b34f198f6c2255c96930f147dddfbf8d3a6  POWER-POD.txt
+e5d80719331041e09788f0b724e2e742f68bfe9c5b9e67791add03d012af876b  ROUTER-SPEC.txt
+d83f705b06a29568ccef96bcf3e0d3a28ec0b523470d7e6f3a1ebf1bd9276011  STRIP.txt
+363599b31e949a0ad3dd416598f0889c173d66e4b1288ddc2c47a68a31ebbe90  WHO-PAYS.txt
+901b5dbb6d73943db975a6de0f1de36cc874cd5e0b9b86fda825ec30e46424f8  avatar/power-pod-avatar-512.png
+01e437d1ff044566d0c99fb6c9df79c75d1d945322b0c2dcf00745bc35beae82  bugout-truck-input-2026-10-21.md
+63ec6be27d5748873d8e3ea4c51a95f122ac1681b127b376e610103d5e0767d4  bugout-trucker-review-2026-10-21.md
+c96188b36ffeb4b195d69b6d5b158bdef63fc68ad9fe3192cb5632f4b4a1c1e9  conversations/2026-10-13-rules-and-backup.json
+c787aa4f2dd246a4cde7d174fec3e631e7920ca0841a9ecc1ef142c88e40eac2  conversations/2026-10-18-field-resonance-ideas.json
+fde3514405e612122608e787f57dd590f939fb2416c8a2082f1963d9ec4e63ca  conversations/2026-10-18-field-resonance-power.json
+88c46e47fff7cad291e103d773718bdb7049ff69394961493b7f4c8ae62059e3  conversations/2026-12-21-power-pod-workbench.json
+a0a0444868dbed585d7e46bcaa9640532f2292ed6aa11d7dbc5124360ac42520  conversations/2026-12-22-power-pod-strip-connection-sim.json
+bfb3d742c377b689c51953155fca61c2766cb211e5618f72dbf71308c45b6bbb  conversations/2026-12-30-memory-session-backup.json
+d823fa88e1226ad02c65c83a6e5b4cdca31071493901ff3693e2da72446e6299  core-identity.json
+7d9bf29ce06c427e44606349ca172c0e489c0df57cef647929e1ec86629533f3  feature-list-review-2026-10-23.md
+635ae2da5dd0688e415d2bb97a0a521b90047eff78b52969b89175769a0938ee  hud-assets/bank-phone.jpg
+07938efc07bc473393edbfaa44496276fc57fcf3116673c50f3c16881e8b4492  hud-assets/chris-gear-down-lot.png
+f588f800205b32c5e1852cc5979c4ab7885c73e0dcbf568da6e886cae71240bd  hud-assets/chris-night-marked.png
+cb34f4da68a44b1111e5f72bf587cabf93e0299d532ae2a3b97baded0499e1f2  hud-assets/chris-redline-apron.png
+0b6ef809f3b449e7a054da5f423b8b53195495213cbc3893cfb1f187c2b701e6  hud-assets/chris-strip-edges.png
+ac76b39eb9e168a32aa9a3c3a0df5dfcee69ef25c7ea96893c17ee610e65b13c  hud-assets/mixed-yard.png
+e73ab47c53f630ed54b1a6e90fcfbaa873e7bcae3702fae6260b60924ca08c99  hud-assets/pad-close.jpg
+657cabece7dfbe9e2f70d6420238517660c2c06795bca272d1f03c9aa77ee0cb  hud-assets/pad-phone.jpg
+482d97e095601f2ac9d181c4375cb0d58276119cb50e9082e20849cbc2a9e792  hud-assets/pad-shoe-on-strip.png
+022fb28e69adfdefc8b6dc4e20ec95a74a083bbf6156d02e27757a0aec48246f  hud-assets/pad-wide-redline.png
+d01fe53bef7d481183b6d7f7f740175af5cce2ba68f349a4750412048ba4d536  hud-assets/pad-wide.jpg
+4e7576f529204deb5fd9f02854670cbe29ca974bd345f37ea6777f03aa077932  hud-assets/pad-zoom-legs.png
+1f234765c5197825c0807920e19b0e45af481d69b9dc82e09c22936f0e476647  hud-assets/pod-phone.jpg
+b693bc8dae113b2c5cb16d1c00fe47c0d1f33046013cb67c13c51c4682566114  hud-assets/power-pod.png
+bd8bef2bc8d0779a622d52b437a8d7021cafd74e27eb0f1a926d4604d9042071  hud-assets/wall-packs.png
+1148cdc1f493b6bc6f4ebf416eacbba5b89ce68488712cd6bb1b3c8e24ca2ed0  index.json
+cb9067fbdc0699aa3ac4784f304813e2a1814a179b2b9472143a2d2173b740aa  living-icon/draft-20261013/PACKAGE.md
+3e43ed1597b09dbaa26e8b73d2796d0e5af8a08392837b9273d6ae10a9943191  living-icon/draft-20261013/avatar-idle.png
+620ae1ff89ed789167b0406a060d8ac1b2061d31aa5192cf999431f64e14ba65  living-icon/draft-20261013/matrix/idle/angry-still.png
+469e6be5dc332cbf5a4dd74478ef4f05394aff185fdd6ff8683e01f1f0ef82d4  living-icon/draft-20261013/matrix/idle/angry.gif
+5e53cf620445ed6e81fa462d589aafc8974c1d50ef91c3d675c4ce24b52b1d0f  living-icon/draft-20261013/matrix/idle/calm-still.png
+f47b16a79736fb6c29505a154dfd55ca0e68251c753630f641086381605f7137  living-icon/draft-20261013/matrix/idle/calm.gif
+2370061b79c600fe6502286656a9de9eedad19ecc523662c10bd719c13d6b271  living-icon/draft-20261013/matrix/idle/excited-still.png
+2101e282dbd8229eee7c7acd014a5a005e34655c91c9b97d24b12623315adef9  living-icon/draft-20261013/matrix/idle/excited.gif
+c6f0fcfd81e204f4d20fa363657ca6e2493eca8af7e581fae471733eb40fc519  living-icon/draft-20261013/matrix/idle/somber-still.png
+f47488704e1014aa34bb7758eb11a200450d695be23ab36257a71d439a621451  living-icon/draft-20261013/matrix/idle/somber.gif
+a377373d52ea675c1d62671d7e3dd788438bf11aca430739e7e984b89683ea06  living-icon/draft-20261013/matrix/idle/thrilled-still.png
+5b0f3d4b1bdcb32a2de1110ff2e998bd5d8911df022a57db8b6907b2b9b46dc0  living-icon/draft-20261013/matrix/idle/thrilled.gif
+620ae1ff89ed789167b0406a060d8ac1b2061d31aa5192cf999431f64e14ba65  living-icon/draft-20261013/matrix/listening/angry-still.png
+b9e83e6b35264ba085e686f2f8dcd49ced21f7cc1499c3e4c4c031f777c137b8  living-icon/draft-20261013/matrix/listening/angry.gif
+5e53cf620445ed6e81fa462d589aafc8974c1d50ef91c3d675c4ce24b52b1d0f  living-icon/draft-20261013/matrix/listening/calm-still.png
+9537ac809a86fe7c5ca213f078879d6dd37510ee148beacb54b3452bb41a1da6  living-icon/draft-20261013/matrix/listening/calm.gif
+2370061b79c600fe6502286656a9de9eedad19ecc523662c10bd719c13d6b271  living-icon/draft-20261013/matrix/listening/excited-still.png
+7592d54891770482dfb2ace58cfd32828e05db1bd8bdafb7047bd8fb629b404e  living-icon/draft-20261013/matrix/listening/excited.gif
+c6f0fcfd81e204f4d20fa363657ca6e2493eca8af7e581fae471733eb40fc519  living-icon/draft-20261013/matrix/listening/somber-still.png
+1774f0183dd86ca2d10dbbfc6d3ae95accf86af25046d3ccdb96f248cd06b723  living-icon/draft-20261013/matrix/listening/somber.gif
+a377373d52ea675c1d62671d7e3dd788438bf11aca430739e7e984b89683ea06  living-icon/draft-20261013/matrix/listening/thrilled-still.png
+8045b9bc6d3d18004dedfd95c8713d82e872bd94d6d74cb1a2f163138305989f  living-icon/draft-20261013/matrix/listening/thrilled.gif
+620ae1ff89ed789167b0406a060d8ac1b2061d31aa5192cf999431f64e14ba65  living-icon/draft-20261013/matrix/talking/angry-still.png
+9019cdacdf681e084370e8dfc9f121a9a7ab26067860152454c0e1e148111cc8  living-icon/draft-20261013/matrix/talking/angry.gif
+5e53cf620445ed6e81fa462d589aafc8974c1d50ef91c3d675c4ce24b52b1d0f  living-icon/draft-20261013/matrix/talking/calm-still.png
+be351cab6273c8deb65482f05e30fe13a0b80370301ac42b63eb2a2dd6596642  living-icon/draft-20261013/matrix/talking/calm.gif
+2370061b79c600fe6502286656a9de9eedad19ecc523662c10bd719c13d6b271  living-icon/draft-20261013/matrix/talking/excited-still.png
+3ecc265a9334775969512426871b275f29499092315b533fb83312d4f168d10b  living-icon/draft-20261013/matrix/talking/excited.gif
+c6f0fcfd81e204f4d20fa363657ca6e2493eca8af7e581fae471733eb40fc519  living-icon/draft-20261013/matrix/talking/somber-still.png
+72b1ebfbea5b0c46934b4fbb3061aeaf3c5e5e350687d7dc0b1c3acbbc7faa90  living-icon/draft-20261013/matrix/talking/somber.gif
+a377373d52ea675c1d62671d7e3dd788438bf11aca430739e7e984b89683ea06  living-icon/draft-20261013/matrix/talking/thrilled-still.png
+f2166cdcc29e92efeba25a0a3a43d7d981a4dd12d0fcea438513249ecf169958  living-icon/draft-20261013/matrix/talking/thrilled.gif
+3110c88aee6d882ca84f1b74e9428f1b13eadbf80aff0932c1ff4a0846c65c1b  living-icon/draft-20261013/power-pod-angry-512.png
+b7ab63dd9bd052711c52db6c01799abcbf3545712b43c6101cf3781a4af627df  living-icon/draft-20261013/power-pod-angry.png
+6f3e1cee779f5b7864c2653b2474fe6f1cc904558220e68586f1ffef572f766b  living-icon/draft-20261013/power-pod-calm-512.png
+3e43ed1597b09dbaa26e8b73d2796d0e5af8a08392837b9273d6ae10a9943191  living-icon/draft-20261013/power-pod-calm.png
+3e77935216ac41b1743122c0b51e90ef513d76d6cf99776ec7bf9e1d1a69dc3f  living-icon/draft-20261013/power-pod-excited-512.png
+5ecad5ce0851c251ffd06b152d43ea3f1dcf5504ebe547e81075b95ae40a9498  living-icon/draft-20261013/power-pod-excited.png
+ecf0846bc1a9a30fe357219fd8706aa0c49e705c3e0703a08dbe2d818d3431d7  living-icon/draft-20261013/power-pod-somber-512.png
+c8b3a188e34d58e639fcd48cf839ec3de0b98c8de8dd161280a21a9483fd783c  living-icon/draft-20261013/power-pod-somber.png
+e63255bb4b73c75429cf6b90be9b2ff96364825591d2997c2313687cb57f4f8f  living-icon/draft-20261013/power-pod-thrilled-512.png
+2b1a624e85556adcd34f25b6a72fcb1cb2ef4c58c2b7299f87f4271e04ab0417  living-icon/draft-20261013/power-pod-thrilled.png
+e9d4596960c233bd2d1deb9bfe345bce1a2e70f30d97fa9f160d43089140d71e  living-icon/draft-20261013/review-sheet-512-96-48.png
+06ed9ce0f1c673eaf86ce0d36efa7de9c5d7f4ec3d1cfa215c58a8df5c1323ad  living-icon/draft-20261013/storyboard-sheet.png
+04315594a794e1c877378050be7140c625e6a9d72e7d356682b38ad8548bec18  living-icon/matrix/idle/angry.gif
+0ba0db96f1867b00a7626c091ecd046599950b2007f9c1880012515f28b82f4f  living-icon/matrix/idle/calm.gif
+7d24a5d55b729fe9df281b2ca41861450c6df7e9a352e5a35cd6d64b615a02ba  living-icon/matrix/idle/excited.gif
+3179db7445e157c2853c3382de7e34d78395b153a4fcf75ac81c8114eebd8a1c  living-icon/matrix/idle/somber.gif
+dbe86e3152d2b3fb5de4122e1862bdc7adb1d7a112061d8e65f09bb849ac6343  living-icon/matrix/idle/thrilled.gif
+04315594a794e1c877378050be7140c625e6a9d72e7d356682b38ad8548bec18  living-icon/matrix/listening/angry.gif
+0ba0db96f1867b00a7626c091ecd046599950b2007f9c1880012515f28b82f4f  living-icon/matrix/listening/calm.gif
+7d24a5d55b729fe9df281b2ca41861450c6df7e9a352e5a35cd6d64b615a02ba  living-icon/matrix/listening/excited.gif
+3179db7445e157c2853c3382de7e34d78395b153a4fcf75ac81c8114eebd8a1c  living-icon/matrix/listening/somber.gif
+dbe86e3152d2b3fb5de4122e1862bdc7adb1d7a112061d8e65f09bb849ac6343  living-icon/matrix/listening/thrilled.gif
+04315594a794e1c877378050be7140c625e6a9d72e7d356682b38ad8548bec18  living-icon/matrix/talking/angry.gif
+0ba0db96f1867b00a7626c091ecd046599950b2007f9c1880012515f28b82f4f  living-icon/matrix/talking/calm.gif
+7d24a5d55b729fe9df281b2ca41861450c6df7e9a352e5a35cd6d64b615a02ba  living-icon/matrix/talking/excited.gif
+3179db7445e157c2853c3382de7e34d78395b153a4fcf75ac81c8114eebd8a1c  living-icon/matrix/talking/somber.gif
+dbe86e3152d2b3fb5de4122e1862bdc7adb1d7a112061d8e65f09bb849ac6343  living-icon/matrix/talking/thrilled.gif
+9a38d11ba6638cb99bc0162bc4b9b72220386be09965d7fd4910cc6ffad0d7c7  living-icon/mood-state.json
+782cbe9e881f6fd7313b01ce41f2c40c8730445de6ddeaf77d02700f71b88894  living-icon/persona-profile.json
+285c0a24e26e3802ed34ee22ca5989462489cdfa4de71526a53c36064c7faa8a  living-icon/power-pod-angry.png
+901b5dbb6d73943db975a6de0f1de36cc874cd5e0b9b86fda825ec30e46424f8  living-icon/power-pod-calm.png
+d7fa291e56ec9d40b80275503e1577b6b2ab20e84743ef069d92ea62c6895184  living-icon/power-pod-excited.png
+ad0b58e8d511ce2e953925afe170c00ba3353e1b6e658f410469e706428f1595  living-icon/power-pod-somber.png
+9b31da5ef3ae61c41a6e8d4eda08c653a84a03daca8433c888f9b8cf066d7728  living-icon/power-pod-thrilled.png
+aa700d8cdacf992c9f00ef66579e0647cf63fb775e651993114e8baedf121c14  persona-profile.json
+a8f1a685f751d9a7c7f952106e730e25300dd52bac9e5481be72a8189e27bac4  softpass-power-pod-2026-09-19.json
+3cb55f0c0b58c1f767250700201c7d25adf723f9f9e8b8f6e1f5b0038fd07233  strip-pod-connection-sim-mirror-manifest-2026-12-22.txt
+f679f76990cc74a72f533492adb391696cbcb279655cf7cec469743a6ccc7e51  strip-pod-connection-sim/BAY62-MIRROR-NOTE.md
+150fc63f0d2b484d0332987119c9f792c820d5df7f9daa3f88bca616d857c28c  strip-pod-connection-sim/README.md
+4f225f7df870041b4118aacf4c8f0fcc41618a0be6cb6197586f153b91721114  strip-pod-connection-sim/bay62_state.py
+e8c0c417af4e1a3ea85ee59794e6ac7f64727b7467799aba883aea5d12c5d96b  strip-pod-connection-sim/conn_core.js
+011793fba7d2c10478d90872d104219abc48c00f55fd6a90d61e757d155c4c20  strip-pod-connection-sim/connection_protocol.py
+acbde668777c8b116d9b8fc0070b2263f097f58f408a1eb7b266b0c7ed4ddeed  strip-pod-connection-sim/connection_telemetry_schema.json
+585e7ced3f885a47e922b5f390693a55d7d806b60cc20f3a986dc5beb1cd8e1a  strip-pod-connection-sim/plant_sim/__init__.py
+d51731514b93ab672d03433492a12d4840ecf9b93c0601397eb0eae02e1280cf  strip-pod-connection-sim/plant_sim/analogs.py
+4f225f7df870041b4118aacf4c8f0fcc41618a0be6cb6197586f153b91721114  strip-pod-connection-sim/plant_sim/bay62_state.py
+1090ab3f9cb594ea7657d218940ecbc814f71952d8a30eaa59e2ab4b67a215c3  strip-pod-connection-sim/power-pod-strip-connection-sim.html
+e6906bf715552bd638bf44f334ff80eaa7d5efb57ebe8c903ebdecd050797ed5  strip-pod-connection-sim/power-pod-strip-connection-sim.template.html
+6246737e9640057709c6536b5a2cc7525c69418d83c0af65e7bf93c0252ed108  strip-pod-connection-sim/test_connection_sim.py
+b7f0895a998c98530fa863db4017b35e75d59c7e80d748c62c68030fbf170938  strip-pod-connection-sim/tools_parity_check.js
+9b22df0fa36d6d96ad2ef062e70468f293264c8eae87f96ea64fbb9871edaf5e  workbench-mirror-manifest-2026-12-21.txt
+b2564534cf742929dc05f53e08bbad42d5ea092dd321060b42ebedac956646ac  workbench/README.md
+90659c2d961fc623661d1e616e9460ca62af4ee91f8528d98e5aa6b1854ebe98  workbench/dfw_duty_cycle.py
+47ad345e4c98d4ef5f29d72ce8c9d92ae5fb38867bf2a6df4b5468ffeba7599c  workbench/dfw_summary.json
+4b1eb8ea456320a9e09a328496a9e51971cfbf55cb7c0ee458bb54a336119012  workbench/power-pod-traction-workbench.html
+6cd1bffcb4d5c65d27c3e7202904de4483d7036fec0836ebcce13819351cbb0d  workbench/power_pod_sim.py
+baca633da511bfd29d992b381b6e9e9d1558b718b946dc8435a7d775ed30ecfe  workbench/pp_core.js
+8987ab154efc36932808797437d0a8bb8c9da0434d6a1758af0553b65284ba91  workbench/telemetry_schema.json
+0d48daf9fdf4558944519108720678f7f3984c860fc867cd14096161969b0fa3  workbench/telemetry_schema.py
+dcf887d44da70d5ccd9c79e442eca88e3ff6cb474137d3936c2ac4572e1e195b  workbench/test_workbench.py
+2b0732d57a1d3c64ee5a7407dbceeb15bb27d1e22ff7397968d5c81010803864  workbench/tools_parity_check.js
+dcf3f227ee8411ceddf4833cfd4d873f2fc92d74a6bcb65544ba8ce29e058709  /workspace/agent-backups/Team/christmas-2026-cards/power-pod.md

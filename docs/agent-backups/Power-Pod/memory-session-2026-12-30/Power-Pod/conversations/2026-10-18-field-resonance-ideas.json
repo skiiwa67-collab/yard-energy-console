@@ -1,0 +1,26 @@
+{
+  "schema": "power-pod-conversation-extract/v1",
+  "date": "2026-10-18",
+  "topic": "Field resonance propulsion - quiet-program leads and crazy ideas (power slice follow-up)",
+  "requested_by": "Chris via Eve, Oct 18 7:41 AM CT",
+  "report": "/workspace/research/field-resonance-crazy-ideas.md",
+  "labels": "DOCUMENTED / INFERRED / SPECULATIVE / EST",
+  "key_leads": [
+    "Holt 1998-99 proposed ISS testbed for nonlinear field effects; no record found of it being built (INFERRED missing test)",
+    "BPP ended Oct 2002 via ASTP reorg cutting <TRL3 (DOCUMENTED); likely not black, manager kept publishing (INFERRED)",
+    "AAWSAP ended 2012 'higher priority issues' / AARO 'lack of merit'; 37 of 38 DIRDs public 2022 (DOCUMENTED)",
+    "Eagleworks moved to LSI, EmDrive refuted by TU Dresden 2021 (DOCUMENTED)",
+    "Orion killed by 1963 test ban + no NASA funding (DOCUMENTED)",
+    "Reactor-pumped lasers went quiet at ~300 W (DOCUMENTED/INFERRED lead)"
+  ],
+  "ideas_ranked": [
+    "1 High-Q resonant recycling on grid-fed torsion rig: Q~2.9e6 cuts 2.9 GW/kg to 1 kW/kg; SRF already 3e10 (SPECULATIVE coupling)",
+    "2 Beamed power: ~1.47 TW per tonne at 1 g, 15x Starshot concept per tonne (DOCUMENTED physics)",
+    "3 Orion pulsed nuclear (DOCUMENTED physics, politically blocked)",
+    "4 Pulse-and-coast needs nonlinear coupling; Z peak/avg ~3e11 (SPECULATIVE)",
+    "5 Flux-compression megagauss burst (SPECULATIVE use)",
+    "6 Nuclear-pumped lasers >7 orders short (SPECULATIVE scale-up)",
+    "7 Antimatter 58 g/hr/tonne vs <10 ng ever made, ~10 orders (SPECULATIVE)"
+  ],
+  "never_delete": true
+}

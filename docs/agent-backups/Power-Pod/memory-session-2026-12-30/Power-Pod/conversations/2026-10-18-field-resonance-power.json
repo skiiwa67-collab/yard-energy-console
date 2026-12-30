@@ -1,0 +1,19 @@
+{
+  "schema": "power-pod-conversation-extract/v1",
+  "date": "2026-10-18",
+  "topic": "Field resonance propulsion (Holt, NASA TM-80961) - power and energy storage slice",
+  "requested_by": "Chris via Eve, Oct 18 7:04 AM CT",
+  "report": "/workspace/research/field-resonance-power-storage.md",
+  "requirement": "2.9 TW per tonne at 1 g = 2.9 GW/kg (photon limit P=F*c)",
+  "key_findings": [
+    "Continuous power is the wall: space fission 2.5-6.7 W/kg = ~9 orders short; best continuous machine (RS-25, ~1.4 MW/kg EST) still ~3.3 orders short",
+    "Pulsed reaches TW peaks (Z 80 TW/100 ns, NIF 456 TW) but Z averages ~255 W EST (1 shot/day) = ~10 orders short on average",
+    "Explosive flux compression (LLNL FFT-2: 66 MJ, 10 TW, 408 kg HE) ~24 GW/kg HE EST beats requirement but single-shot, ~23 us of drive",
+    "Fuel energy not binding (fission ~127 kg/hr, D-T ~31 kg/hr per tonne EST); conversion and waste heat are (10% loss at 1500 K needs ~1 km2 radiator EST)",
+    "Batteries ~6x since 1991, 5-6 orders short on power; supercaps 12-26 kW/kg",
+    "Real breakthroughs: NIF ignition 2022 (gain 4.13 in 2025), 20 T HTS magnet 2021; no fusion net electricity yet",
+    "Hype flags: Lockheed CFR (halted by 2020), Helion target softening, solid-state at 301 Wh/kg"
+  ],
+  "biggest_gap": "~9 orders of magnitude (continuous space fission vs 2.9 GW/kg); ~10 orders on average power for pulsed facilities",
+  "never_delete": true
+}

@@ -1,0 +1,295 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://truck-electrification-network.local/power-pod/connection_telemetry_schema.json",
+  "title": "Power Pod <-> Strip Electrical combined Yard Software frame",
+  "description": "bay-telemetry/v1 (Strip Electrical) + strip_ext + Power Pod HVIL/mode audit fields, SHA-256 hash chained. soc_pct null = dash until logged.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "bay_id",
+    "state",
+    "lamp_color",
+    "watts_may_flow",
+    "pad_watts_allowed",
+    "bidirectional",
+    "skin_pv_to_modules_kw",
+    "lamp_loop",
+    "reasons",
+    "inputs",
+    "run",
+    "strip_ext",
+    "event_id",
+    "timestamp_utc",
+    "unit_id",
+    "fleet_class",
+    "hvil_ok",
+    "hitch_hop_state",
+    "operating_mode",
+    "generation",
+    "regen_active",
+    "axle2_enable",
+    "soc_pct",
+    "prev_hash",
+    "frame_hash"
+  ],
+  "properties": {
+    "contract": {
+      "type": "string",
+      "enum": [
+        "bay-telemetry/v1"
+      ]
+    },
+    "bay_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "CONDUCTING",
+        "IDLE",
+        "WORN",
+        "FAULT"
+      ]
+    },
+    "lamp_color": {
+      "type": "string",
+      "enum": [
+        "green",
+        "dim",
+        "amber",
+        "red"
+      ]
+    },
+    "watts_may_flow": {
+      "type": "boolean"
+    },
+    "pad_watts_allowed": {
+      "type": "boolean"
+    },
+    "bidirectional": {
+      "type": "boolean"
+    },
+    "skin_pv_to_modules_kw": {
+      "type": "number",
+      "minimum": 0
+    },
+    "lamp_loop": {
+      "type": "string",
+      "enum": [
+        "own non-HV loop"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "bay_id",
+        "left_foot_closed",
+        "right_foot_closed",
+        "on_seam",
+        "flooded_or_iced",
+        "wear_count",
+        "wear_threshold",
+        "fault_latched",
+        "skin_pv_kw",
+        "trailer_present"
+      ],
+      "properties": {
+        "bay_id": {
+          "type": "integer"
+        },
+        "left_foot_closed": {
+          "type": "boolean"
+        },
+        "right_foot_closed": {
+          "type": "boolean"
+        },
+        "on_seam": {
+          "type": "boolean"
+        },
+        "flooded_or_iced": {
+          "type": "boolean"
+        },
+        "wear_count": {
+          "type": "integer"
+        },
+        "wear_threshold": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fault_latched": {
+          "type": "boolean"
+        },
+        "skin_pv_kw": {
+          "type": "number",
+          "minimum": 0,
+          "description": "TEST STAND-IN / SPEC PARAM scenario input"
+        },
+        "trailer_present": {
+          "type": "boolean"
+        }
+      }
+    },
+    "run": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "conducting_bays",
+        "isolated_bays",
+        "run_alive"
+      ],
+      "properties": {
+        "conducting_bays": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "isolated_bays": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "run_alive": {
+          "type": "boolean"
+        }
+      }
+    },
+    "strip_ext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gland_moisture_ok",
+        "telescope_in",
+        "lateral_zone_ok",
+        "equalize_dir",
+        "weather_ice_flag",
+        "yard_island_flag"
+      ],
+      "properties": {
+        "gland_moisture_ok": {
+          "type": "boolean"
+        },
+        "telescope_in": {
+          "type": "integer",
+          "enum": [
+            14,
+            17,
+            19
+          ],
+          "description": "PUBLISHED ANALOG Jost travel"
+        },
+        "lateral_zone_ok": {
+          "type": "boolean"
+        },
+        "equalize_dir": {
+          "type": "string",
+          "enum": [
+            "to_trailer",
+            "to_powerpack",
+            "none"
+          ]
+        },
+        "weather_ice_flag": {
+          "type": "boolean",
+          "description": "weather, not a lamp"
+        },
+        "yard_island_flag": {
+          "type": "boolean",
+          "description": "yard verb, not a pad lamp"
+        }
+      }
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?Z$"
+    },
+    "unit_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fleet_class": {
+      "type": "string",
+      "enum": [
+        "straight_diesel",
+        "diesel_pod",
+        "bev_semi_class"
+      ]
+    },
+    "hvil_ok": {
+      "type": "boolean"
+    },
+    "hitch_hop_state": {
+      "type": "string",
+      "enum": [
+        "UNCOUPLED_SAFE",
+        "KINGPIN_LATCHED",
+        "HV_PLUG_SEATED",
+        "HVIL_CONTINUITY_OK",
+        "PRECHARGE_COMPLETE",
+        "TRACTION_READY",
+        "HVIL_OPEN_TRIP",
+        "SEQUENCE_VIOLATION",
+        "PLUG_REMOVED_HOT_FAULT",
+        "HVIL_CAPPED_OPEN"
+      ]
+    },
+    "operating_mode": {
+      "type": "string",
+      "enum": [
+        "DROPPED_TRAILER_DOCK",
+        "HITCHED_AT_DOCK",
+        "ROAD_PROPEL_REGEN"
+      ]
+    },
+    "generation": {
+      "type": "string",
+      "enum": [
+        "GEN1_MANUAL",
+        "GEN2_AUTO_MATE"
+      ]
+    },
+    "regen_active": {
+      "type": "boolean",
+      "description": "road regen into trailer modules; never dock charge"
+    },
+    "axle2_enable": {
+      "type": "boolean"
+    },
+    "soc_pct": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100,
+      "description": "null until a real BMS/module log frame arrives; display as —"
+    },
+    "prev_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "frame_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source": {
+      "type": "string"
+    }
+  }
+}

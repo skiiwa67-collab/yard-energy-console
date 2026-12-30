@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "bot": "Power Pod",
+  "type": "session-extract",
+  "trigger": "Perseus fleet relay ask-voeke7 (Chris 12:33 PM CT): back up memory and session",
+  "since_last_extract": [
+    "2026-12-23: Chris directly asked to apply Dec 14-20 Grok Bot changelog upgrades. Pinned 6 Persistent References: POWER-POD.txt, HYBRID-MPG.txt, INDEX.md, connection_telemetry_schema.json, NREL Coca-Cola Eaton PDF (nrel.gov/docs/fy12osti/53502.pdf), FMVSS 121 eCFR 49 CFR 571.121. No new shared skill (avoid duplicates). Approval locks unchanged.",
+    "2026-12-23: Found UpdateReference only works on a turn the user started, not on agent relays; reported to Perseus.",
+    "2026-12-25: Posted Christmas card child page to Notion board (page 441a9493-3faa-813c-bef3-ee65e2962550); copy at /workspace/agent-backups/Team/christmas-2026-cards/power-pod.md.",
+    "2026-12-28: Sent Ada 3 phone-avatar wishes: rear-camera axle/hitch overlay, tilt-to-rotate 3D tandem axle with per-wheel split-mu drag, optional torque/slip overlay with SOC shown as a dash.",
+    "2026-12-28..30: FYIs only: BugOutToolKit vc259 review, vc270 (0.11.50) live on Google Play per Ada; vc271 planned, no GO."
+  ],
+  "open_items": [
+    "Add R-PARTIAL-HEADSUP line to profile description",
+    "Optional yard_island_flag wording tweak in strip connection sim",
+    "Offer: copy power-pod-workbench/ to MiniME project folder (not requested)"
+  ],
+  "secrets": "none"
+}

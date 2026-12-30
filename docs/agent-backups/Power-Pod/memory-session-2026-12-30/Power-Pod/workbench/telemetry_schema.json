@@ -1,0 +1,139 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://truck-electrification-network.local/power-pod/telemetry_schema.json",
+  "title": "Power Pod -> Yard Software telemetry frame",
+  "description": "Tamper-evident event frame. soc_pct null means no BMS/module log frame yet (display as dash).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "timestamp_utc",
+    "unit_id",
+    "fleet_class",
+    "axle2_left_torque_lbft",
+    "axle2_right_torque_lbft",
+    "axle2_left_slip_ratio",
+    "axle2_right_slip_ratio",
+    "yaw_rate_deg_s",
+    "control_loop_hz",
+    "surface_mu_est_left",
+    "surface_mu_est_right",
+    "soc_pct",
+    "hvil_ok",
+    "regen_active",
+    "prev_hash",
+    "frame_hash"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?Z$"
+    },
+    "unit_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fleet_class": {
+      "type": "string",
+      "enum": [
+        "straight_diesel",
+        "diesel_pod",
+        "bev_semi_class"
+      ]
+    },
+    "axle2_left_torque_lbft": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Axle 2 left wheel torque, lb-ft; negative = braking/regen"
+    },
+    "axle2_right_torque_lbft": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "axle2_left_slip_ratio": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": -1.5,
+      "maximum": 1.5
+    },
+    "axle2_right_slip_ratio": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": -1.5,
+      "maximum": 1.5
+    },
+    "yaw_rate_deg_s": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "control_loop_hz": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "surface_mu_est_left": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1.5
+    },
+    "surface_mu_est_right": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1.5
+    },
+    "soc_pct": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100,
+      "default": null,
+      "description": "null until a real BMS/module log frame arrives; display as —"
+    },
+    "hvil_ok": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "default": null
+    },
+    "regen_active": {
+      "type": "boolean"
+    },
+    "prev_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "frame_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source": {
+      "type": "string",
+      "description": "optional provenance label, e.g. SIM (not a vehicle log)"
+    }
+  }
+}
