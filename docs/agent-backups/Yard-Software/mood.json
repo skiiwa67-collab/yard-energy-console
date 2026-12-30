@@ -1,0 +1,14 @@
+{
+  "agent": "yard-software",
+  "mood": "calm",
+  "voice_state": "idle",
+  "updated_at": "2026-10-13T11:48:57+00:00",
+  "gif_path": "/workspace/living-icon/agents/yard-software/icon/yard-calm.png",
+  "since": "2026-10-13T11:48:57+00:00",
+  "ask_id": null,
+  "bot": null,
+  "source": "restore",
+  "stateModel": "matrix",
+  "hold_until": null,
+  "revert_to": null
+}

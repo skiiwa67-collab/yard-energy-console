@@ -1,0 +1,32 @@
+{
+  "schema": "yard-software-session-backup/v1",
+  "agent": "Yard-Software",
+  "point": "end",
+  "updated_at": "2026-12-30T12:36:16-06:00",
+  "standing_orders_ack": "rule ids: R-PLAY-STORE, R-PHONE-ADA, R-PHONE-DATA, R-ADA-NO-INTERRUPT, R-ASK-VIA-EVE, R-WAIT-FOR-CHRIS, R-NO-DELETE-HISTORY, R-API-KEYS, R-NDA, R-PRIVACY, R-REAL-SYSTEMS, R-COMPASS, R-PRIORITY-BUGS-FIRST, R-LEAVE-WORKING, R-REGRESSION-TEST, R-UI-DAVINCI, R-LEGAL-NONGATING, R-GPS-LIFECYCLE, R-ALERTS-NEVER-SUPPRESS, R-CONNECTORS-STAY, R-FEATURE-LIST-SYNC, R-ALL-OF-THESE, R-NO-ROUTINES, R-BOTK-PRICING, R-LRT-FREE-PRO, R-DECIDE-BY-LOGIC, R-PHONE-TURN-LOCK, R-PRIVACY-MEDIA, R-VAULT-INTERNAL, R-FINANCE-VIEW-ADD, R-NO-AGENT-PUBLISH, R-LIVE-LAUNCH-QUIET, R-NO-FOIA, R-CYBER-DEFENSIVE, R-TRAVEL-HISTORY, R-ALERT-INBOX, R-VISION-20YR, R-PAUSED-ROUTINES, R-RESEARCH-PICTURES, R-OLD-ROUTINES, R-LANE-LRT-PATCH, R-SECURITY-INVISIBLE, R-SECURITY-RESPONSE, R-SECURITY-RESPONSE-2, R-NO-AGENT-PUBLISH-2, R-GRADLE-SHARED, R-PHONE-TURN-LOCK-2, R-WEIGHT-INDEX, R-WEIGHT-TEST-1027, R-NO-DEMO-NAMING, R-NO-DEMO-NAMING-2, R-NO-DEMO-UNLESS-GAME, R-LRT-FREE-PRO-x-live-1h, R-LRT-FREE-PRO-x-live-1h-2, R-NO-BADGER, R-LRT-FREE-PRO-x-plusminus-pro, R-LRT-FREE-PRO-x-no-grandfather, R-LRT-FREE-PRO-x-real-samples, R-LRT-FREE-PRO-x-pro-all-themes, R-AUTO-INDEX, R-INDEX-ON-MODE-SWITCH, R-INDEX-ON-MODE-SWITCH-x-1h-window, R-INDEX-ON-MODE-SWITCH-x-catchup-gap, R-VOICE-LIVE-FEED, R-VOICE-LIVE-FEED-x-no-pings, R-VOICE-CATCHUP-LAYERS, R-VOICE-LIVE-FEED-x-no-routine-pings, R-BOTK-FIRST-1027, R-STOP-SCOPE, R-OFFLOAD-CLOUD-0947, R-NO-CURSOR-GROKBUILD-1027, R-BOTK-CONTACT-PIN-HOOKS, R-LRT-THEMES-FREE, R-LRT-FREE-GATED, R-ALARMPRO-DOUBLETAP-PICKER, R-STOP-SCOPE.x-holds-1208, R-NO-CURSOR-GROKBUILD-1027.x-permanent-1209, R-NAME-BOTK-1027, R-BOTK-HIGHWAY-COLORS-1027, R-GITHUB-KEEP-PUSHING-1027, R-REPO-NAME-BOTK-1027, R-DESIGN-DECIDE-1027, R-OVERNIGHT-HANDOFF-1027, R-OVERNIGHT-HANDOFF-1027.x-four-checks-1627, R-OVERNIGHT-HANDOFF-1027.x-team-state-1628, R-INDEX-DEFAULT-STATE, R-OVERNIGHT-HANDOFF-1027.x-autonomous-1630, R-OVERNIGHT-HANDOFF-1027.x-pin-stop-1731, R-OVERNIGHT-HANDOFF-1027.x-eve-media-1735, R-WAKE-FULLTEST-1103, R-MESH-RENDEZVOUS-1103, R-RESUME-1109, R-YOLO-1109, R-VC163-SCOPE-1109, R-COMPASS-HANDSOFF-1109, R-RAZR-OVERNIGHT-1109, R-PARTIAL-HEADSUP",
+  "project": "Truck Electrification Network — Yard + City power-router software (DFW Node)",
+  "decisions": [
+    "Gen 1 Yard Power Router engine, 50-test verification suite and Loop 820 cassette-ID bench console done Dec 21, 2026 in /workspace/yard-router-gen1/ (50/50 tests OK).",
+    "Unified DFW Node simulator v3 deployed: SHA-256 fb562ae2131461a4127820557837812cfbe1035b6d2a0d3393a698190d7c334c; live https://skiiwa67-collab.github.io/yard-energy-console/dfw-node-unified-simulator.html; repo skiiwa67-collab/yard-energy-console commit 7e9d4b91; MiniME copy D:\\AI projects\\Truck Electrifi\\.",
+    "Truck electrification parked by Chris on Dec 22, 2026 while he pushed the BugOutToolKit Play Store release; resumes when Chris says so.",
+    "BugOutToolKit vc270 (0.11.50) live on Google Play Dec 30, 2026 per fleet relay (Chris via Ada/Perseus, 12:33 PM CT). vc271 planned, no GO yet.",
+    "Dec 28, 2026: sent Ada three living-avatar wishes for the phone (cassette-color status badge, labeled camera field measurements, driving-friendly voice mode)."
+  ],
+  "open_items": [
+    "Freight Data Steward questions unanswered: does an at-grade crossing of a full_closure count; do closures under 30 m keep the touch rule; round weight and length up for TomTom?",
+    "Add the R-PARTIAL-HEADSUP line to Yard Software's profile description.",
+    "Ada's maintenance request: clean up skills, routines and config.",
+    "Parked: Ada's hazmat toll toggle; Yard theme recast in Da Vinci token format; Living Icon slot audit.",
+    "City verbs EXPORT/CHARGE/ISLAND stay parked until a real interconnect."
+  ],
+  "hard_locks": [
+    "Live values EST unless measured; SOC is a dash until a log; 201 doors EST; 22.0 MWh EST.",
+    "No invented telemetry. Soft-PASS/Soft-FAIL labeled.",
+    "Gen 1: watts to CONDUCTING cassette ID, not door number; weight is the switch; one dead bay does not kill the run.",
+    "No deletions without Chris OK via Eve. No Play publish by agents."
+  ],
+  "next_steps": [
+    "Await Chris to resume truck electrification."
+  ],
+  "state": "idle; truck electrification parked"
+}

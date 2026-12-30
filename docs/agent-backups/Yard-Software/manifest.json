@@ -1,0 +1,41 @@
+{
+  "schema": "skill-script-mirror-manifest/v1",
+  "agent": "Yard-Software",
+  "point": "end",
+  "date": "2026-12-30",
+  "created_at": "2026-12-30T12:36:16-06:00",
+  "files": [
+    {
+      "name": "session-end-2026-12-30.json",
+      "staged": "/workspace/agent-backups/_mirror-staging/Yard-Software/end-2026-12-30/session-end-2026-12-30.json",
+      "sha256": "3e4a9e17827c5f5951560525cc22bb45a67e9e6a5c3382534d0ed6e0b96116ef",
+      "bytes": 4414
+    },
+    {
+      "name": "index.json",
+      "staged": "/workspace/agent-backups/_mirror-staging/Yard-Software/end-2026-12-30/index.json",
+      "sha256": "0f23a6704ed0a8e72a1719a65dd68529f50317d706b3d391f9109dadd994a6c1",
+      "bytes": 3298
+    }
+  ],
+  "mirrors": {
+    "google_drive": {
+      "folder": "(agent's Google Drive backup folder)",
+      "how": "agent uploads with the Drive connector"
+    },
+    "github": {
+      "path": "docs/agent-backups/Yard-Software/",
+      "how": "project repo; a push needs Chris's approval, agents don't push themselves"
+    },
+    "notion": {
+      "page": "Agent Backups > Yard-Software",
+      "how": "agent adds the signal to the bot's Notion subpage; on failure record notion: pending"
+    },
+    "dropbox": {
+      "path": "/Grok-Agent-Backups/Yard-Software/",
+      "how": "agent uploads with the Dropbox connector; best-effort: mirror to Dropbox when reachable; if not, note the miss and continue (a Dropbox miss is not a partial-failure HEADS-UP and does not block the other destinations)"
+    }
+  },
+  "dropbox": "staged (best-effort)",
+  "status": "prepared; connector uploads pending (agent)"
+}

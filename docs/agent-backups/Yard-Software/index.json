@@ -1,0 +1,84 @@
+{
+ "schema": "context-index/v1",
+ "bot": "Yard Software",
+ "updated": "2026-12-21T19:02-06:00",
+ "role": "Yard + city power-router software; BugOutToolKit trucker routing rules (hazmat, closures, arrival gate) with FDS.",
+ "standing_rules": [
+  "R-DECIDE-BY-LOGIC",
+  "R-REAL-SYSTEMS-NO-FAKES",
+  "R-NO-DELETE-WITHOUT-OK",
+  "R-NO-PLAY-PUBLISH",
+  "R-BUGFIX-FIRST",
+  "R-LEAVE-WORKING-ALONE",
+  "R-REGRESS-AFFECTED-SYSTEMS",
+  "R-WEIGHT-INDEX",
+  "R-AUTO-INDEX",
+  "R-INDEX-ON-MODE-SWITCH",
+  "R-VOICE-LIVE-FEED-x-no-routine-pings",
+  "R-NO-DEMO-NAMING",
+  "R-NO-CURSOR-GROKBUILD-1027",
+  "R-NO-CURSOR-GROKBUILD-PERMANENT (Chris 12:09 PM CT via Eve; builds/tests only on Android Studio on MiniME + Ada's emulators)",
+  "R-NAME-BugOutToolKit (Chris 12:11 PM CT via Eve: one word, B O T K capitalized, everywhere)"
+ ],
+ "topics": [
+  {
+   "id": "t-hazmat",
+   "title": "Hazmat routing rules",
+   "status": "active",
+   "last_decision": "v1.3 toll-avoid toggle passes on all hazmat TX pairs; hazmat-forces-toll fallback tested with SYNTHETIC cases only (0 real in ~3,300 pairs); spec sent to Ada as held",
+   "open_items": [
+    "Ada builds toll toggle when un-held"
+   ],
+   "detail": "/workspace/bugout-research/plan-2026-10-24/yard-hazmat.md#v1.3 change (Oct 27, 2026, 6:16 AM CT, Yard Software)",
+   "updated": "2026-10-27T12:08-05:00"
+  },
+  {
+   "id": "t-closures",
+   "title": "Road closures (exclude_polygons)",
+   "status": "active",
+   "last_decision": "8A clearance check done (FDS 49/49, regression 12/12); calls 1-5 confirmed; TomTom height now rounds UP (4.12 m), never under the truck's height",
+   "open_items": [
+    "FDS: round-up fix + 4.112 m test",
+    "8B Austin 30 m crossing + duplicate merge",
+    "8C one shared exit rule"
+   ],
+   "detail": "/workspace/bugout-research/plan-2026-10-24/freight-closures.md#Yard Software decisions (Oct 24, 2026, 3:05 AM CT)",
+   "updated": "2026-10-27T12:15-05:00"
+  },
+  {
+   "id": "t-arrival",
+   "title": "Arrival gate",
+   "status": "done",
+   "last_decision": "v1.1 signed off: 23/23 sites, 0/19,445 drive-by fixes",
+   "open_items": [],
+   "detail": "/workspace/bugout-research/plan-2026-10-24/freight-arrival-gate.md#Yard Software decisions (Oct 24, 2:10 AM CT)",
+   "updated": "2026-10-24T07:36-05:00"
+  },
+  {
+   "id": "t-router",
+   "title": "Yard + city power-router spec",
+   "status": "active",
+   "last_decision": "Gen 1 Yard Power Router engine, 50-test verification suite, and Loop 820 cassette-ID bench console built in /workspace/yard-router-gen1; all ROUTER-SPEC hard locks tested",
+   "open_items": [
+    "City verbs parked until real interconnect",
+    "Ready for Chris review"
+   ],
+   "detail": "/workspace/agent-backups/Yard-Software/GEN1-ROUTER-BUILD-2026-12-21.md#Gen 1 router build (Dec 21, 2026, ~7:00 PM CT, Yard Software)",
+   "updated": "2026-12-21T19:02-06:00"
+  },
+  {
+   "id": "t-theme",
+   "title": "Yard BugOutToolKit theme",
+   "status": "parked",
+   "last_decision": "Trucker theme approved",
+   "open_items": [
+    "Recast in Da Vinci token format when template arrives",
+    "Living Icon slot audit after Ada fix"
+   ],
+   "detail": "/workspace/living-icon/agents/yard-software/personality.json#theme",
+   "updated": "2026-10-21T00:00-05:00",
+   "time_note": "date only"
+  }
+ ],
+ "inbox_pending": []
+}
