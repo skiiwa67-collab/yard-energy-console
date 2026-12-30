@@ -1,0 +1,82 @@
+{
+  "schema": "strip-electrical-backup-manifest/v1",
+  "bot": "Strip-Electrical",
+  "date": "2026-12-30",
+  "purpose": "Memory + session backup requested by Chris Dec 30, 2026 12:33 PM CT. Written before upload.",
+  "note": "index.json and POINTERS.md inside this folder are pre-update snapshots. The updated copies are index.updated-2026-12-30.json and POINTERS.updated-2026-12-30.md. conversations-2026-12-30-memory-backup.json is the conversations/ extract. Manifest does not hash itself.",
+  "files": [
+    {
+      "name": "GEN1-PAD-SPEC.md",
+      "bytes": 7914,
+      "sha256": "0f0444c7f47e1fe20dfa29f464dd880e2c91ec1ac0adb1c5f5d01adc343a46a9"
+    },
+    {
+      "name": "POINTERS.md",
+      "bytes": 1370,
+      "sha256": "f85907bb9ad976311d195256c2b61e6267c367849a7566be2cde6cbfa84a862f"
+    },
+    {
+      "name": "POINTERS.updated-2026-12-30.md",
+      "bytes": 2018,
+      "sha256": "39f0b8a6005bba5aa97ceef009e5197cf9b71a8e5c52226e8a106285c78f4de0"
+    },
+    {
+      "name": "conversations-2026-12-30-memory-backup.json",
+      "bytes": 2408,
+      "sha256": "da153e4f60d45ed4bf48ad17d0173970d609fe995fe6e24fc93fa2c2899294ed"
+    },
+    {
+      "name": "index.json",
+      "bytes": 11320,
+      "sha256": "08f70d4f2bf81e49a1ba76c0f5b34da924f1bf49c9811cee4b6bcd536910bcc2"
+    },
+    {
+      "name": "index.updated-2026-12-30.json",
+      "bytes": 12500,
+      "sha256": "a5fe572e371345a3572709a498a2125bf0fd06d6e73e0377f68d77364a81db79"
+    },
+    {
+      "name": "memory-snapshot-2026-12-30.json",
+      "bytes": 35079,
+      "sha256": "216d340fa569b17d98e11b1f104ee556e51a1ff27a2a203c42bbeeb50b5e69e7"
+    },
+    {
+      "name": "persona-profile.json",
+      "bytes": 1420,
+      "sha256": "7a1e520ed8ab01f30e255fa8fbb6eee102132c7c03225347beab8117e4f88582"
+    },
+    {
+      "name": "project-context.json",
+      "bytes": 1332,
+      "sha256": "9f627021d9f514764ae61f6afee6eb8332262b65c1c383c3d7ddf7715e129945"
+    },
+    {
+      "name": "session-extract-2026-12-30.json",
+      "bytes": 2408,
+      "sha256": "da153e4f60d45ed4bf48ad17d0173970d609fe995fe6e24fc93fa2c2899294ed"
+    }
+  ],
+  "destinations": {
+    "box": {
+      "status": "written",
+      "path": "/workspace/agent-backups/Strip-Electrical/memory-session-2026-12-30/"
+    },
+    "github": {
+      "status": "pending",
+      "target": "skiiwa67-collab/yard-energy-console docs/agent-backups/Strip-Electrical/memory-session-2026-12-30/ (main)"
+    },
+    "google_drive": {
+      "status": "pending",
+      "target": "Strip-Electrical folder 13rwr5x2qdXAqxmdxa0Qwnu-PhmTaMiPj / memory-session-2026-12-30"
+    },
+    "notion": {
+      "status": "pending",
+      "target": "child page under 3f8a94933faa8183be27c483cf6d66c5"
+    },
+    "dropbox": {
+      "status": "pending",
+      "target": "/Grok-Agent-Backups/Strip-Electrical/memory-session-2026-12-30/"
+    }
+  },
+  "rules": "No secrets. Nothing deleted. No force-push. Existing remote files left alone."
+}

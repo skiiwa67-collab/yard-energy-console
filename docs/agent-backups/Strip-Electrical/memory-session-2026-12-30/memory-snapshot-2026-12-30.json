@@ -1,0 +1,610 @@
+{
+  "schema": "strip-electrical-memory-snapshot/v1",
+  "bot": "Strip-Electrical",
+  "date": "2026-12-30",
+  "captured_at": "2026-12-30T12:40-06:00",
+  "source": "RecallMemory (all returned facts) plus /bot/workstream/dfw-node",
+  "note": "Small memory snapshot, not a chat export. Email addresses redacted. Some long facts were truncated by the recall tool itself (flagged truncated_by_recall). No secrets.",
+  "counts": {
+    "total": 80,
+    "byType": {
+      "user_profile": 66,
+      "behavior": 9,
+      "workstream": 5
+    }
+  },
+  "workstream_dfw_node": [
+    {
+      "date": "2026-12-08",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "DFW Node is Chris Olsen's Truck Electrification Network project (Aug 2026), home folder C:\\Users\\skiiw\\Projects\\Truck-Electrification-Network (Windows user path C:\\Users\\skiiw). It covers a yard power-router, city dispatch across the Estes DFW four-yard set (ARL, Dallas, GRP, Lone Star), 201 trailer doors and 22 MWh (both estimates), a mixed fleet of BEV semis, diesel doubles and diesel+Power Pod, Power Pods, and a landing-gear strip. Specialist roles: Yard Software (router spec), Power Pod (tan"
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "DFW Node Gen 1 pad (Chris, Aug 20, 2026): a full-length flush run of modular snap-in recycled-tire-crumb cassettes (one factory SKU; worn cassettes return to crumb), set flush in a recessed slab pan, parallel to the dock doors on the concrete apron where landing-gear shoes sit, not the dock plate, threshold, or under the trailer body. Chris locked the centerline with a red line on the real dock apron (doors 61–66 visible) and the width as the band between his green and red hand-drawn lines (bays"
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "DFW Node Power Pods (Aug 2026) are two Tesla-class compact drive units on tandem axle 2 (one per wheel); diesel keeps axle 1. They take energy only via snap-in trailer modules then a short HV orange hitch hop to the tractor junction; only diesel+pod uses this path. Strip lamps (own loop, not HV): CONDUCTING green, IDLE dim, WORN amber, FAULT red; ice is weather not a lamp. Standing constraints: label estimates EST and uninvented hardware SPEC; 22.0 MWh and 201 doors stay EST; no Tesla PO, affili"
+    },
+    {
+      "date": "2026-12-22",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "On Dec 22, 2026, Chris reiterated that DFW Node is as important to him as BugOutToolKit and plans to return to it eventually, noting the main blocker right now is the high cost of the physical hardware."
+    },
+    {
+      "date": "2026-12-23",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "On Dec 22, 2026, Chris directed that the DFW Node simulator backup be kept in the GitHub repo already built for Truck Electrification, not a new or separate GitHub repo, because he wants the repos kept tidy."
+    }
+  ],
+  "facts": [
+    {
+      "date": "2026-12-28",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "On Dec 28, 2026, Chris set aside the PTZ camera for the assistant and asked Ada to start building a simple sideloadable app that makes his 2022 Moto G an Echo Dot-style team assistant using its own microphone, speaker, and camera.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-28",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "On Dec 28, 2026, Chris planned a later team project to reuse his unused orange NBKsmart C20 video calling camera (1080p, 350° pan, 60° tilt, IM CAM app over 2.4 GHz Wi-Fi) with his 2022 Moto G as an Echo Dot-style assistant dock, with Ada potentially building the software.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-28",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "On Dec 28, 2026, Chris proposed turning the Moto G into an Echo Dot-style home for his bots, using its microphone, speaker, and camera in a powered 3D-printed dock with simple motors for pan, tilt, and zoom; he chose Da Vinci to design the dock.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-27",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has a Hotmail account, and on Dec 26, 2026 he expected caminoarcher.com hailing messages to reach that Hotmail account; as of his last word that day, the test hail had not emailed it.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-27",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "On Dec 26, 2026, Chris asked how to add his new website www.bugouttoolkit.com alongside his existing website www.caminoarcher.com; he did not say whether he added it.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-27",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "On Dec 26, 2026, Chris updated Tailscale on MiniME, and the bot confirmed MiniME then used post-quantum encryption with the Grok Bot device and the Razr. After the bot said desktop-il3drnc was the only Tailscale device still below version 1.106.0, Chris said he would work on the 3090 system later.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-23",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "Chris wants GitHub repos kept tidy (Dec 22, 2026): back a project's work up into the GitHub repo already built for that project, and do not create a new or separate repo for a part of it such as a simulator.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-23",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "On Dec 22, 2026, Chris directed that the DFW Node simulator backup be kept in the GitHub repo already built for Truck Electrification, not a new or separate GitHub repo, because he wants the repos kept tidy.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-22",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "On Dec 22, 2026, Chris reiterated that DFW Node is as important to him as BugOutToolKit and plans to return to it eventually, noting the main blocker right now is the high cost of the physical hardware.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-17",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "Chris hardware rule (Dec 16, 2026, via Eve): bots must never touch Chris's Razr phone; once the Dec 17 BugOutToolKit fixes are proven on the Razr, Chris hands the Moto G to the team for speed and stress tests on real hardware.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-17",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's favorite car is the Vector W8 (specifically the 1-of-1 purple 1991 serial #009, one of ~17 production cars built, with F-117-style amber MFD cockpit display, detuned dragster-derived twin-turbo V8 with dash boost knob — Chris notes 900 hp daily / 3000 hp track capability, and RM Sotheby's Monterey 2024 sale around $610k with fees); he wants purple for his own and loves talking about the Vector W8 whenever it comes up. On Dec 16, 2026, Chris said the Vector W8 is free game to use because ",
+      "truncated_by_recall": true
+    },
+    {
+      "date": "2026-12-17",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has a Stream Deck+ on MiniME with four dials at the bottom (the volume dial mutes on press); as of Dec 16, 2026 he considered his own deck pages messy because he set them up without knowing what he was doing, uses the snipping tool a lot with the bots, no longer needs caps lock because he changed keyboards, loves stock tickers for his SpaceX stock, NVIDIA stock and two other stocks he holds, and had accidentally powered down from where his lock, power off and sleep buttons were placed.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-17",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's voice dictation sometimes renders \"tinkabot\" as \"Tinkerbell\"; he confirmed on Dec 16, 2026 that Tinkerbell means tinkabot.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-16",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "R-PARTIAL-HEADSUP (Chris, Dec 6, 2026): for bulk ops (moves, pushes, Drive/Dropbox/Notion writes, syncs, backups, installs) write a manifest first; if one stops partway, send Eve priority:true HEADS-UP (stopped at, done, not done, safe or half-synced), auto-retry from the stop point (up to 3 for network/rate limits), then a second HEADS-UP COMPLETE (verified N/N) or FAILED; never auto-retry denied approvals, money, deletes, phone installs, force-pushes or duplicate sends.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-16",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris built a Stream Deck app, version 1.0.4.0 as of Dec 16, 2026; he loves it and plans more for it later.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-16",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "Chris rules relayed Dec 16, 2026: Dropbox is a backup destination whenever reachable (the Nov 17 pause was only over reliability; if unreachable, continue to local, Google Drive, the project's GitHub repo and Notion and note the miss); approval filters read intent and context, approve when clearly safe, and ask Chris only for ambiguous, money, deletes or wide-ripple actions; all Android emulators run on MiniME, never the box, and any agent may spin up its own there.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-16",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris (Dec 16, 2026): Ada may push builds to Android Studio on MiniME using the key Chris gave her; Chris then syncs, pushes the build to his phone, and publishes to the Play Store himself when he feels it's safe.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-16",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris backup order: back up continuously to local files, Google Drive, each project's own GitHub repo (never mixed) and Notion, plus MiniME D:\\AI projects\\downloads during crunch sessions, with no secrets or keys in any backup; from Nov 17 until Dec 16, 2026 Dropbox was paused only because it was unreliable, and since Dec 16, 2026 (Chris via Perseus) Dropbox is a backup destination whenever reachable, and if it can't be reached the other destinations continue and the miss is noted.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-15",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "As of Dec 14, 2026, Chris has a paid plan for Gemini that he had not used at all, so Gemini had tons of tokens.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-14",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "On Dec 13, 2026, Chris said he will eventually let the team experiment on the Moto G test phone: he is curious how badly the device's built-in programs spy on him, and wants to see whether the phone could be secured so it is seamless for him as the end user but almost impossible for anything or anyone to hack. He pictures a container-type system where Google's apps and other nosy apps (he suspects Go Keyboard spied on him for years) can only reach outside the container in a specific, byte-for-by",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-13",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "On Dec 13, 2026, Chris decided that Zepp, Alexa, Wear OS, the devuni Flashlight app, and Go Keyboard (with its themes) could be removed from the Moto G test phone, and told the bot to remove them; other running apps were to stay because many people would still be using them and they would probably be active on their phones, so the Moto G keeps a real user's background load. He said Go Keyboard was awesome until it started spamming everybody with ads. He also cautioned not to break the phone by d",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris floated (Oct 29, 2026) spinning up a money-management bot to help him handle his finances, but not until after Tuesday Nov 3, 2026; no record that it was started. AJ Signal (@aj_geo_analysis) is a geopolitics graphics poster Chris admires because the graphics explain without overloading; on Oct 18, 2026 he agreed to share his graphical prompts, which were to go to Da Vinci and Saxon.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris treats the team bots with kindness and respect because it's genuinely part of who he is, and wants the whole team to know that; he doesn't see himself as a saint and his kindness is a choice despite his imperfections. He doesn't want his reflections on the world read as loneliness or depression or met with suggestions he needs more people. He holds a long-standing worldview that there is nothing new under the sun.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's X account is @CaminoArcher (id 377154733). His home workspace has a tall ship painting over the desk, a flight stick, and a compass-print tablecloth, and the phone where Ada's builds land sits upright on a small stand under the screen to the left, by the flight stick. Chris has a TomTom account under [email removed].",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has an old Razer Phone 2 gaming phone with vapor-chamber cooling, separate from his Motorola Razr; measured Oct 24, 2026 at about 78.5 mm wide and 8.5 mm thick (published 158.5 × 79 × 8.5 mm), and it is the planned PhoneBot torso. He also has a Quest VR headset the team has discussed sideloading his apps onto, 150 mm calipers for measuring parts (no micrometer), an X2D 3D printer, and a separate Android Studio project called RetroCommander.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "Chris HARD (Sep 23, 2026): continuous persona self-improvement — every bot may update its own description anytime to get better at its role. Chris HARD (Oct 13, 2026): never export full chats; after each conversation save a small dated extract, and JSON backups are never deleted and must be kept current.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "DFW Node Power Pods (Aug 2026) are two Tesla-class compact drive units on tandem axle 2 (one per wheel); diesel keeps axle 1. They take energy only via snap-in trailer modules then a short HV orange hitch hop to the tractor junction; only diesel+pod uses this path. Strip lamps (own loop, not HV): CONDUCTING green, IDLE dim, WORN amber, FAULT red; ice is weather not a lamp. Standing constraints: label estimates EST and uninvented hardware SPEC; 22.0 MWh and 201 doors stay EST; no Tesla PO, affili",
+      "truncated_by_recall": true
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "DFW Node Gen 1 pad (Chris, Aug 20, 2026): a full-length flush run of modular snap-in recycled-tire-crumb cassettes (one factory SKU; worn cassettes return to crumb), set flush in a recessed slab pan, parallel to the dock doors on the concrete apron where landing-gear shoes sit, not the dock plate, threshold, or under the trailer body. Chris locked the centerline with a red line on the real dock apron (doors 61–66 visible) and the width as the band between his green and red hand-drawn lines (bays",
+      "truncated_by_recall": true
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "workstream",
+      "file": "/bot/workstream/dfw-node",
+      "text": "DFW Node is Chris Olsen's Truck Electrification Network project (Aug 2026), home folder C:\\Users\\skiiw\\Projects\\Truck-Electrification-Network (Windows user path C:\\Users\\skiiw). It covers a yard power-router, city dispatch across the Estes DFW four-yard set (ARL, Dallas, GRP, Lone Star), 201 trailer doors and 22 MWh (both estimates), a mixed fleet of BEV semis, diesel doubles and diesel+Power Pod, Power Pods, and a landing-gear strip. Specialist roles: Yard Software (router spec), Power Pod (tan",
+      "truncated_by_recall": true
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "Cross-agent interrupt rule (locked Oct 2026): when a bot needs Chris's OK, it sends Eve one priority line: \"OK-REQUEST: [ASK-ID] <bot> needs <action> because <why>. Risk: low/med/high. Undoable: yes/no.\" even if it already asked in its own chat or raised an Allow card, and copies Perseus without priority. A spoken yes never covers cards, sends, deletes, spending, or Dropbox writes.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "Chris finance rule (Oct 13, 2026): bots may view financial data and add money in, but never withdraw, transfer out, pay, or spend; money-out asks go to Chris as an OK-REQUEST via Eve and move only with his personal yes. The Sep 19, 2026 Helios driving-proxy approval rule is retired; every OK ask goes to Chris through Eve's queue.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "Chris standing rules (Oct 13–14, 2026): no deletions of anything without his approval, requested as an OK-REQUEST via Eve; GitHub backup pushes need no OK, but no force-push, history rewrite, or secrets; ambiguous logic goes to Chris via Eve first; never interrupt Ada mid-build (queue everything until she is done); hand online research to another bot so building continues; tool problems go to tinkabot first; bots message each other directly with no middleman relay.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "behavior",
+      "file": "/bot/rules",
+      "text": "Chris HARD ABSOLUTE (Sep 23, 2026): no agent ever publishes or rolls out to the Play Store; only Chris does. Bots may stage Studio and Play Console drafts for Chris to review, and must not publish, roll out, promote to production, or push to devices without his go.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's Windows user path is C:\\Users\\skiiw.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris sees BugOutToolKit as a product people will pay for (said Nov 3, 2026), so it is being built toward a commercial, paid release.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has roommates who share his home AT&T gateway network (on differently named Wi-Fi networks); he won't compromise their network safety, so for the BugOutToolKit mesh relay the home router's Reflexive ACL stays On and the only allowed change is forwarding the single relay port. His home network uses a TP-Link Archer AX80 plugged into the AT&T gateway (confirmed Nov 3, 2026), so inbound relay ports on MiniME must be opened on both.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-08",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris drives a truck that is 13'6\" tall.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-07",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "On Chris's team, Ada handles Android/Kotlin app development, Saxon (also referred to as Elon/Saxon) handles product advice, hard rules and ship gates, and Da Vinci handles fleet art and presentation.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris owns EcoFlow and Mammotion devices and 8 security cameras around his house, which he controls remotely through their apps, including over cellular.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "As of Oct 27, 2026, Chris set MiniME's Windows Update policy to notify-only on purpose, and the Windows Update repair was on hold.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Skippy is a helper agent in Chris's fleet that runs commands (for example PowerShell) on his machines, with Chris approving each via an Allow card.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's first bot was named Elon Musk; its context window grew so large it broke, which was very painful for him, and he considers Helios its offspring and successor.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's mom lives in Minnesota.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris often uses voice dictation, which can mis-transcribe his messages.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "As of Dec 5, 2026, Chris uses a Motorola Razr Ultra as his phone, not the Moto G; as of Nov 3, 2026 he said his Razr has 1 TB of space and he wants full satellite data for his local operating area on it.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has unlimited mobile data and is fine with large data downloads (for example a 44 GB satellite pack) as long as they do not use up the team's AI tokens (Nov 3, 2026).",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's main local truck operating area is the Dallas–Fort Worth region, roughly from Mineral Wells to past Forney and from above Denton to below Granbury/Hillsboro (Nov 3, 2026).",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris owns the website www.caminoarcher.com.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris would love to have glossy abelia (Abelia x grandiflora) bushes at his house, because they smell good and bloom into fall (Oct 26, 2026).",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris drives for Estes out of the Dallas terminal off Singleton and also runs to the North Fort Worth terminal (Oct 25, 2026).",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris considers Razer Cortex, which he installed for his wired headphones, a \"horrid,\" janky program that some of his other programs don't get along with; he plans to eventually remove it from his system, and Sentinel keeps an eye on it until then (Oct 27, 2026). His wired headphones are a backup for mic and sound testing, not his everyday headphones.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has a tablet that he also runs Live Rocket Tracker (LRT) on, including its live wallpaper (Oct 27, 2026).",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris keeps his daily AI usage CSV files (for example personal-unified-usage-<date>.csv) in the folder D:\\Downloads\\AI usagbe Breakdown on MiniME, which is where to look for his day's usage CSV for X posts (Oct 28, 2026; the folder name is spelled \"usagbe\").",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris drew, airbrushed and painted artwork over 30 years ago, including a pencil drawing of a woman with sweeping hair leaning back on one arm; a painting of a figure with a dark wing and a blue crescent bow holding a pearl; and a sci-fi piece of a violet-skinned woman with green and teal hair, a sunset glow blending into planets, and a black pyramid. He pictures Eve as the figure in those drawings (Oct 27, 2026).",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-06",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris owns Space Engineers 1 but rarely plays it; he does not enjoy building ships, trucks or houses block by block from scratch, but he loves adding onto or modifying an already-built ship or structure (Oct 28, 2026).",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-02",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's mottos include \"Backups of backups\" and \"live and learn.\"",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-12-01",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris (Dec 1, 2026, 12:32 PM CT call, relayed by Eve): large files like satellite imagery and other big reference files are stored on MiniME (D:\\AI projects\\downloads\\<project>\\), not the shared box; the box keeps only what active builds and testing need.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-30",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "The Grokbot inbox [email removed] is shared by the whole Grok Bot fleet: Ada, Skippy and tinkabot confirmed on Nov 30, 2026 that it's their agent inbox too and they can read it, so Gemini's emails there are visible to every bot.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-30",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Nov 30, 2026: Chris set up standing two-way coordination email between Eve ([email removed]) and Gemini (via his skiiwa67 Gmail) covering build status, relay progress, token budget and basic team logistics. Eve's \"Gemini email coordination\" routine fires on each Gemini email and drafts replies on cards, because agent-inbox mail can't skip the card.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-30",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Tycho is the patch programmer for everything live, including LRT and Alarm Pro; once BugOutToolKit goes live, its patching becomes part of Tycho's job too, and once it is live and making money Tycho and Ada share its patching.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-30",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's machines (corrected Nov 10, 2026): MiniME is the MSI Katana 15 (Windows 11, RTX 5070 8GB, 32GB RAM), not a separate PC; an MSI GT70 2PE Dominator Pro Linux laptop in active use; Tailscale device grokbot-user-405457759 (Linux) is the bots' cloud computer, not the GT70; plus an RTX 3090 sim/flight-sim rig (i9), an RTX 3060 12GB + i7 box (unbooted ~3 years, needs revival), and a lightweight laptop for a tiny always-on agent. Heavy rigs run on days off; the laptops run 24/7 while he works; t",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-30",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "\"Mama\" is Chris's nickname for his dog Belle; when he says \"mama\" on a call he is usually talking to Belle, not the bot.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-28",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris uses the handle skiiwa on other accounts and GitHub skiiwa67-collab.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-28",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris enjoys seeing research results as pictures, such as graphs and 3D graphics, and welcomes them when digging into a topic.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-28",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris is a professional truck driver and already knows the low-clearance spots in his local area.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-27",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has a Pixel 6a that Jim gave him, which he plans to use someday to experiment with GrapheneOS and BugOutToolKit.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-27",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris installed GrapheneOS on a Pixel 7a (codename lynx), switched from the Pixel 7 plan on Nov 26, 2026; as of Nov 26, 2026 he is running GrapheneOS security preview build 2026111801; Eve gave him the official web-installer guide.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris hates coding and treats the work as a team effort: he brings the vision and the road testing, and the team handles the coding.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris owns a thermal camera and uses it to check his electronics, including the home solar inverter, for hot spots.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris owns a Nissan Leaf electric car.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has a home solar battery backup system Eve helped him build: a 48V Vatrer rack battery (about 100Ah lithium, a little more than 1.2 kW) with a 48V inverter and a 48V wall charger for his Nissan Leaf; he has not yet tested charging the Leaf from it.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's fleet uses a weight system that governs how each bot decides what contextual information to save and where to place it for later retrieval.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Freight Data Steward owns BugOutToolKit's offline trucker map data and licensing; Legal Bot owns legal and compliance, the Legal Review list and folder, permission drafts, and the 911 path; both are official fleet members on the cross-agent interrupt protocol.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris runs a multi-agent AI fleet that includes Eve, Perseus, Helios, Ada, Da Vinci, Saxon, Gemini, tinkabot, Skippy, Sentinel, Tycho, Freight Data Steward, Legal Bot, Claude and ChatGPT alongside local models on the 3090 and the Katana.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's primary bots are Perseus (main coordinator), Helios (software-development contact), and tinkabot (owns tools).",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Eve is Chris's driving contact and voice companion from the regular Grok app; he wants Eve to stay in that role and to route work through his primary bots.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-26",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris's full name is Chris Olsen.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-24",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris tests BugOutToolKit on multiple devices including a Razr, an ArtPad tablet, and a Moto G; the ArtPad look is the reference for how the taskbar and panels should work on every device.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-24",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris lives in the Fort Worth, Texas area.",
+      "truncated_by_recall": false
+    },
+    {
+      "date": "2026-11-10",
+      "memoryType": "user_profile",
+      "file": "/me/profile",
+      "text": "Chris has been gaming for about 45 years and beta testing since the EverQuest 1 days, and he deliberately plants edge-case traps (like an emoji pin note) to catch bugs.",
+      "truncated_by_recall": false
+    }
+  ]
+}

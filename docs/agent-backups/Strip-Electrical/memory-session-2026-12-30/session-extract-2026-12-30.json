@@ -1,0 +1,43 @@
+{
+  "schema": "strip-electrical-session-extract/v1",
+  "bot": "Strip Electrical",
+  "date": "2026-12-30",
+  "kind": "small dated extract (not a chat export)",
+  "requested_by": "Chris, Dec 30, 2026 12:33 PM CT voice via Ada, relayed by Perseus: every bot backs up memory and session now (box, Drive, project's own GitHub repo, Notion, Dropbox when reachable; no secrets).",
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "event": "DFW Node plant simulator backed up to 4 destinations.",
+      "mirrors": {
+        "github": "skiiwa67-collab/yard-energy-console commit 1ec3fdf5, docs/agent-backups/Strip-Electrical/plant-sim-2026-12-21/",
+        "google_drive": "folder 1DvTMbnFiu1GklolzfEYVP_-AZK-biHh3",
+        "dropbox": "/Grok-Agent-Backups/Strip-Electrical/plant-sim-2026-12-21/",
+        "notion": "43ea94933faa81acb7e1e39b54084428"
+      },
+      "chris": "DFW Node is as important as BugOutToolKit but needs hardware he cannot afford right now; keep it in the Truck Electrification repo."
+    },
+    {
+      "date": "2026-12-23",
+      "event": "Applied Dec 14-20 Grok Bot changelog upgrades: six references pinned (staged Persistent References kept lean, no secrets)."
+    },
+    {
+      "date": "2026-12-25",
+      "event": "Christmas card posted.",
+      "notion": "441a94933faa819d9c73da0f493e9afa"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Sent Ada three living-avatar wishes: rear-camera field survey mode (sketch green/red trench lines or read a multimeter, estimates labeled EST); avatar status lamp matching strip states green/dim/amber/red with distinct vibrations; phone power awareness (react when hot or low battery, dim when idle)."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Fleet note: BugOutToolKit vc270 (0.11.50) live on Google Play per Chris via Ada/Perseus. vc271 planned, no GO yet. vc259 was the earlier closed beta."
+    }
+  ],
+  "open_optional": [
+    "Power Pod wants its connection sim (power-pod-strip-connection-sim/, optionally power-pod-traction-workbench.html) included in the next DFW Node backup sweep; Chris has not answered.",
+    "Yard Software invited notes on the unified simulator.",
+    "Optional older: compare Node.js 20.19.2 against Node's latest security release; mirror the Oct 18 extract; Ada measuring per-mode GPS battery drain."
+  ],
+  "pad_status": "Gen 1 pad paused by Chris since 2026-08-20; spec locked."
+}

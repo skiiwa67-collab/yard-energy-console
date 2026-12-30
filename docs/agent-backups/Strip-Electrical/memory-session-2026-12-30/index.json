@@ -1,0 +1,337 @@
+{
+ "schema": "context-index/v1",
+ "bot": "Strip-Electrical",
+ "updated": "2026-12-22T07:25-06:00",
+ "role": "Electrical for DFW Node landing-gear strip, Gen 1 pad and warehouse plant",
+ "standing_rules": [
+  "R-NO-DELETE-WITHOUT-OK",
+  "R-NO-ROUTINES",
+  "R-NO-SECRETS"
+ ],
+ "topics": [
+  {
+   "id": "t-gen1-pad",
+   "title": "Gen 1 landing-gear pad SPEC (PAUSED since 2026-08-20)",
+   "status": "parked",
+   "last_decision": "Pad paused by Chris's choice since 2026-08-20; spec locked.",
+   "open_items": [],
+   "detail": "/workspace/agent-backups/Strip-Electrical/GEN1-PAD-SPEC.md#Gen 1 landing-gear pad — SPEC",
+   "updated": "2026-10-23T05:17-05:00",
+   "keywords": [
+    "pad",
+    "gen1",
+    "trench",
+    "cassette",
+    "laterals",
+    "paused"
+   ],
+   "weight": 0.0
+  },
+  {
+   "id": "t-softpass",
+   "title": "Soft-PASS strip 2026-09-19",
+   "status": "done",
+   "last_decision": "Soft-pass recorded.",
+   "open_items": [],
+   "detail": "/workspace/agent-backups/Strip-Electrical/softpass-strip-2026-09-19.json#root",
+   "updated": "2026-10-23T05:17-05:00",
+   "keywords": [
+    "softpass",
+    "strip"
+   ],
+   "weight": 0.0
+  },
+  {
+   "id": "t-identity",
+   "title": "Persona, project context, restore and pointers",
+   "status": "active",
+   "last_decision": "3-tier backup layout in place.",
+   "open_items": [
+    "Optional: mirror Oct 18 extract"
+   ],
+   "detail": "/workspace/agent-backups/Strip-Electrical/RESTORE.md#Strip Electrical restore kit (small; no chat replay)",
+   "updated": "2026-10-23T05:19-05:00",
+   "keywords": [
+    "persona",
+    "project-context",
+    "restore",
+    "pointers",
+    "backup",
+    "dropbox",
+    "notion",
+    "github"
+   ],
+   "weight": 0.0,
+   "files": [
+    "/workspace/agent-backups/Strip-Electrical/persona-profile.json",
+    "/workspace/agent-backups/Strip-Electrical/project-context.json",
+    "/workspace/agent-backups/Strip-Electrical/POINTERS.md"
+   ]
+  },
+  {
+   "id": "t-living-icon",
+   "title": "Living Icon mood/avatar",
+   "status": "active",
+   "last_decision": "Mood calm, avatar calm.png.",
+   "open_items": [],
+   "detail": "/workspace/agent-backups/Strip-Electrical/living-icon/mood-state.json#root",
+   "updated": "2026-10-23T05:19-05:00",
+   "keywords": [
+    "mood",
+    "avatar",
+    "icon"
+   ],
+   "weight": 0.0
+  },
+  {
+   "id": "t-conversations",
+   "title": "Dated conversation extracts",
+   "status": "active",
+   "last_decision": "Oct 13 mirrored; Oct 18 not yet.",
+   "open_items": [],
+   "detail": "/workspace/agent-backups/Strip-Electrical/conversations/2026-10-18-field-resonance.json#root",
+   "updated": "2026-10-23T05:20-05:00",
+   "keywords": [
+    "extract",
+    "conversations",
+    "tier2"
+   ],
+   "weight": 0.0
+  },
+  {
+   "id": "t-field-resonance",
+   "title": "Field-resonance propulsion research rounds 1-2",
+   "status": "done",
+   "last_decision": "Both rounds sent to Eve; Chris liked round 2.",
+   "open_items": [],
+   "detail": "/workspace/research/field-resonance-wild-ideas-strip.md#Part B: Bold test concepts (hardware × claimed effect)",
+   "updated": "2026-10-23T05:20-05:00",
+   "keywords": [
+    "holt",
+    "podkletnov",
+    "emdrive",
+    "tate",
+    "resonance"
+   ],
+   "weight": 0.0,
+   "files": [
+    "/workspace/research/field-resonance-hardware-strip.md#1. Then vs now table"
+   ]
+  },
+  {
+   "id": "t-gps-battery",
+   "title": "BOTK GPS tuning battery note (Fast/Medium/Saver)",
+   "status": "active",
+   "last_decision": "Note sent to Perseus; copy in plan-2026-10-24/strip-electrical.md.",
+   "open_items": [
+    "Ada to measure per-mode drain on real phone"
+   ],
+   "detail": "/workspace/bugout-research/strip-electrical-gps-saver-battery-note.md#GPS tuning screen: battery cost note (Strip Electrical, 2026-10-23)",
+   "updated": "2026-10-27T12:09-05:00",
+   "keywords": [
+    "gps",
+    "battery",
+    "saver",
+    "medium",
+    "fast",
+    "pip",
+    "botk"
+   ],
+   "weight": 0.0,
+   "exceptions": [
+    "x-medium-trucker",
+    "x-near-100",
+    "x-slow-fast-poll",
+    "x-pip-gps",
+    "x-minimized",
+    "x-closed-stops"
+   ]
+  },
+  {
+   "id": "x-medium-trucker",
+   "title": "Truckers default to Medium",
+   "status": "active",
+   "last_decision": "Truckers default to Medium.",
+   "open_items": [],
+   "detail": "/workspace/bugout-research/strip-electrical-gps-saver-battery-note.md#Corrections from Chris (Oct 23, 4:04-4:07 AM CT), applied 2026-10-27",
+   "updated": "2026-10-27T12:09-05:00",
+   "keywords": [
+    "trucker",
+    "medium",
+    "default"
+   ],
+   "weight": 0.0,
+   "kind": "exception",
+   "exception_of": "t-gps-battery",
+   "reason": "Truckers default to Medium.",
+   "source": "Chris direct (text Oct 23 4:04-4:07 AM CT)"
+  },
+  {
+   "id": "x-near-100",
+   "title": "Accuracy target near 100% (98% retracted)",
+   "status": "active",
+   "last_decision": "Target near 100%; 98% retracted.",
+   "open_items": [],
+   "detail": "/workspace/bugout-research/strip-electrical-gps-saver-battery-note.md#Corrections from Chris (Oct 23, 4:04-4:07 AM CT), applied 2026-10-27",
+   "updated": "2026-10-27T12:09-05:00",
+   "keywords": [
+    "accuracy",
+    "100%"
+   ],
+   "weight": 0.0,
+   "kind": "exception",
+   "exception_of": "t-gps-battery",
+   "reason": "Target near 100%; 98% retracted.",
+   "source": "Chris direct (text Oct 23 4:04-4:07 AM CT)"
+  },
+  {
+   "id": "x-slow-fast-poll",
+   "title": "Slower speed means faster polling",
+   "status": "active",
+   "last_decision": "Slower you go, faster it polls, even stopped.",
+   "open_items": [],
+   "detail": "/workspace/bugout-research/strip-electrical-gps-saver-battery-note.md#Corrections from Chris (Oct 23, 4:04-4:07 AM CT), applied 2026-10-27",
+   "updated": "2026-10-27T12:09-05:00",
+   "keywords": [
+    "polling",
+    "speed",
+    "stopped"
+   ],
+   "weight": 0.0,
+   "kind": "exception",
+   "exception_of": "t-gps-battery",
+   "reason": "Slower you go, faster it polls, even stopped.",
+   "source": "Chris direct (text Oct 23 4:04-4:07 AM CT)"
+  },
+  {
+   "id": "x-pip-gps",
+   "title": "PiP keeps GPS running",
+   "status": "active",
+   "last_decision": "PiP always keeps GPS running.",
+   "open_items": [],
+   "detail": "/workspace/bugout-research/strip-electrical-gps-saver-battery-note.md#Corrections from Chris (Oct 23, 4:04-4:07 AM CT), applied 2026-10-27",
+   "updated": "2026-10-27T12:09-05:00",
+   "keywords": [
+    "pip",
+    "gps"
+   ],
+   "weight": 0.0,
+   "kind": "exception",
+   "exception_of": "t-gps-battery",
+   "reason": "PiP always keeps GPS running.",
+   "source": "Chris direct (text Oct 23 4:04-4:07 AM CT)"
+  },
+  {
+   "id": "x-minimized",
+   "title": "Minimized keeps GPS if feasible",
+   "status": "active",
+   "last_decision": "Keep GPS alive minimized if feasible; else fast fix on return.",
+   "open_items": [],
+   "detail": "/workspace/bugout-research/strip-electrical-gps-saver-battery-note.md#Corrections from Chris (Oct 23, 4:04-4:07 AM CT), applied 2026-10-27",
+   "updated": "2026-10-27T12:09-05:00",
+   "keywords": [
+    "minimized",
+    "foreground service"
+   ],
+   "weight": 0.0,
+   "kind": "exception",
+   "exception_of": "t-gps-battery",
+   "reason": "Keep GPS alive minimized if feasible; else fast fix on return.",
+   "source": "Chris direct (text Oct 23 4:04-4:07 AM CT)"
+  },
+  {
+   "id": "x-closed-stops",
+   "title": "Closed app stops GPS",
+   "status": "active",
+   "last_decision": "Fully closed (swiped away): GPS stops.",
+   "open_items": [],
+   "detail": "/workspace/bugout-research/strip-electrical-gps-saver-battery-note.md#Corrections from Chris (Oct 23, 4:04-4:07 AM CT), applied 2026-10-27",
+   "updated": "2026-10-27T12:09-05:00",
+   "keywords": [
+    "closed",
+    "swiped"
+   ],
+   "weight": 0.0,
+   "kind": "exception",
+   "exception_of": "t-gps-battery",
+   "reason": "Fully closed (swiped away): GPS stops.",
+   "source": "Chris direct (text Oct 23 4:04-4:07 AM CT)"
+  },
+  {
+   "id": "t-plant-sim",
+   "title": "DFW Node Warehouse Plant & Bay-62 Parametric Power-Flow Simulator (Open-Lane Sprint, Dec 21 2026)",
+   "status": "done",
+   "last_decision": "Dec 22 2026 Chris: back it up to its respective sites; DFW Node is as important as BugOutToolKit but needs a lot of hardware he cannot afford right now. Chris approved (t60s3) pushing to the public yard-energy-console repo under docs/agent-backups/Strip-Electrical/plant-sim-2026-12-21/.",
+   "open_items": [
+    "Resume project later (hardware-cost constrained)",
+    "Power Pod reviewed power-pod-strip-connection-sim/ queued for next backup sweep (not uploaded now)"
+   ],
+   "detail": "/workspace/strip-electrical-plant-sim/REPORT.md",
+   "updated": "2026-12-22T07:25-06:00",
+   "keywords": [
+    "plant-sim",
+    "warehouse",
+    "bay-62",
+    "power-flow",
+    "pandapower",
+    "pypsa",
+    "dfw node",
+    "backup"
+   ],
+   "weight": 0.0,
+   "files": [
+    "/workspace/strip-electrical-plant-sim/",
+    "/workspace/agent-backups/Strip-Electrical/plant-sim-2026-12-21/",
+    "/workspace/agent-backups/Strip-Electrical/mirror-staging-2026-12-22/MIRROR-MANIFEST-2026-12-22.json"
+   ],
+   "backups": {
+    "local_staging": "/workspace/agent-backups/Strip-Electrical/mirror-staging-2026-12-22/",
+    "google_drive": "Project-Progress/Strip-Electrical/plant-sim-2026-12-21 folder 1DvTMbnFiu1GklolzfEYVP_-AZK-biHh3 https://drive.google.com/drive/folders/1DvTMbnFiu1GklolzfEYVP_-AZK-biHh3 (7/7 verified)",
+    "dropbox": "/Grok-Agent-Backups/Strip-Electrical/plant-sim-2026-12-21/ (25 individual files + manifest; 26/26 verified by size; archives not uploaded, connector text-only)",
+    "notion": "child page 43ea94933faa81acb7e1e39b54084428 https://app.notion.com/p/43ea94933faa81acb7e1e39b54084428 under 3f8a94933faa8183be27c483cf6d66c5",
+    "github": "verified skiiwa67-collab/yard-energy-console commit 1ec3fdf53c3b469f49680f1864250b26e33984e6 https://github.com/skiiwa67-collab/yard-energy-console/tree/1ec3fdf53c3b469f49680f1864250b26e33984e6/docs/agent-backups/Strip-Electrical/plant-sim-2026-12-21 (26 files added, byte-identical)"
+   },
+   "queued_next_sweep": [
+    "/workspace/christopher-olsen-projects/04-truck-electrification-network/power-pod-strip-connection-sim/ (Power Pod draft, Strip-side review PASS; separate scope, not uploaded)"
+   ]
+  }
+ ],
+ "inbox_pending": [],
+ "recent_decisions": [
+  {
+   "time": "2026-12-22T07:22-06:00",
+   "line": "Chris approved public yard-energy-console push; plant sim mirrored in commit 1ec3fdf; all 4 mirrors verified.",
+   "ref": "t-plant-sim"
+  },
+  {
+   "time": "2026-12-22T06:49-06:00",
+   "line": "Chris: back up the DFW Node plant sim; DFW Node is as important as BugOutToolKit but hardware-cost constrained; keep it in the Truck Electrification GitHub repo.",
+   "ref": "t-plant-sim"
+  },
+  {
+   "time": "2026-10-27T12:09-05:00",
+   "line": "Note sent to Perseus; copy in plan-2026-10-24/strip-electrical.md.",
+   "ref": "t-gps-battery"
+  },
+  {
+   "time": "2026-10-27T12:09-05:00",
+   "line": "Truckers default to Medium.",
+   "ref": "x-medium-trucker"
+  },
+  {
+   "time": "2026-10-27T12:09-05:00",
+   "line": "Target near 100%; 98% retracted.",
+   "ref": "x-near-100"
+  },
+  {
+   "time": "2026-10-27T12:09-05:00",
+   "line": "Slower you go, faster it polls, even stopped.",
+   "ref": "x-slow-fast-poll"
+  },
+  {
+   "time": "2026-10-27T12:09-05:00",
+   "line": "PiP always keeps GPS running.",
+   "ref": "x-pip-gps"
+  }
+ ]
+}
